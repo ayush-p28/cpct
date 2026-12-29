@@ -1,4 +1,5 @@
 const T={
+attempted:['attempted','प्रयास किए'],answered:['Answered','उत्तर दिए'],marked:['Marked','चिह्नित'],
 final:['CPCT January 2027 – Final Expected Paper','CPCT जनवरी 2027 – अंतिम संभावित प्रश्नपत्र'],
 pick:['Choose a topic and practise','विषय चुनें और अभ्यास करें'],
 search:['Search topics','विषय खोजें'],all:['All','सभी'],computer:['Computer','कंप्यूटर'],aptitude:['Aptitude','अभिरुचि'],awareness:['Awareness','सामान्य ज्ञान'],

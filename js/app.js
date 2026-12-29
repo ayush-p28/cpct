@@ -4,6 +4,7 @@ import {clean,buildExam,score} from './quiz.js';
 const $=s=>document.querySelector(s), app=$('#app');
 const S=load(), cache={};
 let cfg, run=null, filter={q:'',group:'all',status:'all'};
+const ICON={'computer-fundamentals':'🖥️','operating-system':'⚙️','ms-office':'📊','internet-security':'🔐','reading-comprehension':'📖','quantitative-aptitude':'🧮',reasoning:'🧩','general-awareness':'🌏'};
 const tr=k=>t(k,S.lang), L=o=>o?.[S.lang]||o?.en||'';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=async f=>cache[f]??=fetch('data/'+f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>clean(d.questions??[])).catch(e=>{delete cache[f];throw e});
@@ -22,12 +23,14 @@ const explain=q=>`<p class="note">${esc(L(q.explanation))}</p>`;
 async function home(){
   const cats=await Promise.all(cfg.categories.map(async c=>({c,n:(await get(c.file)).length,done:Object.keys(S.progress[c.id]||{}).length})));
   const last=S.results[0];
-  app.innerHTML=`<section class="exam"><h1>${tr('final')}</h1><p>${cfg.exam.total} ${tr('questions')}, ${cfg.exam.minutes} ${tr('minutes')}</p>
-  <a class="btn" href="#exam">${tr(S.exam?'resume':'start')}</a> ${last?`<a href="#result">${tr('last')}: ${last.score}/${last.max}</a>`:''}</section>
+  app.innerHTML=`<section class="exam"><div><h1>${tr('final')}</h1><p>${cfg.exam.total} ${tr('questions')}, ${cfg.exam.minutes} ${tr('minutes')}</p>
+  <a class="btn" href="#exam">${tr(S.exam?'resume':'start')}</a> ${last?`<a href="#result">${tr('last')}: ${last.score}/${last.max}</a>`:''}</div>
+  <div class="omr" aria-hidden="true">${[1,4,10,15,16,21].reduce((a,n)=>(a[n]='<i class="f"></i>',a),Array(24).fill('<i></i>')).join('')}</div></section>
+  <div class="stats">${[[cats.reduce((a,x)=>a+x.n,0),'questions'],[cats.reduce((a,x)=>a+x.done,0),'attempted'],[S.results[0]?`${S.results[0].score}/${S.results[0].max}`:'–','last']].map(([v,k])=>`<div><b>${v}</b>${tr(k)}</div>`).join('')}</div>
   <h2>${tr('pick')}</h2><div class="row"><input type="search" id="q" placeholder="${tr('search')}" aria-label="${tr('search')}" value="${esc(filter.q)}">
   ${select('group',['all','computer','aptitude','awareness'],filter.group)}${select('status',['all','started','new'],filter.status)}</div>
   <div class="grid">${cats.map(({c,n,done})=>`<a class="card" href="#cat/${c.id}" data-group="${c.group}" data-status="${done?'started':'new'}" data-text="${esc([c.name,...c.sub.map(s=>s.name)].map(x=>x.en+' '+x.hi).join(' ').toLowerCase())}">
-  <h3>${esc(L(c.name))}</h3><p class="mute">${c.sub.map(s=>esc(L(s.name))).join(', ')}</p><p>${n} ${tr('questions')}</p><progress max="${n||3}" value="${done}"></progress></a>`).join('')}</div>
+  <span class="icon" aria-hidden="true">${ICON[c.id]||'📝'}</span><h3>${esc(L(c.name))}</h3><p class="mute">${c.sub.map(s=>esc(L(s.name))).join(', ')}</p><p class="count">${done}/${n} ${tr('attempted')}</p><progress max="${n||3}" value="${done}"></progress></a>`).join('')}</div>
   <p>${btn('reset',tr('reset'))}</p>`;
   applyFilter();
 }
@@ -62,7 +65,7 @@ async function exam(){
   ${real.length<cfg.exam.total?`<p class="note">${tr('short')} ${real.length}/${cfg.exam.total}</p>`:''}
   <div class="layout"><section><h2>${e.i+1}/${list.length}. ${esc(L(q.question))}</h2>${options(q,e.answers[q.id],false,'choose')}
   <div class="row">${btn('go',tr('prev'),'',e.i-1)}${btn('go',tr('next'),'primary',e.i+1)}${btn('mark',(e.marked[q.id]?'★ ':'')+tr('mark'))}${btn('clear',tr('clear'))}</div></section>
-  <aside><div class="palette">${list.map((x,i)=>btn('go',i+1,[e.marked[x.id]?'marked':e.answers[x.id]!=null?'done':'',i===e.i?'cur':''].join(' '),i)).join('')}</div>
+  <aside><p class="legend">${['done','mark'].map(k=>`<span><i class="k-${k}"></i>${tr(k==='done'?'answered':'marked')}</span>`).join('')}</p><div class="palette">${list.map((x,i)=>btn('go',i+1,[e.marked[x.id]?'marked':e.answers[x.id]!=null?'done':'',i===e.i?'cur':''].join(' '),i)).join('')}</div>
   <p>${btn('submit',tr('submit'),'primary')}</p></aside></div>`;
   tick();
 }
@@ -80,8 +83,8 @@ function finish(){
 }
 function result(){
   const r=S.results[0]; if(!r)return home();
-  app.innerHTML=`<p><a href="#home">${tr('home')}</a></p><h1>${tr('score')}: ${r.score}/${r.max}</h1>
-  <p>${['correct','incorrect','unanswered'].map(k=>`${tr(k)}: <b>${r[k]}</b>`).join(', ')}</p><h2>${tr('review')}</h2>
+  app.innerHTML=`<p><a href="#home">${tr('home')}</a></p><div class="center"><h1>${tr('score')}: ${r.score}/${r.max}</h1><div class="dial" style="--p:${Math.max(0,r.score/r.max*100)}%">${Math.round(Math.max(0,r.score/r.max*100))}%</div></div>
+  <p class="center">${['correct','incorrect','unanswered'].map(k=>`${tr(k)}: <b>${r[k]}</b>`).join(', ')}</p><h2>${tr('review')}</h2>
   ${r.list.map((q,i)=>{const a=r.answers[q.id];return `<details><summary>${i+1}. ${tr(a==null?'unanswered':a===q.answer?'correct':'incorrect')}: ${esc(L(q.question))}</summary>
   <p>${tr('your')}: ${a==null?'–':'ABCD'[a]}</p>${options(q,a,true,'none')}${explain(q)}</details>`}).join('')}`;
 }
