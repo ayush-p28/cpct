@@ -1,0 +1,33 @@
+{
+ "questions": [
+  {
+   "id": "unique-id",
+   "sub": "",
+   "question": {
+    "en": "",
+    "hi": ""
+   },
+   "options": {
+    "en": [
+     "",
+     "",
+     "",
+     ""
+    ],
+    "hi": [
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "en": "",
+    "hi": ""
+   },
+   "source": "Practice",
+   "difficulty": "Easy"
+  }
+ ]
+}

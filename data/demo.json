@@ -1,0 +1,91 @@
+{
+ "questions": [
+  {
+   "id": "demo-1",
+   "sub": "",
+   "question": {
+    "en": "Demo question 1: choose option A.",
+    "hi": "डेमो प्रश्न 1: विकल्प A चुनें।"
+   },
+   "options": {
+    "en": [
+     "Option A",
+     "Option B",
+     "Option C",
+     "Option D"
+    ],
+    "hi": [
+     "विकल्प A",
+     "विकल्प B",
+     "विकल्प C",
+     "विकल्प D"
+    ]
+   },
+   "answer": 0,
+   "explanation": {
+    "en": "Demo explanation.",
+    "hi": "डेमो व्याख्या।"
+   },
+   "source": "Practice",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "demo-2",
+   "sub": "",
+   "question": {
+    "en": "Demo question 2: choose option B.",
+    "hi": "डेमो प्रश्न 2: विकल्प B चुनें।"
+   },
+   "options": {
+    "en": [
+     "Option A",
+     "Option B",
+     "Option C",
+     "Option D"
+    ],
+    "hi": [
+     "विकल्प A",
+     "विकल्प B",
+     "विकल्प C",
+     "विकल्प D"
+    ]
+   },
+   "answer": 1,
+   "explanation": {
+    "en": "Demo explanation.",
+    "hi": "डेमो व्याख्या।"
+   },
+   "source": "Practice",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "demo-3",
+   "sub": "",
+   "question": {
+    "en": "Demo question 3: choose option C.",
+    "hi": "डेमो प्रश्न 3: विकल्प C चुनें।"
+   },
+   "options": {
+    "en": [
+     "Option A",
+     "Option B",
+     "Option C",
+     "Option D"
+    ],
+    "hi": [
+     "विकल्प A",
+     "विकल्प B",
+     "विकल्प C",
+     "विकल्प D"
+    ]
+   },
+   "answer": 2,
+   "explanation": {
+    "en": "Demo explanation.",
+    "hi": "डेमो व्याख्या।"
+   },
+   "source": "Practice",
+   "difficulty": "Hard"
+  }
+ ]
+}

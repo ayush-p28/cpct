@@ -1,0 +1,268 @@
+{
+ "categories": [
+  {
+   "id": "computer-fundamentals",
+   "group": "computer",
+   "name": {
+    "en": "Computer fundamentals",
+    "hi": "कंप्यूटर के मूल तत्व"
+   },
+   "file": "computer-fundamentals.json",
+   "sub": [
+    {
+     "id": "hardware",
+     "name": {
+      "en": "Hardware and devices",
+      "hi": "हार्डवेयर व उपकरण"
+     }
+    },
+    {
+     "id": "memory",
+     "name": {
+      "en": "Memory and storage",
+      "hi": "मेमोरी व स्टोरेज"
+     }
+    },
+    {
+     "id": "software",
+     "name": {
+      "en": "Software",
+      "hi": "सॉफ़्टवेयर"
+     }
+    }
+   ]
+  },
+  {
+   "id": "operating-system",
+   "group": "computer",
+   "name": {
+    "en": "Operating systems",
+    "hi": "ऑपरेटिंग सिस्टम"
+   },
+   "file": "operating-system.json",
+   "sub": [
+    {
+     "id": "windows",
+     "name": {
+      "en": "Windows",
+      "hi": "विंडोज़"
+     }
+    },
+    {
+     "id": "linux",
+     "name": {
+      "en": "Linux",
+      "hi": "लिनक्स"
+     }
+    },
+    {
+     "id": "files",
+     "name": {
+      "en": "Files and shortcuts",
+      "hi": "फ़ाइल व शॉर्टकट"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ms-office",
+   "group": "computer",
+   "name": {
+    "en": "Office applications",
+    "hi": "ऑफ़िस एप्लिकेशन"
+   },
+   "file": "ms-office.json",
+   "sub": [
+    {
+     "id": "word",
+     "name": {
+      "en": "Word",
+      "hi": "वर्ड"
+     }
+    },
+    {
+     "id": "excel",
+     "name": {
+      "en": "Excel",
+      "hi": "एक्सेल"
+     }
+    },
+    {
+     "id": "powerpoint",
+     "name": {
+      "en": "PowerPoint",
+      "hi": "पावरपॉइंट"
+     }
+    }
+   ]
+  },
+  {
+   "id": "internet-security",
+   "group": "computer",
+   "name": {
+    "en": "Internet and cyber security",
+    "hi": "इंटरनेट व साइबर सुरक्षा"
+   },
+   "file": "internet-security.json",
+   "sub": [
+    {
+     "id": "internet",
+     "name": {
+      "en": "Internet and email",
+      "hi": "इंटरनेट व ईमेल"
+     }
+    },
+    {
+     "id": "network",
+     "name": {
+      "en": "Networking",
+      "hi": "नेटवर्किंग"
+     }
+    },
+    {
+     "id": "security",
+     "name": {
+      "en": "Security",
+      "hi": "सुरक्षा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reading-comprehension",
+   "group": "aptitude",
+   "name": {
+    "en": "Reading comprehension",
+    "hi": "पठन बोध"
+   },
+   "file": "reading-comprehension.json",
+   "sub": [
+    {
+     "id": "hindi",
+     "name": {
+      "en": "Hindi passage",
+      "hi": "हिंदी गद्यांश"
+     }
+    },
+    {
+     "id": "english",
+     "name": {
+      "en": "English passage",
+      "hi": "अंग्रेज़ी गद्यांश"
+     }
+    }
+   ]
+  },
+  {
+   "id": "quantitative-aptitude",
+   "group": "aptitude",
+   "name": {
+    "en": "Quantitative aptitude",
+    "hi": "संख्यात्मक अभिरुचि"
+   },
+   "file": "quantitative-aptitude.json",
+   "sub": [
+    {
+     "id": "arithmetic",
+     "name": {
+      "en": "Arithmetic",
+      "hi": "अंकगणित"
+     }
+    },
+    {
+     "id": "percentage",
+     "name": {
+      "en": "Percentage and ratio",
+      "hi": "प्रतिशत व अनुपात"
+     }
+    },
+    {
+     "id": "data",
+     "name": {
+      "en": "Data interpretation",
+      "hi": "आँकड़ा विश्लेषण"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reasoning",
+   "group": "aptitude",
+   "name": {
+    "en": "Mental ability and reasoning",
+    "hi": "मानसिक योग्यता व तर्कशक्ति"
+   },
+   "file": "reasoning.json",
+   "sub": [
+    {
+     "id": "series",
+     "name": {
+      "en": "Series and coding",
+      "hi": "श्रृंखला व कूटलेखन"
+     }
+    },
+    {
+     "id": "logic",
+     "name": {
+      "en": "Logical reasoning",
+      "hi": "तार्किक विचार"
+     }
+    },
+    {
+     "id": "relations",
+     "name": {
+      "en": "Relations and directions",
+      "hi": "रक्त संबंध व दिशा"
+     }
+    }
+   ]
+  },
+  {
+   "id": "general-awareness",
+   "group": "awareness",
+   "name": {
+    "en": "General awareness",
+    "hi": "सामान्य ज्ञान"
+   },
+   "file": "general-awareness.json",
+   "sub": [
+    {
+     "id": "mp",
+     "name": {
+      "en": "Madhya Pradesh",
+      "hi": "मध्य प्रदेश"
+     }
+    },
+    {
+     "id": "india",
+     "name": {
+      "en": "India and world",
+      "hi": "भारत व विश्व"
+     }
+    },
+    {
+     "id": "science",
+     "name": {
+      "en": "Science",
+      "hi": "विज्ञान"
+     }
+    },
+    {
+     "id": "current",
+     "name": {
+      "en": "Current affairs",
+      "hi": "समसामयिकी"
+     }
+    }
+   ]
+  }
+ ],
+ "exam": {
+  "id": "final",
+  "file": "final-expected-jan-2027.json",
+  "total": 197,
+  "minutes": 180,
+  "marks": 1,
+  "negative": 0
+ }
+}
