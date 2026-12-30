@@ -8,8 +8,18 @@
         "hi": "गद्यांश पढ़ें: डिजिटल तकनीक ने लोगों के संवाद करने, सीखने और काम करने के तरीके को बदल दिया है। ऑनलाइन प्लेटफॉर्म विद्यार्थियों को दुनिया के विभिन्न हिस्सों से शैक्षिक सामग्री प्राप्त करने की सुविधा देते हैं। हालाँकि, डिजिटल उपकरणों पर अत्यधिक निर्भरता शारीरिक गतिविधि कम कर सकती है और एकाग्रता को प्रभावित कर सकती है। इसलिए तकनीक का उपयोग समझदारी और संतुलन के साथ करना चाहिए। गद्यांश के अनुसार ऑनलाइन शैक्षिक प्लेटफॉर्म का मुख्य लाभ क्या है?"
       },
       "options": {
-        "en": ["They eliminate the need for teachers", "They provide access to educational resources from different places", "They increase physical activity", "They prevent all distractions"],
-        "hi": ["वे शिक्षकों की आवश्यकता समाप्त कर देते हैं", "वे विभिन्न स्थानों से शैक्षिक सामग्री प्राप्त करने की सुविधा देते हैं", "वे शारीरिक गतिविधि बढ़ाते हैं", "वे सभी प्रकार के व्यवधान रोकते हैं"]
+        "en": [
+          "They eliminate the need for teachers",
+          "They provide access to educational resources from different places",
+          "They increase physical activity",
+          "They prevent all distractions"
+        ],
+        "hi": [
+          "वे शिक्षकों की आवश्यकता समाप्त कर देते हैं",
+          "वे विभिन्न स्थानों से शैक्षिक सामग्री प्राप्त करने की सुविधा देते हैं",
+          "वे शारीरिक गतिविधि बढ़ाते हैं",
+          "वे सभी प्रकार के व्यवधान रोकते हैं"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -27,8 +37,18 @@
         "hi": "गद्यांश पढ़ें: डिजिटल तकनीक ने लोगों के संवाद करने, सीखने और काम करने के तरीके को बदल दिया है। ऑनलाइन प्लेटफॉर्म विद्यार्थियों को दुनिया के विभिन्न हिस्सों से शैक्षिक सामग्री प्राप्त करने की सुविधा देते हैं। हालाँकि, डिजिटल उपकरणों पर अत्यधिक निर्भरता शारीरिक गतिविधि कम कर सकती है और एकाग्रता को प्रभावित कर सकती है। इसलिए तकनीक का उपयोग समझदारी और संतुलन के साथ करना चाहिए। अत्यधिक डिजिटल उपकरणों के उपयोग का कौन-सा नकारात्मक प्रभाव बताया गया है?"
       },
       "options": {
-        "en": ["Improved concentration", "Increased physical activity", "Reduced physical activity and affected concentration", "Better communication"],
-        "hi": ["एकाग्रता में सुधार", "शारीरिक गतिविधि में वृद्धि", "शारीरिक गतिविधि में कमी और एकाग्रता प्रभावित होना", "बेहतर संवाद"]
+        "en": [
+          "Improved concentration",
+          "Increased physical activity",
+          "Reduced physical activity and affected concentration",
+          "Better communication"
+        ],
+        "hi": [
+          "एकाग्रता में सुधार",
+          "शारीरिक गतिविधि में वृद्धि",
+          "शारीरिक गतिविधि में कमी और एकाग्रता प्रभावित होना",
+          "बेहतर संवाद"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -46,8 +66,18 @@
         "hi": "गद्यांश पढ़ें: डिजिटल तकनीक ने लोगों के संवाद करने, सीखने और काम करने के तरीके को बदल दिया है। ऑनलाइन प्लेटफॉर्म विद्यार्थियों को दुनिया के विभिन्न हिस्सों से शैक्षिक सामग्री प्राप्त करने की सुविधा देते हैं। हालाँकि, डिजिटल उपकरणों पर अत्यधिक निर्भरता शारीरिक गतिविधि कम कर सकती है और एकाग्रता को प्रभावित कर सकती है। इसलिए तकनीक का उपयोग समझदारी और संतुलन के साथ करना चाहिए। लेखक क्या सुझाव देता है?"
       },
       "options": {
-        "en": ["Avoid all technology", "Use technology wisely and in a balanced manner", "Use digital devices continuously", "Stop online learning"],
-        "hi": ["सभी तकनीक से बचना", "तकनीक का समझदारी और संतुलन के साथ उपयोग करना", "डिजिटल उपकरणों का लगातार उपयोग करना", "ऑनलाइन शिक्षा बंद करना"]
+        "en": [
+          "Avoid all technology",
+          "Use technology wisely and in a balanced manner",
+          "Use digital devices continuously",
+          "Stop online learning"
+        ],
+        "hi": [
+          "सभी तकनीक से बचना",
+          "तकनीक का समझदारी और संतुलन के साथ उपयोग करना",
+          "डिजिटल उपकरणों का लगातार उपयोग करना",
+          "ऑनलाइन शिक्षा बंद करना"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -65,8 +95,18 @@
         "hi": "गद्यांश पढ़ें: समय का सदुपयोग सफलता की एक महत्वपूर्ण कुंजी है। जो व्यक्ति अपने कार्यों की योजना बनाकर उन्हें समय पर पूरा करता है, वह अपने लक्ष्य के अधिक निकट पहुँचता है। इसके विपरीत, टालमटोल करने से कार्यों का बोझ बढ़ता जाता है। इसलिए प्रत्येक व्यक्ति को समय का महत्व समझना चाहिए। गद्यांश के अनुसार सफलता की महत्वपूर्ण कुंजी क्या है?"
       },
       "options": {
-        "en": ["Avoiding planning", "Making excuses", "Proper utilization of time", "Delaying work"],
-        "hi": ["योजना बनाने से बचना", "बहाने बनाना", "समय का सदुपयोग", "काम में देरी करना"]
+        "en": [
+          "Avoiding planning",
+          "Making excuses",
+          "Proper utilization of time",
+          "Delaying work"
+        ],
+        "hi": [
+          "योजना बनाने से बचना",
+          "बहाने बनाना",
+          "समय का सदुपयोग",
+          "काम में देरी करना"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -84,8 +124,18 @@
         "hi": "गद्यांश पढ़ें: समय का सदुपयोग सफलता की एक महत्वपूर्ण कुंजी है। जो व्यक्ति अपने कार्यों की योजना बनाकर उन्हें समय पर पूरा करता है, वह अपने लक्ष्य के अधिक निकट पहुँचता है। इसके विपरीत, टालमटोल करने से कार्यों का बोझ बढ़ता जाता है। इसलिए प्रत्येक व्यक्ति को समय का महत्व समझना चाहिए। टालमटोल करने का क्या परिणाम होता है?"
       },
       "options": {
-        "en": ["Workload increases", "Goals are achieved immediately", "Time becomes unlimited", "Planning becomes unnecessary"],
-        "hi": ["कार्यों का बोझ बढ़ता जाता है", "लक्ष्य तुरंत प्राप्त हो जाते हैं", "समय असीमित हो जाता है", "योजना बनाना अनावश्यक हो जाता है"]
+        "en": [
+          "Workload increases",
+          "Goals are achieved immediately",
+          "Time becomes unlimited",
+          "Planning becomes unnecessary"
+        ],
+        "hi": [
+          "कार्यों का बोझ बढ़ता जाता है",
+          "लक्ष्य तुरंत प्राप्त हो जाते हैं",
+          "समय असीमित हो जाता है",
+          "योजना बनाना अनावश्यक हो जाता है"
+        ]
       },
       "answer": 0,
       "explanation": {
@@ -103,8 +153,18 @@
         "hi": "गद्यांश पढ़ें: समय का सदुपयोग सफलता की एक महत्वपूर्ण कुंजी है। जो व्यक्ति अपने कार्यों की योजना बनाकर उन्हें समय पर पूरा करता है, वह अपने लक्ष्य के अधिक निकट पहुँचता है। इसके विपरीत, टालमटोल करने से कार्यों का बोझ बढ़ता जाता है। इसलिए प्रत्येक व्यक्ति को समय का महत्व समझना चाहिए। गद्यांश का मुख्य संदेश क्या है?"
       },
       "options": {
-        "en": ["Money is more important than time", "Time management and timely work are important", "Work should always be postponed", "Planning has no value"],
-        "hi": ["धन समय से अधिक महत्वपूर्ण है", "समय प्रबंधन और समय पर कार्य करना महत्वपूर्ण है", "काम हमेशा टालना चाहिए", "योजना बनाने का कोई महत्व नहीं है"]
+        "en": [
+          "Money is more important than time",
+          "Time management and timely work are important",
+          "Work should always be postponed",
+          "Planning has no value"
+        ],
+        "hi": [
+          "धन समय से अधिक महत्वपूर्ण है",
+          "समय प्रबंधन और समय पर कार्य करना महत्वपूर्ण है",
+          "काम हमेशा टालना चाहिए",
+          "योजना बनाने का कोई महत्व नहीं है"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -112,199 +172,297 @@
         "hi": "गद्यांश में योजना बनाने, कार्यों को समय पर पूरा करने और टालमटोल से बचने पर जोर दिया गया है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
-    [
-  {
-    "id": "reading-comprehension-007",
-    "sub": "english",
-    "question": {
-      "en": "Read the passage and answer the question.\n\nMeena's colony had a small park that nobody used. Broken benches lay in one corner and dry leaves covered the walking path. Instead of complaining, Meena asked her neighbours to spend one hour there every Sunday. Only four people came the first week. They swept the path and planted six saplings. Others watched from their balconies, but as the park slowly changed, more families joined. A retired carpenter repaired the benches, and children took turns watering the plants. Within three months the park was full every evening. Meena said the greatest change was not in the park but in the neighbours, who now knew one another and felt responsible for a shared place.\n\nWhich title best describes the passage?",
-      "hi": "गद्यांश पढ़ें और प्रश्न का उत्तर दें।\n\nमीना की कॉलोनी में एक छोटा पार्क था जिसका कोई उपयोग नहीं करता था। एक कोने में टूटी हुई बेंच पड़ी थीं और पैदल चलने का रास्ता सूखे पत्तों से ढका हुआ था। शिकायत करने के बजाय, मीना ने अपने पड़ोसियों से हर रविवार एक घंटा वहाँ बिताने का अनुरोध किया। पहले सप्ताह केवल चार लोग आए। उन्होंने रास्ते की सफाई की और छह पौधे लगाए। अन्य लोग अपनी बालकनियों से देखते रहे, लेकिन जैसे-जैसे पार्क में सुधार हुआ, अधिक परिवार जुड़ने लगे। एक सेवानिवृत्त बढ़ई ने बेंचों की मरम्मत की और बच्चों ने बारी-बारी से पौधों को पानी दिया। तीन महीने के भीतर पार्क हर शाम लोगों से भरने लगा। मीना ने कहा कि सबसे बड़ा बदलाव पार्क में नहीं, बल्कि पड़ोसियों में आया, जो अब एक-दूसरे को जानने लगे थे और साझा स्थान के प्रति जिम्मेदारी महसूस करते थे।\n\nइस गद्यांश के लिए सबसे उपयुक्त शीर्षक कौन-सा है?"
+    {
+      "id": "reading-comprehension-007",
+      "sub": "english",
+      "question": {
+        "en": "Read the passage and answer the question.\n\nMeena's colony had a small park that nobody used. Broken benches lay in one corner and dry leaves covered the walking path. Instead of complaining, Meena asked her neighbours to spend one hour there every Sunday. Only four people came the first week. They swept the path and planted six saplings. Others watched from their balconies, but as the park slowly changed, more families joined. A retired carpenter repaired the benches, and children took turns watering the plants. Within three months the park was full every evening. Meena said the greatest change was not in the park but in the neighbours, who now knew one another and felt responsible for a shared place.\n\nWhich title best describes the passage?",
+        "hi": "गद्यांश पढ़ें और प्रश्न का उत्तर दें।\n\nमीना की कॉलोनी में एक छोटा पार्क था जिसका कोई उपयोग नहीं करता था। एक कोने में टूटी हुई बेंच पड़ी थीं और पैदल चलने का रास्ता सूखे पत्तों से ढका हुआ था। शिकायत करने के बजाय, मीना ने अपने पड़ोसियों से हर रविवार एक घंटा वहाँ बिताने का अनुरोध किया। पहले सप्ताह केवल चार लोग आए। उन्होंने रास्ते की सफाई की और छह पौधे लगाए। अन्य लोग अपनी बालकनियों से देखते रहे, लेकिन जैसे-जैसे पार्क में सुधार हुआ, अधिक परिवार जुड़ने लगे। एक सेवानिवृत्त बढ़ई ने बेंचों की मरम्मत की और बच्चों ने बारी-बारी से पौधों को पानी दिया। तीन महीने के भीतर पार्क हर शाम लोगों से भरने लगा। मीना ने कहा कि सबसे बड़ा बदलाव पार्क में नहीं, बल्कि पड़ोसियों में आया, जो अब एक-दूसरे को जानने लगे थे और साझा स्थान के प्रति जिम्मेदारी महसूस करते थे।\n\nइस गद्यांश के लिए सबसे उपयुक्त शीर्षक कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "The History of Urban Buildings",
+          "A Community Restores Its Park",
+          "The Importance of Private Gardens",
+          "A Carpenter's Business"
+        ],
+        "hi": [
+          "शहरी इमारतों का इतिहास",
+          "एक समुदाय द्वारा अपने पार्क का पुनर्निर्माण",
+          "निजी बगीचों का महत्व",
+          "एक बढ़ई का व्यवसाय"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The passage describes how neighbours worked together to restore a neglected park and build a stronger community.",
+        "hi": "गद्यांश बताता है कि कैसे पड़ोसियों ने मिलकर एक उपेक्षित पार्क को सुधारा और एक मजबूत समुदाय बनाया।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
     },
-    "options": {
-      "en": ["The History of Urban Buildings", "A Community Restores Its Park", "The Importance of Private Gardens", "A Carpenter's Business"],
-      "hi": ["शहरी इमारतों का इतिहास", "एक समुदाय द्वारा अपने पार्क का पुनर्निर्माण", "निजी बगीचों का महत्व", "एक बढ़ई का व्यवसाय"]
+    {
+      "id": "reading-comprehension-008",
+      "sub": "english",
+      "question": {
+        "en": "According to the passage about Meena's colony and its park, how is the passage mainly organised?",
+        "hi": "मीना की कॉलोनी और उसके पार्क से संबंधित गद्यांश के अनुसार, गद्यांश की मुख्य संरचना कैसी है?"
+      },
+      "options": {
+        "en": [
+          "A list of unrelated facts",
+          "A comparison of two cities",
+          "A description of a scientific experiment",
+          "A problem followed by efforts to solve it and their results"
+        ],
+        "hi": [
+          "असंबंधित तथ्यों की सूची",
+          "दो शहरों की तुलना",
+          "वैज्ञानिक प्रयोग का वर्णन",
+          "एक समस्या, उसके समाधान के प्रयास और उनके परिणाम"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The passage first describes the neglected park, then the neighbours' actions, and finally the positive results.",
+        "hi": "गद्यांश में पहले उपेक्षित पार्क का वर्णन है, फिर पड़ोसियों के प्रयास और अंत में उनके सकारात्मक परिणाम बताए गए हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
     },
-    "answer": 1,
-    "explanation": {
-      "en": "The passage describes how neighbours worked together to restore a neglected park and build a stronger community.",
-      "hi": "गद्यांश बताता है कि कैसे पड़ोसियों ने मिलकर एक उपेक्षित पार्क को सुधारा और एक मजबूत समुदाय बनाया।"
+    {
+      "id": "reading-comprehension-009",
+      "sub": "english",
+      "question": {
+        "en": "What is the overall tone of the passage about Meena's colony?",
+        "hi": "मीना की कॉलोनी से संबंधित गद्यांश का समग्र भाव कैसा है?"
+      },
+      "options": {
+        "en": [
+          "Angry",
+          "Fearful",
+          "Encouraging",
+          "Sarcastic"
+        ],
+        "hi": [
+          "क्रोधित",
+          "भयभीत",
+          "प्रोत्साहित करने वाला",
+          "व्यंग्यात्मक"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The passage presents collective effort and community improvement positively, giving it an encouraging tone.",
+        "hi": "गद्यांश सामूहिक प्रयास और समुदाय के सुधार को सकारात्मक रूप में प्रस्तुत करता है, इसलिए इसका भाव प्रोत्साहित करने वाला है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
     },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reading-comprehension-008",
-    "sub": "english",
-    "question": {
-      "en": "According to the passage about Meena's colony and its park, how is the passage mainly organised?",
-      "hi": "मीना की कॉलोनी और उसके पार्क से संबंधित गद्यांश के अनुसार, गद्यांश की मुख्य संरचना कैसी है?"
+    {
+      "id": "reading-comprehension-010",
+      "sub": "english",
+      "question": {
+        "en": "Why did more families begin joining the activity in Meena's colony?",
+        "hi": "मीना की कॉलोनी में अधिक परिवार इस गतिविधि में शामिल क्यों होने लगे?"
+      },
+      "options": {
+        "en": [
+          "They were forced by the local authorities",
+          "They wanted to sell the park",
+          "The visible improvement in the park motivated them",
+          "They wanted to stop the children from playing"
+        ],
+        "hi": [
+          "स्थानीय अधिकारियों ने उन्हें मजबूर किया",
+          "वे पार्क बेचना चाहते थे",
+          "पार्क में दिखाई देने वाले सुधार ने उन्हें प्रेरित किया",
+          "वे बच्चों को खेलने से रोकना चाहते थे"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "As the park gradually improved, other families saw the positive results and became motivated to participate.",
+        "hi": "पार्क में धीरे-धीरे सुधार देखकर अन्य परिवारों ने सकारात्मक परिणाम देखे और भाग लेने के लिए प्रेरित हुए।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
     },
-    "options": {
-      "en": ["A list of unrelated facts", "A comparison of two cities", "A description of a scientific experiment", "A problem followed by efforts to solve it and their results"],
-      "hi": ["असंबंधित तथ्यों की सूची", "दो शहरों की तुलना", "वैज्ञानिक प्रयोग का वर्णन", "एक समस्या, उसके समाधान के प्रयास और उनके परिणाम"]
+    {
+      "id": "reading-comprehension-011",
+      "sub": "english",
+      "question": {
+        "en": "According to Meena, what was the greatest change?",
+        "hi": "मीना के अनुसार, सबसे बड़ा बदलाव क्या था?"
+      },
+      "options": {
+        "en": [
+          "The park became larger",
+          "The neighbours developed relationships and a sense of shared responsibility",
+          "The colony built a shopping centre",
+          "The children stopped playing outdoors"
+        ],
+        "hi": [
+          "पार्क बड़ा हो गया",
+          "पड़ोसियों के बीच संबंध बने और साझा जिम्मेदारी की भावना विकसित हुई",
+          "कॉलोनी में शॉपिंग सेंटर बनाया गया",
+          "बच्चों ने बाहर खेलना बंद कर दिया"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The passage states that the greatest change was among the neighbours, who began knowing one another and caring for their shared space.",
+        "hi": "गद्यांश के अनुसार सबसे बड़ा बदलाव पड़ोसियों में आया, जो एक-दूसरे को जानने और साझा स्थान की देखभाल करने लगे।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
     },
-    "answer": 3,
-    "explanation": {
-      "en": "The passage first describes the neglected park, then the neighbours' actions, and finally the positive results.",
-      "hi": "गद्यांश में पहले उपेक्षित पार्क का वर्णन है, फिर पड़ोसियों के प्रयास और अंत में उनके सकारात्मक परिणाम बताए गए हैं।"
+    {
+      "id": "reading-comprehension-012",
+      "sub": "english",
+      "question": {
+        "en": "Read the passage and answer the question.\n\nArjun believed that reading quickly was the same as reading well. He finished a chapter in minutes, yet he could rarely explain it the next day. His librarian suggested a simple habit: stop after every few pages and write two sentences in his own words. At first Arjun found this slow and irritating. He nearly gave up. After a few weeks, however, he noticed that he remembered characters and ideas clearly and could connect one book with another. He now reads fewer books in a month, but he says each one stays with him. Speed still has its uses, especially when he only needs to find a date or a name, but it is no longer his measure of a good reader.\n\nWhat is the central message of the passage?",
+        "hi": "गद्यांश पढ़ें और प्रश्न का उत्तर दें।\n\nअर्जुन मानता था कि तेजी से पढ़ना ही अच्छी तरह पढ़ना है। वह कुछ ही मिनटों में एक अध्याय पूरा कर लेता था, फिर भी अगले दिन शायद ही उसे समझा पाता था। उसके पुस्तकालयाध्यक्ष ने एक सरल आदत सुझाई: हर कुछ पन्नों के बाद रुककर अपने शब्दों में दो वाक्य लिखना। शुरुआत में अर्जुन को यह धीमा और परेशान करने वाला लगा। उसने लगभग हार मान ली थी। हालांकि, कुछ सप्ताह बाद उसने देखा कि उसे पात्र और विचार स्पष्ट रूप से याद रहने लगे और वह एक पुस्तक को दूसरी पुस्तक से जोड़कर समझ सकता था। अब वह महीने में कम किताबें पढ़ता है, लेकिन उसका कहना है कि हर किताब उसे याद रहती है। गति का अभी भी उपयोग है, विशेषकर जब उसे केवल कोई तारीख या नाम ढूँढ़ना हो, लेकिन अब वह इसे अच्छे पाठक होने का मापदंड नहीं मानता।\n\nइस गद्यांश का मुख्य संदेश क्या है?"
+      },
+      "options": {
+        "en": [
+          "Reading as many books as possible is always best",
+          "Understanding and remembering matter more than reading speed alone",
+          "A reader should never take notes",
+          "Reading quickly guarantees better memory"
+        ],
+        "hi": [
+          "जितनी अधिक किताबें पढ़ना संभव हो, उतना हमेशा बेहतर है",
+          "केवल पढ़ने की गति से अधिक महत्वपूर्ण समझना और याद रखना है",
+          "पाठक को कभी नोट्स नहीं बनाने चाहिए",
+          "तेजी से पढ़ना बेहतर याददाश्त की गारंटी देता है"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Arjun learns that careful reading and understanding are more valuable than simply finishing books quickly.",
+        "hi": "अर्जुन सीखता है कि केवल किताबें जल्दी समाप्त करने की तुलना में ध्यानपूर्वक पढ़ना और समझना अधिक महत्वपूर्ण है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
     },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reading-comprehension-009",
-    "sub": "english",
-    "question": {
-      "en": "What is the overall tone of the passage about Meena's colony?",
-      "hi": "मीना की कॉलोनी से संबंधित गद्यांश का समग्र भाव कैसा है?"
+    {
+      "id": "reading-comprehension-013",
+      "sub": "english",
+      "question": {
+        "en": "How did Arjun initially react to the librarian's suggestion?",
+        "hi": "पुस्तकालयाध्यक्ष के सुझाव पर अर्जुन की शुरुआती प्रतिक्रिया कैसी थी?"
+      },
+      "options": {
+        "en": [
+          "He found it exciting",
+          "He immediately became an expert",
+          "He ignored the suggestion completely",
+          "He found it slow and irritating"
+        ],
+        "hi": [
+          "उसे यह रोमांचक लगा",
+          "वह तुरंत विशेषज्ञ बन गया",
+          "उसने सुझाव को पूरी तरह अनदेखा कर दिया",
+          "उसे यह धीमा और परेशान करने वाला लगा"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The passage states that Arjun initially found the habit slow and irritating and nearly gave up.",
+        "hi": "गद्यांश के अनुसार अर्जुन को शुरुआत में यह आदत धीमी और परेशान करने वाली लगी तथा उसने लगभग हार मान ली थी।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
     },
-    "options": {
-      "en": ["Angry", "Fearful", "Encouraging", "Sarcastic"],
-      "hi": ["क्रोधित", "भयभीत", "प्रोत्साहित करने वाला", "व्यंग्यात्मक"]
+    {
+      "id": "reading-comprehension-014",
+      "sub": "english",
+      "question": {
+        "en": "According to the passage about Arjun, when can reading speed still be useful?",
+        "hi": "अर्जुन से संबंधित गद्यांश के अनुसार, पढ़ने की गति कब उपयोगी हो सकती है?"
+      },
+      "options": {
+        "en": [
+          "When trying to understand every complex idea deeply",
+          "When memorising an entire book",
+          "When locating a specific date or name",
+          "When avoiding all written notes"
+        ],
+        "hi": [
+          "जब प्रत्येक जटिल विचार को गहराई से समझने का प्रयास हो",
+          "जब पूरी किताब याद करनी हो",
+          "जब कोई विशेष तारीख या नाम ढूँढ़ना हो",
+          "जब सभी लिखित नोट्स से बचना हो"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The passage specifically says speed is useful when a reader only needs to locate a date or a name.",
+        "hi": "गद्यांश में स्पष्ट रूप से कहा गया है कि जब पाठक को केवल कोई तारीख या नाम ढूँढ़ना हो, तब गति उपयोगी होती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
     },
-    "answer": 2,
-    "explanation": {
-      "en": "The passage presents collective effort and community improvement positively, giving it an encouraging tone.",
-      "hi": "गद्यांश सामूहिक प्रयास और समुदाय के सुधार को सकारात्मक रूप में प्रस्तुत करता है, इसलिए इसका भाव प्रोत्साहित करने वाला है।"
+    {
+      "id": "reading-comprehension-015",
+      "sub": "english",
+      "question": {
+        "en": "In the passage about Arjun, what does the word 'measure' most nearly mean?",
+        "hi": "अर्जुन से संबंधित गद्यांश में 'measure' शब्द का सबसे निकट अर्थ क्या है?"
+      },
+      "options": {
+        "en": [
+          "A standard or criterion for judging something",
+          "A mathematical instrument",
+          "A fixed length of a book",
+          "A method of printing"
+        ],
+        "hi": [
+          "किसी चीज़ को परखने का मानक या कसौटी",
+          "एक गणितीय उपकरण",
+          "किताब की निश्चित लंबाई",
+          "छपाई की एक विधि"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Here, measure means a standard used to judge whether someone is a good reader.",
+        "hi": "यहाँ measure का अर्थ उस मानक से है जिसका उपयोग यह तय करने के लिए किया जाता है कि कोई व्यक्ति अच्छा पाठक है या नहीं।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
     },
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "reading-comprehension-010",
-    "sub": "english",
-    "question": {
-      "en": "Why did more families begin joining the activity in Meena's colony?",
-      "hi": "मीना की कॉलोनी में अधिक परिवार इस गतिविधि में शामिल क्यों होने लगे?"
-    },
-    "options": {
-      "en": ["They were forced by the local authorities", "They wanted to sell the park", "The visible improvement in the park motivated them", "They wanted to stop the children from playing"],
-      "hi": ["स्थानीय अधिकारियों ने उन्हें मजबूर किया", "वे पार्क बेचना चाहते थे", "पार्क में दिखाई देने वाले सुधार ने उन्हें प्रेरित किया", "वे बच्चों को खेलने से रोकना चाहते थे"]
-    },
-    "answer": 2,
-    "explanation": {
-      "en": "As the park gradually improved, other families saw the positive results and became motivated to participate.",
-      "hi": "पार्क में धीरे-धीरे सुधार देखकर अन्य परिवारों ने सकारात्मक परिणाम देखे और भाग लेने के लिए प्रेरित हुए।"
-    },
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "reading-comprehension-011",
-    "sub": "english",
-    "question": {
-      "en": "According to Meena, what was the greatest change?",
-      "hi": "मीना के अनुसार, सबसे बड़ा बदलाव क्या था?"
-    },
-    "options": {
-      "en": ["The park became larger", "The neighbours developed relationships and a sense of shared responsibility", "The colony built a shopping centre", "The children stopped playing outdoors"],
-      "hi": ["पार्क बड़ा हो गया", "पड़ोसियों के बीच संबंध बने और साझा जिम्मेदारी की भावना विकसित हुई", "कॉलोनी में शॉपिंग सेंटर बनाया गया", "बच्चों ने बाहर खेलना बंद कर दिया"]
-    },
-    "answer": 1,
-    "explanation": {
-      "en": "The passage states that the greatest change was among the neighbours, who began knowing one another and caring for their shared space.",
-      "hi": "गद्यांश के अनुसार सबसे बड़ा बदलाव पड़ोसियों में आया, जो एक-दूसरे को जानने और साझा स्थान की देखभाल करने लगे।"
-    },
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "reading-comprehension-012",
-    "sub": "english",
-    "question": {
-      "en": "Read the passage and answer the question.\n\nArjun believed that reading quickly was the same as reading well. He finished a chapter in minutes, yet he could rarely explain it the next day. His librarian suggested a simple habit: stop after every few pages and write two sentences in his own words. At first Arjun found this slow and irritating. He nearly gave up. After a few weeks, however, he noticed that he remembered characters and ideas clearly and could connect one book with another. He now reads fewer books in a month, but he says each one stays with him. Speed still has its uses, especially when he only needs to find a date or a name, but it is no longer his measure of a good reader.\n\nWhat is the central message of the passage?",
-      "hi": "गद्यांश पढ़ें और प्रश्न का उत्तर दें।\n\nअर्जुन मानता था कि तेजी से पढ़ना ही अच्छी तरह पढ़ना है। वह कुछ ही मिनटों में एक अध्याय पूरा कर लेता था, फिर भी अगले दिन शायद ही उसे समझा पाता था। उसके पुस्तकालयाध्यक्ष ने एक सरल आदत सुझाई: हर कुछ पन्नों के बाद रुककर अपने शब्दों में दो वाक्य लिखना। शुरुआत में अर्जुन को यह धीमा और परेशान करने वाला लगा। उसने लगभग हार मान ली थी। हालांकि, कुछ सप्ताह बाद उसने देखा कि उसे पात्र और विचार स्पष्ट रूप से याद रहने लगे और वह एक पुस्तक को दूसरी पुस्तक से जोड़कर समझ सकता था। अब वह महीने में कम किताबें पढ़ता है, लेकिन उसका कहना है कि हर किताब उसे याद रहती है। गति का अभी भी उपयोग है, विशेषकर जब उसे केवल कोई तारीख या नाम ढूँढ़ना हो, लेकिन अब वह इसे अच्छे पाठक होने का मापदंड नहीं मानता।\n\nइस गद्यांश का मुख्य संदेश क्या है?"
-    },
-    "options": {
-      "en": ["Reading as many books as possible is always best", "Understanding and remembering matter more than reading speed alone", "A reader should never take notes", "Reading quickly guarantees better memory"],
-      "hi": ["जितनी अधिक किताबें पढ़ना संभव हो, उतना हमेशा बेहतर है", "केवल पढ़ने की गति से अधिक महत्वपूर्ण समझना और याद रखना है", "पाठक को कभी नोट्स नहीं बनाने चाहिए", "तेजी से पढ़ना बेहतर याददाश्त की गारंटी देता है"]
-    },
-    "answer": 1,
-    "explanation": {
-      "en": "Arjun learns that careful reading and understanding are more valuable than simply finishing books quickly.",
-      "hi": "अर्जुन सीखता है कि केवल किताबें जल्दी समाप्त करने की तुलना में ध्यानपूर्वक पढ़ना और समझना अधिक महत्वपूर्ण है।"
-    },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reading-comprehension-013",
-    "sub": "english",
-    "question": {
-      "en": "How did Arjun initially react to the librarian's suggestion?",
-      "hi": "पुस्तकालयाध्यक्ष के सुझाव पर अर्जुन की शुरुआती प्रतिक्रिया कैसी थी?"
-    },
-    "options": {
-      "en": ["He found it exciting", "He immediately became an expert", "He ignored the suggestion completely", "He found it slow and irritating"],
-      "hi": ["उसे यह रोमांचक लगा", "वह तुरंत विशेषज्ञ बन गया", "उसने सुझाव को पूरी तरह अनदेखा कर दिया", "उसे यह धीमा और परेशान करने वाला लगा"]
-    },
-    "answer": 3,
-    "explanation": {
-      "en": "The passage states that Arjun initially found the habit slow and irritating and nearly gave up.",
-      "hi": "गद्यांश के अनुसार अर्जुन को शुरुआत में यह आदत धीमी और परेशान करने वाली लगी तथा उसने लगभग हार मान ली थी।"
-    },
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "reading-comprehension-014",
-    "sub": "english",
-    "question": {
-      "en": "According to the passage about Arjun, when can reading speed still be useful?",
-      "hi": "अर्जुन से संबंधित गद्यांश के अनुसार, पढ़ने की गति कब उपयोगी हो सकती है?"
-    },
-    "options": {
-      "en": ["When trying to understand every complex idea deeply", "When memorising an entire book", "When locating a specific date or name", "When avoiding all written notes"],
-      "hi": ["जब प्रत्येक जटिल विचार को गहराई से समझने का प्रयास हो", "जब पूरी किताब याद करनी हो", "जब कोई विशेष तारीख या नाम ढूँढ़ना हो", "जब सभी लिखित नोट्स से बचना हो"]
-    },
-    "answer": 2,
-    "explanation": {
-      "en": "The passage specifically says speed is useful when a reader only needs to locate a date or a name.",
-      "hi": "गद्यांश में स्पष्ट रूप से कहा गया है कि जब पाठक को केवल कोई तारीख या नाम ढूँढ़ना हो, तब गति उपयोगी होती है।"
-    },
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "reading-comprehension-015",
-    "sub": "english",
-    "question": {
-      "en": "In the passage about Arjun, what does the word 'measure' most nearly mean?",
-      "hi": "अर्जुन से संबंधित गद्यांश में 'measure' शब्द का सबसे निकट अर्थ क्या है?"
-    },
-    "options": {
-      "en": ["A standard or criterion for judging something", "A mathematical instrument", "A fixed length of a book", "A method of printing"],
-      "hi": ["किसी चीज़ को परखने का मानक या कसौटी", "एक गणितीय उपकरण", "किताब की निश्चित लंबाई", "छपाई की एक विधि"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "Here, measure means a standard used to judge whether someone is a good reader.",
-      "hi": "यहाँ measure का अर्थ उस मानक से है जिसका उपयोग यह तय करने के लिए किया जाता है कि कोई व्यक्ति अच्छा पाठक है या नहीं।"
-    },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reading-comprehension-016",
-    "sub": "english",
-    "question": {
-      "en": "Which action best applies the lesson learned by Arjun?",
-      "hi": "कौन-सी गतिविधि अर्जुन द्वारा सीखे गए पाठ को सबसे अच्छी तरह लागू करती है?"
-    },
-    "options": {
-      "en": ["Summarising each topic in one's own words", "Reading every page as quickly as possible", "Avoiding difficult books", "Counting the number of pages without understanding them"],
-      "hi": ["प्रत्येक विषय का अपने शब्दों में सारांश लिखना", "हर पन्ने को जितनी जल्दी हो सके पढ़ना", "कठिन किताबों से बचना", "समझे बिना पन्नों की संख्या गिनना"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "Writing a short summary in one's own words encourages active understanding and improves retention.",
-      "hi": "अपने शब्दों में छोटा सारांश लिखने से सक्रिय समझ विकसित होती है और जानकारी लंबे समय तक याद रहती है।"
-    },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  }
-]
+    {
+      "id": "reading-comprehension-016",
+      "sub": "english",
+      "question": {
+        "en": "Which action best applies the lesson learned by Arjun?",
+        "hi": "कौन-सी गतिविधि अर्जुन द्वारा सीखे गए पाठ को सबसे अच्छी तरह लागू करती है?"
+      },
+      "options": {
+        "en": [
+          "Summarising each topic in one's own words",
+          "Reading every page as quickly as possible",
+          "Avoiding difficult books",
+          "Counting the number of pages without understanding them"
+        ],
+        "hi": [
+          "प्रत्येक विषय का अपने शब्दों में सारांश लिखना",
+          "हर पन्ने को जितनी जल्दी हो सके पढ़ना",
+          "कठिन किताबों से बचना",
+          "समझे बिना पन्नों की संख्या गिनना"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Writing a short summary in one's own words encourages active understanding and improves retention.",
+        "hi": "अपने शब्दों में छोटा सारांश लिखने से सक्रिय समझ विकसित होती है और जानकारी लंबे समय तक याद रहती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    }
   ]
 }

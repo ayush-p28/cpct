@@ -8,8 +8,18 @@
         "hi": "कंप्यूटर के किस घटक को सामान्यतः कंप्यूटर का मस्तिष्क कहा जाता है?"
       },
       "options": {
-        "en": ["RAM", "CPU", "Hard Disk", "Motherboard"],
-        "hi": ["रैम", "सीपीयू", "हार्ड डिस्क", "मदरबोर्ड"]
+        "en": [
+          "RAM",
+          "CPU",
+          "Hard Disk",
+          "Motherboard"
+        ],
+        "hi": [
+          "रैम",
+          "सीपीयू",
+          "हार्ड डिस्क",
+          "मदरबोर्ड"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -17,7 +27,7 @@
         "hi": "सीपीयू निर्देशों को संसाधित करता है, गणनाएँ करता है और कंप्यूटर के कार्यों को नियंत्रित करता है। इसलिए इसे कंप्यूटर का मस्तिष्क कहा जाता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-002",
@@ -27,8 +37,18 @@
         "hi": "सीपीयू की कौन-सी इकाई अंकगणितीय और तार्किक क्रियाएँ करती है?"
       },
       "options": {
-        "en": ["Control Unit", "Memory Unit", "Arithmetic Logic Unit", "Input Unit"],
-        "hi": ["कंट्रोल यूनिट", "मेमोरी यूनिट", "अंकगणितीय तर्क इकाई", "इनपुट यूनिट"]
+        "en": [
+          "Control Unit",
+          "Memory Unit",
+          "Arithmetic Logic Unit",
+          "Input Unit"
+        ],
+        "hi": [
+          "कंट्रोल यूनिट",
+          "मेमोरी यूनिट",
+          "अंकगणितीय तर्क इकाई",
+          "इनपुट यूनिट"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -36,7 +56,7 @@
         "hi": "अंकगणितीय तर्क इकाई (ALU) गणितीय गणनाएँ और तार्किक तुलनाएँ करती है, जैसे जोड़ना, घटाना और तुलना करना।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-003",
@@ -46,8 +66,18 @@
         "hi": "निम्नलिखित में से कौन-सा ऑप्टिकल कैरेक्टर रिकग्निशन (OCR) उपकरण है?"
       },
       "options": {
-        "en": ["OCR Scanner", "Plotter", "Speaker", "Joystick"],
-        "hi": ["OCR स्कैनर", "प्लॉटर", "स्पीकर", "जॉयस्टिक"]
+        "en": [
+          "OCR Scanner",
+          "Plotter",
+          "Speaker",
+          "Joystick"
+        ],
+        "hi": [
+          "OCR स्कैनर",
+          "प्लॉटर",
+          "स्पीकर",
+          "जॉयस्टिक"
+        ]
       },
       "answer": 0,
       "explanation": {
@@ -55,7 +85,7 @@
         "hi": "OCR तकनीक स्कैन की गई छवियों में मौजूद मुद्रित या हस्तलिखित अक्षरों को पहचानकर उन्हें मशीन द्वारा पढ़े जाने योग्य टेक्स्ट में बदलती है।"
       },
       "source": "Practice",
-      "difficulty": "High"
+      "difficulty": "Hard"
     },
     {
       "id": "computer-fundamentals-004",
@@ -65,8 +95,18 @@
         "hi": "किस प्रकार का प्रिंटर स्याही वाली रिबन पर भौतिक प्रहार करके कागज पर प्रिंट करता है?"
       },
       "options": {
-        "en": ["Laser Printer", "Inkjet Printer", "Dot Matrix Printer", "Thermal Printer"],
-        "hi": ["लेजर प्रिंटर", "इंकजेट प्रिंटर", "डॉट मैट्रिक्स प्रिंटर", "थर्मल प्रिंटर"]
+        "en": [
+          "Laser Printer",
+          "Inkjet Printer",
+          "Dot Matrix Printer",
+          "Thermal Printer"
+        ],
+        "hi": [
+          "लेजर प्रिंटर",
+          "इंकजेट प्रिंटर",
+          "डॉट मैट्रिक्स प्रिंटर",
+          "थर्मल प्रिंटर"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -74,7 +114,7 @@
         "hi": "डॉट मैट्रिक्स प्रिंटर एक इम्पैक्ट प्रिंटर है। इसका प्रिंट हेड स्याही वाली रिबन पर प्रहार करके बिंदुओं की सहायता से अक्षर और चित्र बनाता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-005",
@@ -84,8 +124,18 @@
         "hi": "पहली पीढ़ी के कंप्यूटरों में मुख्य रूप से किस तकनीक का उपयोग किया जाता था?"
       },
       "options": {
-        "en": ["Transistors", "Vacuum Tubes", "Integrated Circuits", "Microprocessors"],
-        "hi": ["ट्रांजिस्टर", "वैक्यूम ट्यूब", "इंटीग्रेटेड सर्किट", "माइक्रोप्रोसेसर"]
+        "en": [
+          "Transistors",
+          "Vacuum Tubes",
+          "Integrated Circuits",
+          "Microprocessors"
+        ],
+        "hi": [
+          "ट्रांजिस्टर",
+          "वैक्यूम ट्यूब",
+          "इंटीग्रेटेड सर्किट",
+          "माइक्रोप्रोसेसर"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -93,7 +143,7 @@
         "hi": "पहली पीढ़ी के कंप्यूटरों में इलेक्ट्रॉनिक सर्किट के लिए वैक्यूम ट्यूब का उपयोग किया जाता था। ये आकार में बड़े, महंगे और अधिक बिजली की खपत करने वाले थे।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-006",
@@ -103,8 +153,18 @@
         "hi": "कंप्यूटर के प्रमुख आंतरिक घटकों को जोड़ने और उनके बीच संचार स्थापित करने का कार्य कौन-सा घटक करता है?"
       },
       "options": {
-        "en": ["Hard Disk", "Motherboard", "Power Supply Unit", "Monitor"],
-        "hi": ["हार्ड डिस्क", "मदरबोर्ड", "पावर सप्लाई यूनिट", "मॉनिटर"]
+        "en": [
+          "Hard Disk",
+          "Motherboard",
+          "Power Supply Unit",
+          "Monitor"
+        ],
+        "hi": [
+          "हार्ड डिस्क",
+          "मदरबोर्ड",
+          "पावर सप्लाई यूनिट",
+          "मॉनिटर"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -112,7 +172,7 @@
         "hi": "मदरबोर्ड मुख्य सर्किट बोर्ड है, जो सीपीयू, रैम, स्टोरेज और अन्य घटकों को जोड़ने तथा उनके बीच संचार के लिए मार्ग प्रदान करता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-007",
@@ -122,8 +182,18 @@
         "hi": "कंप्यूटर की किस प्रकार की मेमोरी अस्थायी होती है और बिजली बंद होने पर अपना संग्रहीत डेटा खो देती है?"
       },
       "options": {
-        "en": ["ROM", "RAM", "DVD", "Hard Disk"],
-        "hi": ["रोम", "रैम", "डीवीडी", "हार्ड डिस्क"]
+        "en": [
+          "ROM",
+          "RAM",
+          "DVD",
+          "Hard Disk"
+        ],
+        "hi": [
+          "रोम",
+          "रैम",
+          "डीवीडी",
+          "हार्ड डिस्क"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -131,7 +201,7 @@
         "hi": "रैम अस्थायी मेमोरी होती है। यह कंप्यूटर द्वारा वर्तमान में उपयोग किए जा रहे डेटा और निर्देशों को अस्थायी रूप से संग्रहीत करती है और बिजली बंद होने पर डेटा खो देती है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-008",
@@ -141,8 +211,18 @@
         "hi": "डेटा को बनाए रखने के लिए किस प्रकार की रैम को समय-समय पर रिफ्रेश करना आवश्यक होता है?"
       },
       "options": {
-        "en": ["SRAM", "DRAM", "ROM", "PROM"],
-        "hi": ["SRAM", "DRAM", "ROM", "PROM"]
+        "en": [
+          "SRAM",
+          "DRAM",
+          "ROM",
+          "PROM"
+        ],
+        "hi": [
+          "SRAM",
+          "DRAM",
+          "ROM",
+          "PROM"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -150,7 +230,7 @@
         "hi": "डायनेमिक रैम (DRAM) डेटा को कैपेसिटर में संग्रहीत करती है, जिनका चार्ज धीरे-धीरे कम हो जाता है। इसलिए डेटा बनाए रखने के लिए इसे समय-समय पर रिफ्रेश करना पड़ता है।"
       },
       "source": "Practice",
-      "difficulty": "High"
+      "difficulty": "Hard"
     },
     {
       "id": "computer-fundamentals-009",
@@ -179,7 +259,7 @@
         "hi": "PROM का अर्थ प्रोग्रामेबल रीड ओनली मेमोरी है। यह एक नॉन-वोलेटाइल मेमोरी है जिसे उपयोगकर्ता एक बार प्रोग्राम कर सकता है।"
       },
       "source": "Practice",
-      "difficulty": "High"
+      "difficulty": "Hard"
     },
     {
       "id": "computer-fundamentals-010",
@@ -208,7 +288,7 @@
         "hi": "सामान्यतः उपयोग किया जाने वाला आरोही क्रम बाइट, किलोबाइट, मेगाबाइट, गीगाबाइट और टेराबाइट है। प्रत्येक अगली इकाई अधिक स्टोरेज क्षमता दर्शाती है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-011",
@@ -218,8 +298,18 @@
         "hi": "निम्नलिखित विकल्पों में से कौन-सी मेमोरी सबसे तेज होती है?"
       },
       "options": {
-        "en": ["Hard Disk", "RAM", "Cache Memory", "DVD"],
-        "hi": ["हार्ड डिस्क", "रैम", "कैश मेमोरी", "डीवीडी"]
+        "en": [
+          "Hard Disk",
+          "RAM",
+          "Cache Memory",
+          "DVD"
+        ],
+        "hi": [
+          "हार्ड डिस्क",
+          "रैम",
+          "कैश मेमोरी",
+          "डीवीडी"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -227,7 +317,7 @@
         "hi": "कैश मेमोरी एक उच्च गति वाली मेमोरी है, जो सीपीयू के अंदर या उसके पास स्थित होती है। यह बार-बार उपयोग होने वाले डेटा और निर्देशों को संग्रहीत करके एक्सेस समय कम करती है।"
       },
       "source": "Practice",
-      "difficulty": "High"
+      "difficulty": "Hard"
     },
     {
       "id": "computer-fundamentals-012",
@@ -237,8 +327,18 @@
         "hi": "निम्नलिखित में से सेकेंडरी स्टोरेज का उदाहरण कौन-सा है?"
       },
       "options": {
-        "en": ["CPU Register", "Cache Memory", "Hard Disk Drive", "RAM"],
-        "hi": ["सीपीयू रजिस्टर", "कैश मेमोरी", "हार्ड डिस्क ड्राइव", "रैम"]
+        "en": [
+          "CPU Register",
+          "Cache Memory",
+          "Hard Disk Drive",
+          "RAM"
+        ],
+        "hi": [
+          "सीपीयू रजिस्टर",
+          "कैश मेमोरी",
+          "हार्ड डिस्क ड्राइव",
+          "रैम"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -246,7 +346,7 @@
         "hi": "हार्ड डिस्क ड्राइव सेकेंडरी स्टोरेज है। यह फाइलों, एप्लिकेशन और ऑपरेटिंग सिस्टम के डेटा को स्थायी रूप से संग्रहीत करती है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-013",
@@ -256,8 +356,18 @@
         "hi": "निम्नलिखित में से सिस्टम सॉफ्टवेयर का उदाहरण कौन-सा है?"
       },
       "options": {
-        "en": ["Microsoft Word", "Operating System", "Adobe Photoshop", "Calculator Application"],
-        "hi": ["माइक्रोसॉफ्ट वर्ड", "ऑपरेटिंग सिस्टम", "एडोबी फोटोशॉप", "कैलकुलेटर एप्लिकेशन"]
+        "en": [
+          "Microsoft Word",
+          "Operating System",
+          "Adobe Photoshop",
+          "Calculator Application"
+        ],
+        "hi": [
+          "माइक्रोसॉफ्ट वर्ड",
+          "ऑपरेटिंग सिस्टम",
+          "एडोबी फोटोशॉप",
+          "कैलकुलेटर एप्लिकेशन"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -265,7 +375,7 @@
         "hi": "ऑपरेटिंग सिस्टम एक सिस्टम सॉफ्टवेयर है, जो कंप्यूटर हार्डवेयर, मेमोरी, फाइलों और एप्लिकेशन का प्रबंधन करता है तथा उपयोगकर्ताओं को इंटरफेस प्रदान करता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-014",
@@ -275,8 +385,18 @@
         "hi": "किस प्रकार का सॉफ्टवेयर विशेष रूप से अंतिम उपयोगकर्ताओं के कार्यों को पूरा करने के लिए बनाया जाता है?"
       },
       "options": {
-        "en": ["System Software", "Application Software", "Firmware", "Device Driver"],
-        "hi": ["सिस्टम सॉफ्टवेयर", "एप्लिकेशन सॉफ्टवेयर", "फर्मवेयर", "डिवाइस ड्राइवर"]
+        "en": [
+          "System Software",
+          "Application Software",
+          "Firmware",
+          "Device Driver"
+        ],
+        "hi": [
+          "सिस्टम सॉफ्टवेयर",
+          "एप्लिकेशन सॉफ्टवेयर",
+          "फर्मवेयर",
+          "डिवाइस ड्राइवर"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -284,7 +404,7 @@
         "hi": "एप्लिकेशन सॉफ्टवेयर उपयोगकर्ताओं को दस्तावेज़ संपादन, गणना, प्रेजेंटेशन और इमेज एडिटिंग जैसे विशिष्ट कार्य करने में सहायता करता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-015",
@@ -294,8 +414,18 @@
         "hi": "कौन-सा सॉफ्टवेयर उच्च स्तरीय भाषा के पूरे प्रोग्राम को निष्पादन से पहले मशीन कोड में अनुवादित करता है?"
       },
       "options": {
-        "en": ["Interpreter", "Compiler", "Assembler", "Debugger"],
-        "hi": ["इंटरप्रेटर", "कंपाइलर", "असेंबलर", "डिबगर"]
+        "en": [
+          "Interpreter",
+          "Compiler",
+          "Assembler",
+          "Debugger"
+        ],
+        "hi": [
+          "इंटरप्रेटर",
+          "कंपाइलर",
+          "असेंबलर",
+          "डिबगर"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -303,7 +433,7 @@
         "hi": "कंपाइलर निष्पादन से पहले सोर्स प्रोग्राम को मशीन कोड या किसी अन्य टारगेट फॉर्म में अनुवादित करता है। इंटरप्रेटर सामान्यतः रनटाइम के दौरान निर्देशों का अनुवाद और निष्पादन करता है।"
       },
       "source": "Practice",
-      "difficulty": "High"
+      "difficulty": "Hard"
     },
     {
       "id": "computer-fundamentals-016",
@@ -313,8 +443,18 @@
         "hi": "कौन-सी भाषा बाइनरी अंकों (0 और 1) का उपयोग करती है, जिन्हें कंप्यूटर का प्रोसेसर सीधे समझता है?"
       },
       "options": {
-        "en": ["High-Level Language", "Assembly Language", "Machine Language", "Scripting Language"],
-        "hi": ["हाई-लेवल भाषा", "असेंबली भाषा", "मशीन भाषा", "स्क्रिप्टिंग भाषा"]
+        "en": [
+          "High-Level Language",
+          "Assembly Language",
+          "Machine Language",
+          "Scripting Language"
+        ],
+        "hi": [
+          "हाई-लेवल भाषा",
+          "असेंबली भाषा",
+          "मशीन भाषा",
+          "स्क्रिप्टिंग भाषा"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -322,7 +462,7 @@
         "hi": "मशीन भाषा बाइनरी निर्देशों से बनी होती है, जिन्हें प्रोसेसर किसी अन्य प्रोग्रामिंग भाषा से अनुवाद किए बिना सीधे निष्पादित कर सकता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "computer-fundamentals-017",
@@ -351,7 +491,7 @@
         "hi": "ओपन-सोर्स सॉफ्टवेयर का सोर्स कोड ऐसे लाइसेंस के अंतर्गत उपलब्ध होता है, जो लाइसेंस की शर्तों के अनुसार उपयोगकर्ताओं को उसका निरीक्षण, संशोधन और पुनर्वितरण करने की अनुमति देता है।"
       },
       "source": "Practice",
-      "difficulty": "High"
+      "difficulty": "Hard"
     },
     {
       "id": "computer-fundamentals-018",
@@ -380,26 +520,36 @@
         "hi": "BIOS या UEFI नॉन-वोलेटाइल मेमोरी में संग्रहीत फर्मवेयर है। यह हार्डवेयर को प्रारंभ करता है और बूट प्रक्रिया के दौरान कंप्यूटर को चालू होने में सहायता करता है।"
       },
       "source": "Practice",
-      "difficulty": "High"
+      "difficulty": "Hard"
     },
     {
-  "id": "computer-fundamentals-036",
-  "sub": "hardware",
-  "question": {
-    "en": "Which device provides temporary backup power to a computer during a power failure?",
-    "hi": "बिजली जाने पर कौन-सा उपकरण कंप्यूटर को अस्थायी बैकअप बिजली प्रदान करता है?"
-  },
-  "options": {
-    "en": ["UPS", "Scanner", "Modem", "Plotter"],
-    "hi": ["UPS", "स्कैनर", "मॉडेम", "प्लॉटर"]
-  },
-  "answer": 0,
-  "explanation": {
-    "en": "An Uninterruptible Power Supply (UPS) provides temporary power and helps protect equipment from sudden power interruptions.",
-    "hi": "अनइंटरप्टिबल पावर सप्लाई (UPS) अस्थायी बिजली प्रदान करती है और अचानक बिजली जाने से उपकरणों की सुरक्षा में मदद करती है।"
-  },
-  "source": "Practice",
-  "difficulty": "Moderate"
-}
+      "id": "computer-fundamentals-036",
+      "sub": "hardware",
+      "question": {
+        "en": "Which device provides temporary backup power to a computer during a power failure?",
+        "hi": "बिजली जाने पर कौन-सा उपकरण कंप्यूटर को अस्थायी बैकअप बिजली प्रदान करता है?"
+      },
+      "options": {
+        "en": [
+          "UPS",
+          "Scanner",
+          "Modem",
+          "Plotter"
+        ],
+        "hi": [
+          "UPS",
+          "स्कैनर",
+          "मॉडेम",
+          "प्लॉटर"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "An Uninterruptible Power Supply (UPS) provides temporary power and helps protect equipment from sudden power interruptions.",
+        "hi": "अनइंटरप्टिबल पावर सप्लाई (UPS) अस्थायी बिजली प्रदान करती है और अचानक बिजली जाने से उपकरणों की सुरक्षा में मदद करती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    }
   ]
 }

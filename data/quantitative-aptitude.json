@@ -8,8 +8,18 @@
         "hi": "पाँच संख्याओं का औसत 24 है। यदि चार संख्याएँ 18, 22, 26 और 30 हैं, तो पाँचवीं संख्या क्या होगी?"
       },
       "options": {
-        "en": ["20", "24", "28", "30"],
-        "hi": ["20", "24", "28", "30"]
+        "en": [
+          "20",
+          "24",
+          "28",
+          "30"
+        ],
+        "hi": [
+          "20",
+          "24",
+          "28",
+          "30"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -17,7 +27,7 @@
         "hi": "पाँच संख्याओं का कुल योग = 24 × 5 = 120। चार संख्याओं का योग = 18 + 22 + 26 + 30 = 96। पाँचवीं संख्या = 120 − 96 = 24।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "quantitative-aptitude-002",
@@ -27,8 +37,18 @@
         "hi": "एक ट्रेन 3 घंटे में 180 किलोमीटर की दूरी तय करती है। इसकी औसत गति कितनी है?"
       },
       "options": {
-        "en": ["45 km/h", "50 km/h", "60 km/h", "75 km/h"],
-        "hi": ["45 किमी/घंटा", "50 किमी/घंटा", "60 किमी/घंटा", "75 किमी/घंटा"]
+        "en": [
+          "45 km/h",
+          "50 km/h",
+          "60 km/h",
+          "75 km/h"
+        ],
+        "hi": [
+          "45 किमी/घंटा",
+          "50 किमी/घंटा",
+          "60 किमी/घंटा",
+          "75 किमी/घंटा"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -46,8 +66,18 @@
         "hi": "एक विद्यार्थी 450 में से 360 अंक प्राप्त करता है। उसका प्रतिशत कितना है?"
       },
       "options": {
-        "en": ["70%", "75%", "80%", "85%"],
-        "hi": ["70%", "75%", "80%", "85%"]
+        "en": [
+          "70%",
+          "75%",
+          "80%",
+          "85%"
+        ],
+        "hi": [
+          "70%",
+          "75%",
+          "80%",
+          "85%"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -65,8 +95,18 @@
         "hi": "एक कक्षा में लड़कों और लड़कियों का अनुपात 3:2 है। यदि कुल 40 विद्यार्थी हैं, तो लड़कियों की संख्या कितनी है?"
       },
       "options": {
-        "en": ["12", "16", "20", "24"],
-        "hi": ["12", "16", "20", "24"]
+        "en": [
+          "12",
+          "16",
+          "20",
+          "24"
+        ],
+        "hi": [
+          "12",
+          "16",
+          "20",
+          "24"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -74,7 +114,7 @@
         "hi": "अनुपात के कुल भाग = 3 + 2 = 5। लड़कियों की संख्या = (2 ÷ 5) × 40 = 16।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "quantitative-aptitude-005",
@@ -84,8 +124,18 @@
         "hi": "एक दुकान ने सोमवार को 120 और मंगलवार को 150 नोटबुक बेचीं। बिक्री में कितने प्रतिशत की वृद्धि हुई?"
       },
       "options": {
-        "en": ["20%", "25%", "30%", "35%"],
-        "hi": ["20%", "25%", "30%", "35%"]
+        "en": [
+          "20%",
+          "25%",
+          "30%",
+          "35%"
+        ],
+        "hi": [
+          "20%",
+          "25%",
+          "30%",
+          "35%"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -93,7 +143,7 @@
         "hi": "वृद्धि = 150 − 120 = 30। प्रतिशत वृद्धि = (30 ÷ 120) × 100 = 25%।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "quantitative-aptitude-006",
@@ -103,8 +153,18 @@
         "hi": "एक दुकान की लगातार तीन महीनों की बिक्री ₹12,000, ₹15,000 और ₹18,000 है। औसत मासिक बिक्री कितनी है?"
       },
       "options": {
-        "en": ["₹13,000", "₹14,000", "₹15,000", "₹16,000"],
-        "hi": ["₹13,000", "₹14,000", "₹15,000", "₹16,000"]
+        "en": [
+          "₹13,000",
+          "₹14,000",
+          "₹15,000",
+          "₹16,000"
+        ],
+        "hi": [
+          "₹13,000",
+          "₹14,000",
+          "₹15,000",
+          "₹16,000"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -114,178 +174,498 @@
       "source": "Practice",
       "difficulty": "Easy"
     },
-    [
-  {
-    "id": "quantitative-aptitude-007",
-    "sub": "arithmetic",
-    "question": {"en": "How many terms are there in the arithmetic progression 3, 7, 11, 15, ... , 47?", "hi": "समांतर श्रेणी 3, 7, 11, 15, ... , 47 में कुल कितने पद हैं?"},
-    "options": {"en": ["12", "11", "10", "13"], "hi": ["12", "11", "10", "13"]},
-    "answer": 0,
-    "explanation": {"en": "The first term is 3 and the common difference is 4. Using the nth-term formula, n = (47 - 3)/4 + 1 = 12.", "hi": "पहला पद 3 और सार्व अंतर 4 है। nवें पद के सूत्र से n = (47 - 3)/4 + 1 = 12।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-008",
-    "sub": "arithmetic",
-    "question": {"en": "The sum of the first n natural numbers is 78. What is the value of n?", "hi": "पहली n प्राकृतिक संख्याओं का योग 78 है। n का मान क्या है?"},
-    "options": {"en": ["12", "11", "13", "14"], "hi": ["12", "11", "13", "14"]},
-    "answer": 0,
-    "explanation": {"en": "Using n(n + 1)/2 = 78, we get n(n + 1) = 156. Since 12 × 13 = 156, n = 12.", "hi": "n(n + 1)/2 = 78 से n(n + 1) = 156 मिलता है। चूँकि 12 × 13 = 156, इसलिए n = 12।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-009",
-    "sub": "arithmetic",
-    "question": {"en": "What are the roots of the quadratic equation x² - 7x + 12 = 0?", "hi": "द्विघात समीकरण x² - 7x + 12 = 0 के मूल क्या हैं?"},
-    "options": {"en": ["1 and 12", "2 and 6", "3 and 4", "5 and 2"], "hi": ["1 और 12", "2 और 6", "3 और 4", "5 और 2"]},
-    "answer": 2,
-    "explanation": {"en": "Factorising gives x² - 7x + 12 = (x - 3)(x - 4). Therefore, the roots are x = 3 and x = 4.", "hi": "गुणनखंड करने पर x² - 7x + 12 = (x - 3)(x - 4) मिलता है। अतः मूल x = 3 और x = 4 हैं।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-010",
-    "sub": "arithmetic",
-    "question": {"en": "What is the value of sin 30° + cos 60°?", "hi": "sin 30° + cos 60° का मान क्या है?"},
-    "options": {"en": ["0", "1/2", "1", "2"], "hi": ["0", "1/2", "1", "2"]},
-    "answer": 2,
-    "explanation": {"en": "sin 30° = 1/2 and cos 60° = 1/2. Their sum is 1.", "hi": "sin 30° = 1/2 और cos 60° = 1/2 है। इनका योग 1 है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-011",
-    "sub": "arithmetic",
-    "question": {"en": "Which of the following is the correct trigonometric identity?", "hi": "निम्नलिखित में से कौन-सी त्रिकोणमितीय सर्वसमिका सही है?"},
-    "options": {"en": ["1 + tan²θ = sec²θ", "1 + sin²θ = cos²θ", "1 + cot²θ = cosec²θ", "1 + sec²θ = tan²θ"], "hi": ["1 + tan²θ = sec²θ", "1 + sin²θ = cos²θ", "1 + cot²θ = cosec²θ", "1 + sec²θ = tan²θ"]},
-    "answer": 2,
-    "explanation": {"en": "The identity 1 + cot²θ = cosec²θ is a standard Pythagorean trigonometric identity. Option 1 is also a valid identity, so this question has two correct options as written.", "hi": "1 + cot²θ = cosec²θ एक मानक पाइथागोरस त्रिकोणमितीय सर्वसमिका है। विकल्प 1 भी सही सर्वसमिका है, इसलिए मूल प्रश्न में दो सही विकल्प हैं।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-012",
-    "sub": "arithmetic",
-    "question": {"en": "How many real roots does the equation x² + 4 = 0 have?", "hi": "समीकरण x² + 4 = 0 के कितने वास्तविक मूल हैं?"},
-    "options": {"en": ["Two", "One", "Zero", "Infinitely many"], "hi": ["दो", "एक", "शून्य", "अनंत"]}
-    ,
-    "answer": 2,
-    "explanation": {"en": "The equation requires x² = -4. Since the square of a real number cannot be negative, there are no real roots.", "hi": "इस समीकरण से x² = -4 प्राप्त होता है। किसी वास्तविक संख्या का वर्ग ऋणात्मक नहीं हो सकता, इसलिए इसका कोई वास्तविक मूल नहीं है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-013",
-    "sub": "arithmetic",
-    "question": {"en": "Two fair dice are rolled together. What is the probability that their sum is 9?", "hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। उनके अंकों का योग 9 होने की प्रायिकता क्या है?"},
-    "options": {"en": ["1/9", "1/6", "1/12", "1/4"], "hi": ["1/9", "1/6", "1/12", "1/4"]},
-    "answer": 0,
-    "explanation": {"en": "There are 36 equally likely outcomes. Four outcomes give a sum of 9: (3,6), (4,5), (5,4) and (6,3). Probability = 4/36 = 1/9.", "hi": "कुल 36 समान रूप से संभावित परिणाम हैं। चार परिणामों में योग 9 आता है: (3,6), (4,5), (5,4) और (6,3)। प्रायिकता = 4/36 = 1/9।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-014",
-    "sub": "arithmetic",
-    "question": {"en": "Simplify the ratio 36:84 to its lowest terms.", "hi": "अनुपात 36:84 को उसके सरलतम रूप में व्यक्त करें।"},
-    "options": {"en": ["2:7", "4:7", "6:14", "3:7"], "hi": ["2:7", "4:7", "6:14", "3:7"]},
-    "answer": 3,
-    "explanation": {"en": "The HCF of 36 and 84 is 12. Dividing both terms by 12 gives 3:7.", "hi": "36 और 84 का महत्तम समापवर्तक 12 है। दोनों पदों को 12 से भाग देने पर 3:7 मिलता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "quantitative-aptitude-015",
-    "sub": "arithmetic",
-    "question": {"en": "Find the next number in the series: 1, 8, 27, 64, __.", "hi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 8, 27, 64, __।"},
-    "options": {"en": ["100", "125", "144", "216"], "hi": ["100", "125", "144", "216"]},
-    "answer": 1,
-    "explanation": {"en": "These are cubes of consecutive natural numbers: 1³, 2³, 3³ and 4³. The next term is 5³ = 125.", "hi": "ये क्रमागत प्राकृतिक संख्याओं के घन हैं: 1³, 2³, 3³ और 4³। अगला पद 5³ = 125 है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "quantitative-aptitude-016",
-    "sub": "arithmetic",
-    "question": {"en": "How many numbers in the list 4, 8, 12, 16, 20, 24 are multiples of 8?", "hi": "सूची 4, 8, 12, 16, 20, 24 में कितनी संख्याएँ 8 के गुणज हैं?"},
-    "options": {"en": ["2", "4", "5", "3"], "hi": ["2", "4", "5", "3"]},
-    "answer": 3,
-    "explanation": {"en": "The multiples of 8 in the list are 8, 16 and 24. Therefore, there are three such numbers.", "hi": "सूची में 8 के गुणज 8, 16 और 24 हैं। इसलिए ऐसी कुल तीन संख्याएँ हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "quantitative-aptitude-017",
-    "sub": "arithmetic",
-    "question": {"en": "A quadratic polynomial passes through the points (1,1), (2,4) and (3,9). Which expression represents the polynomial?", "hi": "एक द्विघात बहुपद बिंदुओं (1,1), (2,4) और (3,9) से होकर गुजरता है। कौन-सा व्यंजक इस बहुपद को दर्शाता है?"},
-    "options": {"en": ["x² + 1", "2x²", "x² - 1", "x²"], "hi": ["x² + 1", "2x²", "x² - 1", "x²"]},
-    "answer": 3,
-    "explanation": {"en": "The expression x² gives 1, 4 and 9 when x is 1, 2 and 3 respectively. It matches all three points.", "hi": "x का मान क्रमशः 1, 2 और 3 रखने पर x² का मान 1, 4 और 9 मिलता है। यह तीनों बिंदुओं से मेल खाता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-018",
-    "sub": "percentage",
-    "question": {"en": "What is 25% of 480?", "hi": "480 का 25% कितना है?"},
-    "options": {"en": ["120", "100", "140", "150"], "hi": ["120", "100", "140", "150"]},
-    "answer": 0,
-    "explanation": {"en": "25% is one-fourth. Therefore, 480 ÷ 4 = 120.", "hi": "25% का अर्थ एक-चौथाई है। इसलिए 480 ÷ 4 = 120।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "quantitative-aptitude-019",
-    "sub": "percentage",
-    "question": {"en": "An article is purchased for ₹400 and sold for ₹500. What is the profit percentage?", "hi": "एक वस्तु ₹400 में खरीदी जाती है और ₹500 में बेची जाती है। लाभ प्रतिशत कितना है?"},
-    "options": {"en": ["25%", "20%", "30%", "15%"], "hi": ["25%", "20%", "30%", "15%"]},
-    "answer": 0,
-    "explanation": {"en": "Profit = 500 - 400 = ₹100. Profit percentage = (100/400) × 100 = 25%.", "hi": "लाभ = 500 - 400 = ₹100। लाभ प्रतिशत = (100/400) × 100 = 25%।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "quantitative-aptitude-020",
-    "sub": "arithmetic",
-    "question": {"en": "A can complete a job in 12 days and B can complete the same job in 24 days. How many days will they take if they work together at constant rates?", "hi": "A किसी काम को 12 दिनों में और B उसी काम को 24 दिनों में पूरा कर सकता है। यदि दोनों समान गति से साथ काम करें, तो काम कितने दिनों में पूरा होगा?"},
-    "options": {"en": ["6 days", "12 days", "8 days", "18 days"], "hi": ["6 दिन", "12 दिन", "8 दिन", "18 दिन"]},
-    "answer": 2,
-    "explanation": {"en": "A's one-day work is 1/12 and B's is 1/24. Together they complete 1/12 + 1/24 = 1/8 of the work per day, so the job takes 8 days.", "hi": "A का एक दिन का काम 1/12 और B का 1/24 है। दोनों मिलकर प्रतिदिन 1/12 + 1/24 = 1/8 काम करते हैं। इसलिए पूरा काम 8 दिनों में होगा।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-021",
-    "sub": "arithmetic",
-    "question": {"en": "Calculate the simple interest on ₹5,000 at 8% per annum for 3 years.", "hi": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।"},
-    "options": {"en": ["₹1,200", "₹1,000", "₹1,400", "₹1,500"], "hi": ["₹1,200", "₹1,000", "₹1,400", "₹1,500"]},
-    "answer": 0,
-    "explanation": {"en": "Simple Interest = (Principal × Rate × Time)/100 = (5000 × 8 × 3)/100 = ₹1,200.", "hi": "साधारण ब्याज = (मूलधन × दर × समय)/100 = (5000 × 8 × 3)/100 = ₹1,200।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "quantitative-aptitude-022",
-    "sub": "arithmetic",
-    "question": {"en": "Find the highest common factor (HCF) of 48 and 64.", "hi": "48 और 64 का महत्तम समापवर्तक (HCF) ज्ञात करें।"},
-    "options": {"en": ["16", "8", "12", "24"], "hi": ["16", "8", "12", "24"]},
-    "answer": 0,
-    "explanation": {"en": "Since 48 = 16 × 3 and 64 = 16 × 4, the greatest common factor is 16.", "hi": "चूँकि 48 = 16 × 3 और 64 = 16 × 4 है, इसलिए महत्तम समापवर्तक 16 है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "quantitative-aptitude-023",
-    "sub": "arithmetic",
-    "question": {"en": "Find the least common multiple (LCM) of 12 and 18.", "hi": "12 और 18 का लघुत्तम समापवर्त्य (LCM) ज्ञात करें।"},
-    "options": {"en": ["18", "24", "36", "72"], "hi": ["18", "24", "36", "72"]},
-    "answer": 2,
-    "explanation": {"en": "The multiples of 12 include 12, 24 and 36. The multiples of 18 include 18 and 36. The smallest common multiple is 36.", "hi": "12 के गुणजों में 12, 24 और 36 शामिल हैं। 18 के गुणजों में 18 और 36 शामिल हैं। सबसे छोटा समान गुणज 36 है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  }
-]
+    {
+      "id": "quantitative-aptitude-007",
+      "sub": "arithmetic",
+      "question": {
+        "en": "How many terms are there in the arithmetic progression 3, 7, 11, 15, ... , 47?",
+        "hi": "समांतर श्रेणी 3, 7, 11, 15, ... , 47 में कुल कितने पद हैं?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "11",
+          "10",
+          "13"
+        ],
+        "hi": [
+          "12",
+          "11",
+          "10",
+          "13"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "The first term is 3 and the common difference is 4. Using the nth-term formula, n = (47 - 3)/4 + 1 = 12.",
+        "hi": "पहला पद 3 और सार्व अंतर 4 है। nवें पद के सूत्र से n = (47 - 3)/4 + 1 = 12।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-008",
+      "sub": "arithmetic",
+      "question": {
+        "en": "The sum of the first n natural numbers is 78. What is the value of n?",
+        "hi": "पहली n प्राकृतिक संख्याओं का योग 78 है। n का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "11",
+          "13",
+          "14"
+        ],
+        "hi": [
+          "12",
+          "11",
+          "13",
+          "14"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Using n(n + 1)/2 = 78, we get n(n + 1) = 156. Since 12 × 13 = 156, n = 12.",
+        "hi": "n(n + 1)/2 = 78 से n(n + 1) = 156 मिलता है। चूँकि 12 × 13 = 156, इसलिए n = 12।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-009",
+      "sub": "arithmetic",
+      "question": {
+        "en": "What are the roots of the quadratic equation x² - 7x + 12 = 0?",
+        "hi": "द्विघात समीकरण x² - 7x + 12 = 0 के मूल क्या हैं?"
+      },
+      "options": {
+        "en": [
+          "1 and 12",
+          "2 and 6",
+          "3 and 4",
+          "5 and 2"
+        ],
+        "hi": [
+          "1 और 12",
+          "2 और 6",
+          "3 और 4",
+          "5 और 2"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Factorising gives x² - 7x + 12 = (x - 3)(x - 4). Therefore, the roots are x = 3 and x = 4.",
+        "hi": "गुणनखंड करने पर x² - 7x + 12 = (x - 3)(x - 4) मिलता है। अतः मूल x = 3 और x = 4 हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-010",
+      "sub": "arithmetic",
+      "question": {
+        "en": "What is the value of sin 30° + cos 60°?",
+        "hi": "sin 30° + cos 60° का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "0",
+          "1/2",
+          "1",
+          "2"
+        ],
+        "hi": [
+          "0",
+          "1/2",
+          "1",
+          "2"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "sin 30° = 1/2 and cos 60° = 1/2. Their sum is 1.",
+        "hi": "sin 30° = 1/2 और cos 60° = 1/2 है। इनका योग 1 है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-011",
+      "sub": "arithmetic",
+      "question": {
+        "en": "Which of the following is the correct trigonometric identity?",
+        "hi": "निम्नलिखित में से कौन-सी त्रिकोणमितीय सर्वसमिका सही है?"
+      },
+      "options": {
+        "en": [
+          "1 + tan²θ = sec²θ",
+          "1 + sin²θ = cos²θ",
+          "1 + cot²θ = cosec²θ",
+          "1 + sec²θ = tan²θ"
+        ],
+        "hi": [
+          "1 + tan²θ = sec²θ",
+          "1 + sin²θ = cos²θ",
+          "1 + cot²θ = cosec²θ",
+          "1 + sec²θ = tan²θ"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The identity 1 + cot²θ = cosec²θ is a standard Pythagorean trigonometric identity. Option 1 is also a valid identity, so this question has two correct options as written.",
+        "hi": "1 + cot²θ = cosec²θ एक मानक पाइथागोरस त्रिकोणमितीय सर्वसमिका है। विकल्प 1 भी सही सर्वसमिका है, इसलिए मूल प्रश्न में दो सही विकल्प हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-012",
+      "sub": "arithmetic",
+      "question": {
+        "en": "How many real roots does the equation x² + 4 = 0 have?",
+        "hi": "समीकरण x² + 4 = 0 के कितने वास्तविक मूल हैं?"
+      },
+      "options": {
+        "en": [
+          "Two",
+          "One",
+          "Zero",
+          "Infinitely many"
+        ],
+        "hi": [
+          "दो",
+          "एक",
+          "शून्य",
+          "अनंत"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The equation requires x² = -4. Since the square of a real number cannot be negative, there are no real roots.",
+        "hi": "इस समीकरण से x² = -4 प्राप्त होता है। किसी वास्तविक संख्या का वर्ग ऋणात्मक नहीं हो सकता, इसलिए इसका कोई वास्तविक मूल नहीं है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-013",
+      "sub": "arithmetic",
+      "question": {
+        "en": "Two fair dice are rolled together. What is the probability that their sum is 9?",
+        "hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। उनके अंकों का योग 9 होने की प्रायिकता क्या है?"
+      },
+      "options": {
+        "en": [
+          "1/9",
+          "1/6",
+          "1/12",
+          "1/4"
+        ],
+        "hi": [
+          "1/9",
+          "1/6",
+          "1/12",
+          "1/4"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "There are 36 equally likely outcomes. Four outcomes give a sum of 9: (3,6), (4,5), (5,4) and (6,3). Probability = 4/36 = 1/9.",
+        "hi": "कुल 36 समान रूप से संभावित परिणाम हैं। चार परिणामों में योग 9 आता है: (3,6), (4,5), (5,4) और (6,3)। प्रायिकता = 4/36 = 1/9।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-014",
+      "sub": "arithmetic",
+      "question": {
+        "en": "Simplify the ratio 36:84 to its lowest terms.",
+        "hi": "अनुपात 36:84 को उसके सरलतम रूप में व्यक्त करें।"
+      },
+      "options": {
+        "en": [
+          "2:7",
+          "4:7",
+          "6:14",
+          "3:7"
+        ],
+        "hi": [
+          "2:7",
+          "4:7",
+          "6:14",
+          "3:7"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The HCF of 36 and 84 is 12. Dividing both terms by 12 gives 3:7.",
+        "hi": "36 और 84 का महत्तम समापवर्तक 12 है। दोनों पदों को 12 से भाग देने पर 3:7 मिलता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "quantitative-aptitude-015",
+      "sub": "arithmetic",
+      "question": {
+        "en": "Find the next number in the series: 1, 8, 27, 64, __.",
+        "hi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 8, 27, 64, __।"
+      },
+      "options": {
+        "en": [
+          "100",
+          "125",
+          "144",
+          "216"
+        ],
+        "hi": [
+          "100",
+          "125",
+          "144",
+          "216"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "These are cubes of consecutive natural numbers: 1³, 2³, 3³ and 4³. The next term is 5³ = 125.",
+        "hi": "ये क्रमागत प्राकृतिक संख्याओं के घन हैं: 1³, 2³, 3³ और 4³। अगला पद 5³ = 125 है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "quantitative-aptitude-016",
+      "sub": "arithmetic",
+      "question": {
+        "en": "How many numbers in the list 4, 8, 12, 16, 20, 24 are multiples of 8?",
+        "hi": "सूची 4, 8, 12, 16, 20, 24 में कितनी संख्याएँ 8 के गुणज हैं?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "4",
+          "5",
+          "3"
+        ],
+        "hi": [
+          "2",
+          "4",
+          "5",
+          "3"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The multiples of 8 in the list are 8, 16 and 24. Therefore, there are three such numbers.",
+        "hi": "सूची में 8 के गुणज 8, 16 और 24 हैं। इसलिए ऐसी कुल तीन संख्याएँ हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "quantitative-aptitude-017",
+      "sub": "arithmetic",
+      "question": {
+        "en": "A quadratic polynomial passes through the points (1,1), (2,4) and (3,9). Which expression represents the polynomial?",
+        "hi": "एक द्विघात बहुपद बिंदुओं (1,1), (2,4) और (3,9) से होकर गुजरता है। कौन-सा व्यंजक इस बहुपद को दर्शाता है?"
+      },
+      "options": {
+        "en": [
+          "x² + 1",
+          "2x²",
+          "x² - 1",
+          "x²"
+        ],
+        "hi": [
+          "x² + 1",
+          "2x²",
+          "x² - 1",
+          "x²"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The expression x² gives 1, 4 and 9 when x is 1, 2 and 3 respectively. It matches all three points.",
+        "hi": "x का मान क्रमशः 1, 2 और 3 रखने पर x² का मान 1, 4 और 9 मिलता है। यह तीनों बिंदुओं से मेल खाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-018",
+      "sub": "percentage",
+      "question": {
+        "en": "What is 25% of 480?",
+        "hi": "480 का 25% कितना है?"
+      },
+      "options": {
+        "en": [
+          "120",
+          "100",
+          "140",
+          "150"
+        ],
+        "hi": [
+          "120",
+          "100",
+          "140",
+          "150"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "25% is one-fourth. Therefore, 480 ÷ 4 = 120.",
+        "hi": "25% का अर्थ एक-चौथाई है। इसलिए 480 ÷ 4 = 120।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "quantitative-aptitude-019",
+      "sub": "percentage",
+      "question": {
+        "en": "An article is purchased for ₹400 and sold for ₹500. What is the profit percentage?",
+        "hi": "एक वस्तु ₹400 में खरीदी जाती है और ₹500 में बेची जाती है। लाभ प्रतिशत कितना है?"
+      },
+      "options": {
+        "en": [
+          "25%",
+          "20%",
+          "30%",
+          "15%"
+        ],
+        "hi": [
+          "25%",
+          "20%",
+          "30%",
+          "15%"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Profit = 500 - 400 = ₹100. Profit percentage = (100/400) × 100 = 25%.",
+        "hi": "लाभ = 500 - 400 = ₹100। लाभ प्रतिशत = (100/400) × 100 = 25%।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "quantitative-aptitude-020",
+      "sub": "arithmetic",
+      "question": {
+        "en": "A can complete a job in 12 days and B can complete the same job in 24 days. How many days will they take if they work together at constant rates?",
+        "hi": "A किसी काम को 12 दिनों में और B उसी काम को 24 दिनों में पूरा कर सकता है। यदि दोनों समान गति से साथ काम करें, तो काम कितने दिनों में पूरा होगा?"
+      },
+      "options": {
+        "en": [
+          "6 days",
+          "12 days",
+          "8 days",
+          "18 days"
+        ],
+        "hi": [
+          "6 दिन",
+          "12 दिन",
+          "8 दिन",
+          "18 दिन"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "A's one-day work is 1/12 and B's is 1/24. Together they complete 1/12 + 1/24 = 1/8 of the work per day, so the job takes 8 days.",
+        "hi": "A का एक दिन का काम 1/12 और B का 1/24 है। दोनों मिलकर प्रतिदिन 1/12 + 1/24 = 1/8 काम करते हैं। इसलिए पूरा काम 8 दिनों में होगा।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-021",
+      "sub": "arithmetic",
+      "question": {
+        "en": "Calculate the simple interest on ₹5,000 at 8% per annum for 3 years.",
+        "hi": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।"
+      },
+      "options": {
+        "en": [
+          "₹1,200",
+          "₹1,000",
+          "₹1,400",
+          "₹1,500"
+        ],
+        "hi": [
+          "₹1,200",
+          "₹1,000",
+          "₹1,400",
+          "₹1,500"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Simple Interest = (Principal × Rate × Time)/100 = (5000 × 8 × 3)/100 = ₹1,200.",
+        "hi": "साधारण ब्याज = (मूलधन × दर × समय)/100 = (5000 × 8 × 3)/100 = ₹1,200।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "quantitative-aptitude-022",
+      "sub": "arithmetic",
+      "question": {
+        "en": "Find the highest common factor (HCF) of 48 and 64.",
+        "hi": "48 और 64 का महत्तम समापवर्तक (HCF) ज्ञात करें।"
+      },
+      "options": {
+        "en": [
+          "16",
+          "8",
+          "12",
+          "24"
+        ],
+        "hi": [
+          "16",
+          "8",
+          "12",
+          "24"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Since 48 = 16 × 3 and 64 = 16 × 4, the greatest common factor is 16.",
+        "hi": "चूँकि 48 = 16 × 3 और 64 = 16 × 4 है, इसलिए महत्तम समापवर्तक 16 है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "quantitative-aptitude-023",
+      "sub": "arithmetic",
+      "question": {
+        "en": "Find the least common multiple (LCM) of 12 and 18.",
+        "hi": "12 और 18 का लघुत्तम समापवर्त्य (LCM) ज्ञात करें।"
+      },
+      "options": {
+        "en": [
+          "18",
+          "24",
+          "36",
+          "72"
+        ],
+        "hi": [
+          "18",
+          "24",
+          "36",
+          "72"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The multiples of 12 include 12, 24 and 36. The multiples of 18 include 18 and 36. The smallest common multiple is 36.",
+        "hi": "12 के गुणजों में 12, 24 और 36 शामिल हैं। 18 के गुणजों में 18 और 36 शामिल हैं। सबसे छोटा समान गुणज 36 है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    }
   ]
 }

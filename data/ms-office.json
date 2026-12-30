@@ -8,8 +8,18 @@
         "hi": "माइक्रोसॉफ्ट वर्ड में पेज ब्रेक डालने के लिए किस कीबोर्ड शॉर्टकट का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["Ctrl + Enter", "Alt + Enter", "Shift + Enter", "Ctrl + Shift + Enter"],
-        "hi": ["Ctrl + Enter", "Alt + Enter", "Shift + Enter", "Ctrl + Shift + Enter"]
+        "en": [
+          "Ctrl + Enter",
+          "Alt + Enter",
+          "Shift + Enter",
+          "Ctrl + Shift + Enter"
+        ],
+        "hi": [
+          "Ctrl + Enter",
+          "Alt + Enter",
+          "Shift + Enter",
+          "Ctrl + Shift + Enter"
+        ]
       },
       "answer": 0,
       "explanation": {
@@ -27,8 +37,18 @@
         "hi": "डेटा स्रोत का उपयोग करके कई प्राप्तकर्ताओं के लिए व्यक्तिगत पत्र बनाने हेतु माइक्रोसॉफ्ट वर्ड की किस सुविधा का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["WordArt", "Mail Merge", "Track Changes", "AutoCorrect"],
-        "hi": ["वर्डआर्ट", "मेल मर्ज", "ट्रैक चेंजेस", "ऑटोकरेक्ट"]
+        "en": [
+          "WordArt",
+          "Mail Merge",
+          "Track Changes",
+          "AutoCorrect"
+        ],
+        "hi": [
+          "वर्डआर्ट",
+          "मेल मर्ज",
+          "ट्रैक चेंजेस",
+          "ऑटोकरेक्ट"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -36,7 +56,7 @@
         "hi": "मेल मर्ज मुख्य दस्तावेज़ को प्राप्तकर्ताओं की जानकारी वाले डेटा स्रोत से जोड़कर व्यक्तिगत दस्तावेज़ तैयार करता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "ms-office-003",
@@ -46,8 +66,18 @@
         "hi": "किसी रेंज में संख्याएँ रखने वाली सेल की गिनती करने के लिए एक्सेल के किस फंक्शन का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["COUNTA", "COUNT", "SUM", "COUNTIF"],
-        "hi": ["COUNTA", "COUNT", "SUM", "COUNTIF"]
+        "en": [
+          "COUNTA",
+          "COUNT",
+          "SUM",
+          "COUNTIF"
+        ],
+        "hi": [
+          "COUNTA",
+          "COUNT",
+          "SUM",
+          "COUNTIF"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -55,7 +85,7 @@
         "hi": "COUNT संख्यात्मक मान वाली सेल की गिनती करता है। COUNTA सभी गैर-खाली सेल गिनता है, जबकि COUNTIF निर्धारित शर्त पूरी करने वाली सेल गिनता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "ms-office-004",
@@ -65,8 +95,18 @@
         "hi": "एक्सेल में किसी सेल रेफरेंस को एब्सोल्यूट बनाने के लिए किस चिन्ह का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["#", "@", "$", "&"],
-        "hi": ["#", "@", "$", "&"]
+        "en": [
+          "#",
+          "@",
+          "$",
+          "&"
+        ],
+        "hi": [
+          "#",
+          "@",
+          "$",
+          "&"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -74,7 +114,7 @@
         "hi": "डॉलर चिन्ह ($) किसी पंक्ति या कॉलम के रेफरेंस को स्थिर करता है। उदाहरण के लिए, $A$1 एक एब्सोल्यूट रेफरेंस है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "ms-office-005",
@@ -84,8 +124,18 @@
         "hi": "पावरपॉइंट में स्लाइड शो को शुरुआत से चलाने के लिए किस कुंजी का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["F2", "F5", "F7", "F12"],
-        "hi": ["F2", "F5", "F7", "F12"]
+        "en": [
+          "F2",
+          "F5",
+          "F7",
+          "F12"
+        ],
+        "hi": [
+          "F2",
+          "F5",
+          "F7",
+          "F12"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -103,8 +153,18 @@
         "hi": "माइक्रोसॉफ्ट पावरपॉइंट में स्लाइड मास्टर का क्या उद्देश्य है?"
       },
       "options": {
-        "en": ["To insert audio into a slide", "To apply consistent formatting and layouts across slides", "To calculate spreadsheet formulas", "To check spelling in a document"],
-        "hi": ["स्लाइड में ऑडियो डालना", "सभी स्लाइडों में एकसमान फॉर्मेटिंग और लेआउट लागू करना", "स्प्रेडशीट के सूत्रों की गणना करना", "दस्तावेज़ में वर्तनी जाँचना"]
+        "en": [
+          "To insert audio into a slide",
+          "To apply consistent formatting and layouts across slides",
+          "To calculate spreadsheet formulas",
+          "To check spelling in a document"
+        ],
+        "hi": [
+          "स्लाइड में ऑडियो डालना",
+          "सभी स्लाइडों में एकसमान फॉर्मेटिंग और लेआउट लागू करना",
+          "स्प्रेडशीट के सूत्रों की गणना करना",
+          "दस्तावेज़ में वर्तनी जाँचना"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -112,419 +172,1196 @@
         "hi": "स्लाइड मास्टर प्रेजेंटेशन की कई स्लाइडों में समान डिज़ाइन, लेआउट, फॉन्ट और फॉर्मेटिंग नियंत्रित करता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
-    [
-  {
-    "id": "ms-office-007",
-    "sub": "word",
-    "question": {"en": "In MS Word, what is a pre-designed document containing predefined formatting, styles and layout called?", "hi": "MS Word में पहले से निर्धारित फॉर्मेटिंग, स्टाइल और लेआउट वाले दस्तावेज़ को क्या कहते हैं?"},
-    "options": {"en": ["Macro", "Clipboard", "Template", "Bookmark"], "hi": ["मैक्रो", "क्लिपबोर्ड", "टेम्पलेट", "बुकमार्क"]},
-    "answer": 2,
-    "explanation": {"en": "A template provides a reusable starting point with predefined formatting, styles and layout.", "hi": "टेम्पलेट पहले से निर्धारित फॉर्मेटिंग, स्टाइल और लेआउट के साथ दोबारा उपयोग करने योग्य प्रारंभिक दस्तावेज़ प्रदान करता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-008",
-    "sub": "word",
-    "question": {"en": "Which statement about Mail Merge in MS Word is incorrect?", "hi": "MS Word में Mail Merge के बारे में कौन-सा कथन गलत है?"},
-    "options": {"en": ["It can use an external data source", "Editing a merged letter automatically updates the original data source", "It can generate personalised letters", "It can insert recipient-specific fields"], "hi": ["यह बाहरी डेटा स्रोत का उपयोग कर सकता है", "मर्ज किए गए पत्र को संपादित करने से मूल डेटा स्रोत अपने आप अपडेट हो जाता है", "यह व्यक्तिगत पत्र बना सकता है", "यह प्राप्तकर्ता के अनुसार अलग-अलग फ़ील्ड जोड़ सकता है"]},
-    "answer": 1,
-    "explanation": {"en": "Editing a generated merged document does not automatically update the original data source.", "hi": "मर्ज किए गए दस्तावेज़ को संपादित करने से मूल डेटा स्रोत अपने आप अपडेट नहीं होता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-009",
-    "sub": "word",
-    "question": {"en": "Which MS Word feature records insertions, deletions and formatting changes made during document editing?", "hi": "दस्तावेज़ संपादन के दौरान किए गए जोड़, हटाने और फॉर्मेटिंग बदलावों को कौन-सी MS Word सुविधा रिकॉर्ड करती है?"},
-    "options": {"en": ["Word Count", "Track Changes", "AutoCorrect", "Mail Merge"], "hi": ["वर्ड काउंट", "ट्रैक चेंजेस", "ऑटोकरेक्ट", "मेल मर्ज"]},
-    "answer": 1,
-    "explanation": {"en": "Track Changes records edits so reviewers can examine, accept or reject modifications.", "hi": "Track Changes किए गए बदलावों को रिकॉर्ड करता है ताकि समीक्षक उन्हें देख, स्वीकार या अस्वीकार कर सकें।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-010",
-    "sub": "word",
-    "question": {"en": "Which MS Word feature helps apply consistent formatting to headings throughout a document?", "hi": "पूरे दस्तावेज़ में शीर्षकों पर एक समान फॉर्मेटिंग लागू करने के लिए MS Word की कौन-सी सुविधा उपयोगी है?"},
-    "options": {"en": ["Text Highlight", "Heading Styles", "Page Colour", "Find"], "hi": ["टेक्स्ट हाइलाइट", "हेडिंग स्टाइल्स", "पेज कलर", "फाइंड"]},
-    "answer": 1,
-    "explanation": {"en": "Heading Styles apply predefined formatting consistently and support document navigation.", "hi": "Heading Styles पहले से निर्धारित फॉर्मेटिंग को समान रूप से लागू करते हैं और दस्तावेज़ में नेविगेशन में मदद करते हैं।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-011",
-    "sub": "word",
-    "question": {"en": "Which page orientation provides more horizontal space for a wide table in MS Word?", "hi": "MS Word में चौड़ी तालिका के लिए कौन-सा पेज ओरिएंटेशन अधिक क्षैतिज स्थान देता है?"},
-    "options": {"en": ["Landscape", "Portrait", "Book Fold", "Normal"], "hi": ["लैंडस्केप", "पोर्ट्रेट", "बुक फोल्ड", "नॉर्मल"]},
-    "answer": 0,
-    "explanation": {"en": "Landscape orientation places the page horizontally, providing more width.", "hi": "लैंडस्केप ओरिएंटेशन पेज को क्षैतिज रूप में रखता है, जिससे अधिक चौड़ाई मिलती है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-012",
-    "sub": "word",
-    "question": {"en": "Which feature in MS Word displays repeated information, such as page numbers or document titles, at the top or bottom of pages?", "hi": "MS Word में पेज नंबर या दस्तावेज़ का शीर्षक जैसी बार-बार दिखाई जाने वाली जानकारी पेज के ऊपर या नीचे दिखाने के लिए किस सुविधा का उपयोग होता है?"},
-    "options": {"en": ["Header and Footer", "WordArt", "SmartArt", "Text Box"], "hi": ["हेडर और फुटर", "वर्डआर्ट", "स्मार्टआर्ट", "टेक्स्ट बॉक्स"]},
-    "answer": 0,
-    "explanation": {"en": "Headers and footers display repeated information at the top or bottom of document pages.", "hi": "हेडर और फुटर दस्तावेज़ के पेजों के ऊपर या नीचे बार-बार दिखाई जाने वाली जानकारी प्रदर्शित करते हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-013",
-    "sub": "word",
-    "question": {"en": "Which keyboard shortcut reverses the most recent action in MS Word?", "hi": "MS Word में सबसे हाल की क्रिया को वापस लेने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग होता है?"},
-    "options": {"en": ["Ctrl + Z", "Ctrl + Y", "Ctrl + S", "Ctrl + P"], "hi": ["Ctrl + Z", "Ctrl + Y", "Ctrl + S", "Ctrl + P"]},
-    "answer": 0,
-    "explanation": {"en": "Ctrl + Z performs the Undo command and reverses the most recent action.", "hi": "Ctrl + Z Undo कमांड का उपयोग करके सबसे हाल की क्रिया को वापस लेता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-014",
-    "sub": "word",
-    "question": {"en": "Which paragraph alignment makes both the left and right edges of a paragraph appear straight?", "hi": "कौन-सा पैराग्राफ अलाइनमेंट पैराग्राफ के बाएँ और दाएँ दोनों किनारों को सीधा दिखाता है?"},
-    "options": {"en": ["Left", "Justified", "Right", "Centre"], "hi": ["बाएँ", "जस्टिफाइड", "दाएँ", "मध्य"]},
-    "answer": 1,
-    "explanation": {"en": "Justified alignment adjusts word spacing so text aligns with both margins.", "hi": "Justified अलाइनमेंट शब्दों के बीच की दूरी समायोजित करके टेक्स्ट को दोनों किनारों से संरेखित करता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-015",
-    "sub": "word",
-    "question": {"en": "Which MS Word feature helps identify spelling and grammatical errors in a document?", "hi": "दस्तावेज़ में वर्तनी और व्याकरण संबंधी गलतियों की पहचान करने में MS Word की कौन-सी सुविधा मदद करती है?"},
-    "options": {"en": ["Mail Merge", "Page Border", "WordArt", "Spelling & Grammar"], "hi": ["मेल मर्ज", "पेज बॉर्डर", "वर्डआर्ट", "स्पेलिंग और ग्रामर"]},
-    "answer": 3,
-    "explanation": {"en": "Spelling & Grammar checks text for possible spelling and grammatical errors.", "hi": "Spelling & Grammar टेक्स्ट में संभावित वर्तनी और व्याकरण संबंधी गलतियों की जाँच करता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-016",
-    "sub": "word",
-    "question": {"en": "In an MS Word table, what is the main purpose of a header row?", "hi": "MS Word की तालिका में हेडर रो का मुख्य उद्देश्य क्या है?"},
-    "options": {"en": ["To delete the first row", "To merge the entire table", "To change page orientation", "To provide labels describing the columns"], "hi": ["पहली पंक्ति हटाना", "पूरी तालिका को मर्ज करना", "पेज ओरिएंटेशन बदलना", "कॉलम का वर्णन करने वाले लेबल देना"]},
-    "answer": 3,
-    "explanation": {"en": "A header row contains labels that describe the information in each column.", "hi": "हेडर रो में ऐसे लेबल होते हैं जो प्रत्येक कॉलम की जानकारी का वर्णन करते हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-017",
-    "sub": "word",
-    "question": {"en": "Which MS Word table command combines two or more selected cells into a single cell?", "hi": "MS Word में कौन-सा टेबल कमांड चुने गए दो या अधिक सेल को एक सेल में जोड़ता है?"},
-    "options": {"en": ["Split Cells", "AutoFit", "Distribute Rows", "Merge Cells"], "hi": ["स्प्लिट सेल्स", "ऑटोफिट", "डिस्ट्रिब्यूट रो", "मर्ज सेल्स"]},
-    "answer": 3,
-    "explanation": {"en": "Merge Cells combines selected table cells into one cell.", "hi": "Merge Cells चुने गए टेबल सेल को एक ही सेल में जोड़ता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-018",
-    "sub": "word",
-    "question": {"en": "Which keyboard shortcut opens the Find and Replace interface in MS Word?", "hi": "MS Word में Find and Replace इंटरफेस खोलने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग होता है?"},
-    "options": {"en": ["Ctrl + F", "Ctrl + H", "Ctrl + R", "Ctrl + G"], "hi": ["Ctrl + F", "Ctrl + H", "Ctrl + R", "Ctrl + G"]},
-    "answer": 1,
-    "explanation": {"en": "Ctrl + H opens the Replace interface, allowing users to find and replace text.", "hi": "Ctrl + H Replace इंटरफेस खोलता है, जिससे टेक्स्ट खोजकर उसे बदला जा सकता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-019",
-    "sub": "word",
-    "question": {"en": "Which keyboard shortcut selects all text and other selectable content in an MS Word document?", "hi": "MS Word दस्तावेज़ में सभी टेक्स्ट और अन्य चयन योग्य सामग्री चुनने के लिए कौन-सा शॉर्टकट उपयोग होता है?"},
-    "options": {"en": ["Ctrl + C", "Ctrl + X", "Ctrl + V", "Ctrl + A"], "hi": ["Ctrl + C", "Ctrl + X", "Ctrl + V", "Ctrl + A"]},
-    "answer": 3,
-    "explanation": {"en": "Ctrl + A selects all content in the current document or active editing area.", "hi": "Ctrl + A वर्तमान दस्तावेज़ या सक्रिय एडिटिंग क्षेत्र की पूरी सामग्री चुनता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-020",
-    "sub": "word",
-    "question": {"en": "Which keyboard shortcut centres a paragraph in MS Word?", "hi": "MS Word में पैराग्राफ को बीच में संरेखित करने के लिए कौन-सा शॉर्टकट उपयोग होता है?"},
-    "options": {"en": ["Ctrl + E", "Ctrl + J", "Ctrl + R", "Ctrl + L"], "hi": ["Ctrl + E", "Ctrl + J", "Ctrl + R", "Ctrl + L"]},
-    "answer": 0,
-    "explanation": {"en": "Ctrl + E centres the paragraph. Ctrl + J justifies it, Ctrl + R aligns it right, and Ctrl + L aligns it left.", "hi": "Ctrl + E पैराग्राफ को बीच में करता है। Ctrl + J जस्टिफाई, Ctrl + R दाएँ और Ctrl + L बाएँ संरेखित करता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-021",
-    "sub": "word",
-    "question": {"en": "Which file extension is the default format for a modern Microsoft Word document?", "hi": "आधुनिक Microsoft Word दस्तावेज़ का डिफ़ॉल्ट फ़ाइल एक्सटेंशन कौन-सा है?"},
-    "options": {"en": [".xlsx", ".pptx", ".docx", ".txt"], "hi": [".xlsx", ".pptx", ".docx", ".txt"]},
-    "answer": 2,
-    "explanation": {"en": ".docx is the standard file format used by modern versions of Microsoft Word.", "hi": ".docx आधुनिक Microsoft Word संस्करणों में उपयोग किया जाने वाला मानक फ़ाइल फॉर्मेट है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-022",
-    "sub": "word",
-    "question": {"en": "Which text formatting option places characters slightly below the normal text line?", "hi": "कौन-सा टेक्स्ट फॉर्मेटिंग विकल्प अक्षरों को सामान्य टेक्स्ट लाइन से थोड़ा नीचे रखता है?"},
-    "options": {"en": ["Subscript", "Superscript", "Strikethrough", "Small Caps"], "hi": ["सबस्क्रिप्ट", "सुपरस्क्रिप्ट", "स्ट्राइकथ्रू", "स्मॉल कैप्स"]},
-    "answer": 0,
-    "explanation": {"en": "Subscript places characters below the baseline, as in H₂O.", "hi": "सबस्क्रिप्ट अक्षरों को आधार रेखा से नीचे रखता है, जैसे H₂O में 2।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-023",
-    "sub": "word",
-    "question": {"en": "Which MS Word tool copies formatting from one section of text and applies it to another?", "hi": "MS Word में कौन-सा टूल एक टेक्स्ट भाग की फॉर्मेटिंग कॉपी करके दूसरे भाग पर लागू करता है?"},
-    "options": {"en": ["Format Painter", "Word Count", "Mail Merge", "Navigation Pane"], "hi": ["फॉर्मेट पेंटर", "वर्ड काउंट", "मेल मर्ज", "नेविगेशन पेन"]},
-    "answer": 0,
-    "explanation": {"en": "Format Painter copies formatting such as font, size, colour and paragraph settings.", "hi": "Format Painter फ़ॉन्ट, आकार, रंग और पैराग्राफ सेटिंग जैसी फॉर्मेटिंग कॉपी करता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-024",
-    "sub": "excel",
-    "question": {"en": "Which Excel feature arranges rows of data in ascending or descending order based on a selected column?", "hi": "Excel में चुने गए कॉलम के आधार पर डेटा की पंक्तियों को आरोही या अवरोही क्रम में व्यवस्थित करने वाली सुविधा कौन-सी है?"},
-    "options": {"en": ["Filter", "Sort", "Freeze Panes", "Wrap Text"], "hi": ["फ़िल्टर", "सॉर्ट", "फ्रीज़ पेन", "रैप टेक्स्ट"]},
-    "answer": 1,
-    "explanation": {"en": "Sort rearranges rows according to selected criteria, such as alphabetical or numerical order.", "hi": "Sort चुने गए मानदंडों, जैसे वर्णानुक्रम या संख्यात्मक क्रम, के अनुसार पंक्तियों को व्यवस्थित करता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-025",
-    "sub": "excel",
-    "question": {"en": "You receive an Excel workbook containing macros from an unknown sender. What is the safest action?", "hi": "आपको किसी अज्ञात प्रेषक से मैक्रो वाली Excel वर्कबुक मिलती है। सबसे सुरक्षित कदम क्या है?"},
-    "options": {"en": ["Enable all macros immediately", "Keep macros disabled and verify the file and sender before enabling them", "Share the workbook with everyone", "Disable antivirus before opening the workbook"], "hi": ["तुरंत सभी मैक्रो सक्षम करें", "मैक्रो बंद रखें और सक्षम करने से पहले फ़ाइल तथा प्रेषक की पुष्टि करें", "वर्कबुक सभी के साथ साझा करें", "वर्कबुक खोलने से पहले एंटीवायरस बंद करें"]},
-    "answer": 1,
-    "explanation": {"en": "Macros can execute code and may contain malicious instructions. Enable them only when the source is trusted.", "hi": "मैक्रो कोड चला सकते हैं और उनमें हानिकारक निर्देश हो सकते हैं। इन्हें केवल विश्वसनीय स्रोत से होने पर ही सक्षम करें।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-026",
-    "sub": "excel",
-    "question": {"en": "Which Excel formula correctly adds the values in cells B2 through B6?", "hi": "B2 से B6 तक के सेल के मानों को जोड़ने के लिए कौन-सा Excel फ़ॉर्मूला सही है?"},
-    "options": {"en": ["=ADD(B2-B6)", "=TOTAL(B2:B6)", "=SUM(B2:B6)", "=PLUS(B2:B6)"], "hi": ["=ADD(B2-B6)", "=TOTAL(B2:B6)", "=SUM(B2:B6)", "=PLUS(B2:B6)"]},
-    "answer": 2,
-    "explanation": {"en": "The SUM function adds all numeric values in the specified range.", "hi": "SUM फ़ंक्शन निर्दिष्ट रेंज में मौजूद सभी संख्यात्मक मानों को जोड़ता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-027",
-    "sub": "excel",
-    "question": {"en": "Cell B2 contains marks obtained and cell C2 contains maximum marks. Which formula calculates the percentage correctly?", "hi": "सेल B2 में प्राप्त अंक और C2 में अधिकतम अंक हैं। प्रतिशत की सही गणना करने वाला फ़ॉर्मूला कौन-सा है?"},
-    "options": {"en": ["=B2+C2", "=(B2-C2)*100", "=(C2/B2)*100", "=(B2/C2)*100"], "hi": ["=B2+C2", "=(B2-C2)*100", "=(C2/B2)*100", "=(B2/C2)*100"]},
-    "answer": 3,
-    "explanation": {"en": "Percentage is calculated by dividing obtained marks by maximum marks and multiplying by 100.", "hi": "प्रतिशत निकालने के लिए प्राप्त अंकों को अधिकतम अंकों से विभाजित करके 100 से गुणा किया जाता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-028",
-    "sub": "excel",
-    "question": {"en": "A student's score is in B2. Which formula displays Excellent for scores of 80 or more, Pass for scores of 40 or more, and Fail otherwise?", "hi": "एक विद्यार्थी का स्कोर B2 में है। 80 या अधिक पर Excellent, 40 या अधिक पर Pass और अन्यथा Fail दिखाने वाला फ़ॉर्मूला कौन-सा है?"},
-    "options": {"en": ["=IF(B2>=40,\"Pass\",IF(B2>=80,\"Excellent\",\"Fail\"))", "=IF(B2<40,\"Excellent\",IF(B2<80,\"Pass\",\"Fail\"))", "=IF(B2>=80,\"Excellent\",IF(B2>=40,\"Pass\",\"Fail\"))", "=IF(B2=80,\"Excellent\",\"Pass\")"], "hi": ["=IF(B2>=40,\"Pass\",IF(B2>=80,\"Excellent\",\"Fail\"))", "=IF(B2<40,\"Excellent\",IF(B2<80,\"Pass\",\"Fail\"))", "=IF(B2>=80,\"Excellent\",IF(B2>=40,\"Pass\",\"Fail\"))", "=IF(B2=80,\"Excellent\",\"Pass\")"]},
-    "answer": 2,
-    "explanation": {"en": "The formula checks the highest threshold first, then the lower threshold, and otherwise returns Fail.", "hi": "यह फ़ॉर्मूला पहले सबसे अधिक सीमा जाँचता है, फिर कम सीमा जाँचता है और अन्यथा Fail देता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-029",
-    "sub": "excel",
-    "question": {"en": "What is the result of the Excel formula =INT(7890/1000)?", "hi": "Excel फ़ॉर्मूला =INT(7890/1000) का परिणाम क्या होगा?"},
-    "options": {"en": ["7.89", "7", "8", "7890"], "hi": ["7.89", "7", "8", "7890"]},
-    "answer": 1,
-    "explanation": {"en": "7890 divided by 1000 is 7.89. INT rounds a positive number down to the nearest integer, giving 7.", "hi": "7890 को 1000 से भाग देने पर 7.89 मिलता है। INT धनात्मक संख्या को नीचे के निकटतम पूर्णांक में बदलता है, इसलिए परिणाम 7 है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-030",
-    "sub": "excel",
-    "question": {"en": "What error is most likely displayed when a user enters the misspelled formula =AVERGE(A1:A5) in Excel?", "hi": "Excel में गलत वर्तनी वाला फ़ॉर्मूला =AVERGE(A1:A5) दर्ज करने पर सामान्यतः कौन-सी त्रुटि दिखाई देती है?"},
-    "options": {"en": ["#VALUE!", "#NAME?", "#REF!", "#DIV/0!"], "hi": ["#VALUE!", "#NAME?", "#REF!", "#DIV/0!"]},
-    "answer": 1,
-    "explanation": {"en": "AVERGE is not a recognised Excel function name, so Excel commonly returns #NAME?.", "hi": "AVERGE Excel का मान्य फ़ंक्शन नाम नहीं है, इसलिए Excel सामान्यतः #NAME? त्रुटि दिखाता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-031",
-    "sub": "excel",
-    "question": {"en": "A cell contains the decimal value 0.4. What will be displayed if the cell is formatted as Percentage?", "hi": "एक सेल में दशमलव मान 0.4 है। यदि सेल को Percentage फॉर्मेट किया जाए तो क्या दिखाई देगा?"},
-    "options": {"en": ["0.4%", "40%", "4%", "400%"], "hi": ["0.4%", "40%", "4%", "400%"]},
-    "answer": 1,
-    "explanation": {"en": "Percentage formatting multiplies the displayed value by 100 and adds the percentage symbol.", "hi": "Percentage फॉर्मेटिंग प्रदर्शित मान को 100 से गुणा करके प्रतिशत चिह्न जोड़ती है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-032",
-    "sub": "excel",
-    "question": {"en": "Which Excel feature automatically changes cell formatting when specified conditions are met?", "hi": "निर्धारित शर्तें पूरी होने पर सेल की फॉर्मेटिंग अपने आप बदलने वाली Excel सुविधा कौन-सी है?"},
-    "options": {"en": ["Data Validation", "Conditional Formatting", "Freeze Panes", "Goal Seek"], "hi": ["डेटा वैलिडेशन", "कंडीशनल फॉर्मेटिंग", "फ्रीज़ पेन", "गोल सीक"]},
-    "answer": 1,
-    "explanation": {"en": "Conditional Formatting applies formatting based on specified rules or cell values.", "hi": "Conditional Formatting निर्धारित नियमों या सेल के मानों के आधार पर फॉर्मेटिंग लागू करता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-033",
-    "sub": "excel",
-    "question": {"en": "What happens when a filter is applied to a table in Excel?", "hi": "Excel में किसी तालिका पर फ़िल्टर लगाने से क्या होता है?"},
-    "options": {"en": ["All nonmatching rows are permanently deleted", "The workbook is converted into a PDF", "Only rows matching the selected criteria are displayed", "All formulas are removed"], "hi": ["मेल न खाने वाली सभी पंक्तियाँ स्थायी रूप से हट जाती हैं", "वर्कबुक PDF में बदल जाती है", "केवल चुने गए मानदंडों से मेल खाने वाली पंक्तियाँ दिखाई देती हैं", "सभी फ़ॉर्मूले हट जाते हैं"]},
-    "answer": 2,
-    "explanation": {"en": "Filtering temporarily hides rows that do not meet the selected criteria. The underlying data remains.", "hi": "फ़िल्टर चुने गए मानदंडों से मेल न खाने वाली पंक्तियों को अस्थायी रूप से छिपाता है। मूल डेटा बना रहता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-034",
-    "sub": "excel",
-    "question": {"en": "In Excel, which key usually confirms an entry and moves the active cell down one row?", "hi": "Excel में कौन-सी कुंजी सामान्यतः प्रविष्टि की पुष्टि करके सक्रिय सेल को एक पंक्ति नीचे ले जाती है?"},
-    "options": {"en": ["Esc", "Enter", "Tab", "F1"], "hi": ["Esc", "Enter", "Tab", "F1"]},
-    "answer": 1,
-    "explanation": {"en": "Enter normally confirms the current entry and moves the selection down. Tab generally moves it right.", "hi": "Enter सामान्यतः वर्तमान प्रविष्टि की पुष्टि करके चयन को नीचे ले जाता है। Tab आमतौर पर चयन को दाईं ओर ले जाता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-035",
-    "sub": "excel",
-    "question": {"en": "Which chart type is most suitable for comparing sales of different products across two quarters using side-by-side vertical bars?", "hi": "दो तिमाहियों में अलग-अलग उत्पादों की बिक्री की तुलना साथ-साथ खड़े ऊर्ध्वाधर बार से करने के लिए कौन-सा चार्ट सबसे उपयुक्त है?"},
-    "options": {"en": ["Pie Chart", "Clustered Column Chart", "Line Chart", "Doughnut Chart"], "hi": ["पाई चार्ट", "क्लस्टर्ड कॉलम चार्ट", "लाइन चार्ट", "डोनट चार्ट"]},
-    "answer": 1,
-    "explanation": {"en": "A clustered column chart displays data series as side-by-side vertical columns for comparison.", "hi": "क्लस्टर्ड कॉलम चार्ट तुलना के लिए डेटा सीरीज़ को साथ-साथ ऊर्ध्वाधर कॉलम के रूप में दिखाता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-036",
-    "sub": "excel",
-    "question": {"en": "A chart's vertical axis starts at 90 instead of zero, making a small difference between two values look very large. What is the main issue?", "hi": "किसी चार्ट का ऊर्ध्वाधर अक्ष शून्य के बजाय 90 से शुरू होता है, जिससे दो मानों का छोटा अंतर बहुत बड़ा दिखाई देता है। मुख्य समस्या क्या है?"},
-    "options": {"en": ["The chart contains too many labels", "The chart uses a legend", "The truncated axis exaggerates the visual difference", "The chart has no title"], "hi": ["चार्ट में बहुत अधिक लेबल हैं", "चार्ट में लेजेंड का उपयोग हुआ है", "कटा हुआ अक्ष दृश्य अंतर को बढ़ा-चढ़ाकर दिखाता है", "चार्ट में शीर्षक नहीं है"]},
-    "answer": 2,
-    "explanation": {"en": "Starting an axis far above zero can exaggerate differences and mislead viewers.", "hi": "अक्ष को शून्य से काफी ऊपर शुरू करने पर अंतर बढ़ा-चढ़ाकर दिखाई दे सकता है और दर्शक भ्रमित हो सकते हैं।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-037",
-    "sub": "excel",
-    "question": {"en": "A monthly sales report shows values of 45, 48, 55 and 62 against a target of 50 units. In which month do sales first exceed the target?", "hi": "एक मासिक बिक्री रिपोर्ट में 50 यूनिट के लक्ष्य के मुकाबले 45, 48, 55 और 62 मान दिए गए हैं। किस महीने में बिक्री पहली बार लक्ष्य से अधिक होती है?"},
-    "options": {"en": ["First month", "Second month", "Fourth month", "Third month"], "hi": ["पहला महीना", "दूसरा महीना", "चौथा महीना", "तीसरा महीना"]},
-    "answer": 3,
-    "explanation": {"en": "The first two values are below 50. The third value, 55, is the first to exceed the target.", "hi": "पहले दो मान 50 से कम हैं। तीसरा मान 55 पहली बार लक्ष्य से अधिक है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-038",
-    "sub": "excel",
-    "question": {"en": "What is the result of the Excel formula =MOD(17,5)?", "hi": "Excel फ़ॉर्मूला =MOD(17,5) का परिणाम क्या होगा?"},
-    "options": {"en": ["2", "3", "5", "12"], "hi": ["2", "3", "5", "12"]},
-    "answer": 0,
-    "explanation": {"en": "MOD returns the remainder after division. Dividing 17 by 5 gives a remainder of 2.", "hi": "MOD भाग देने के बाद बचा हुआ शेषफल देता है। 17 को 5 से भाग देने पर शेषफल 2 होता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-039",
-    "sub": "excel",
-    "question": {"en": "What is the result of the Excel formula =ROUND(15.678,1)?", "hi": "Excel फ़ॉर्मूला =ROUND(15.678,1) का परिणाम क्या होगा?"},
-    "options": {"en": ["15.7", "15.6", "16", "15.68"], "hi": ["15.7", "15.6", "16", "15.68"]},
-    "answer": 0,
-    "explanation": {"en": "ROUND(number,1) rounds a number to one decimal place. Therefore, 15.678 becomes 15.7.", "hi": "ROUND(number,1) किसी संख्या को एक दशमलव स्थान तक पूर्णांकित करता है। इसलिए 15.678 का परिणाम 15.7 होगा।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-040",
-    "sub": "excel",
-    "question": {"en": "Which Excel function counts all non-empty cells, including cells containing text?", "hi": "टेक्स्ट वाले सेल सहित सभी गैर-खाली सेल की गणना करने वाला Excel फ़ंक्शन कौन-सा है?"},
-    "options": {"en": ["SUM", "COUNT", "COUNTA", "AVERAGE"], "hi": ["SUM", "COUNT", "COUNTA", "AVERAGE"]},
-    "answer": 2,
-    "explanation": {"en": "COUNTA counts non-empty cells. COUNT, in contrast, counts cells containing numbers.", "hi": "COUNTA सभी गैर-खाली सेल की गणना करता है। इसके विपरीत COUNT केवल संख्याओं वाले सेल गिनता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-041",
-    "sub": "excel",
-    "question": {"en": "Which Excel error commonly appears when a formula attempts to divide a number by zero or an empty cell?", "hi": "जब कोई फ़ॉर्मूला किसी संख्या को शून्य या खाली सेल से विभाजित करने का प्रयास करता है, तो सामान्यतः कौन-सी Excel त्रुटि आती है?"},
-    "options": {"en": ["#REF!", "#NAME?", "#DIV/0!", "#VALUE!"], "hi": ["#REF!", "#NAME?", "#DIV/0!", "#VALUE!"]},
-    "answer": 2,
-    "explanation": {"en": "The #DIV/0! error indicates an attempt to divide by zero or by a blank cell treated as zero.", "hi": "#DIV/0! त्रुटि तब आती है जब किसी संख्या को शून्य या शून्य माने गए खाली सेल से विभाजित किया जाता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-042",
-    "sub": "excel",
-    "question": {"en": "In Excel, what does a series of hash symbols (#####) in a cell most commonly indicate?", "hi": "Excel में किसी सेल में हैश चिह्नों (#####) की श्रृंखला सामान्यतः क्या दर्शाती है?"},
-    "options": {"en": ["The workbook is corrupted", "The column is too narrow to display the value", "The formula has been deleted", "The worksheet is password protected"], "hi": ["वर्कबुक खराब हो गई है", "कॉलम मान दिखाने के लिए बहुत संकरा है", "फ़ॉर्मूला हटा दिया गया है", "वर्कशीट पासवर्ड से सुरक्षित है"]},
-    "answer": 1,
-    "explanation": {"en": "Hash symbols commonly appear when a column is too narrow to display a formatted number or date.", "hi": "जब कॉलम किसी फॉर्मेट की गई संख्या या तारीख को दिखाने के लिए बहुत संकरा होता है, तो सामान्यतः हैश चिह्न दिखाई देते हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-043",
-    "sub": "excel",
-    "question": {"en": "Which Excel function searches for a value in the first column of a table and returns a corresponding value from another column in the same row?", "hi": "कौन-सा Excel फ़ंक्शन तालिका के पहले कॉलम में मान खोजकर उसी पंक्ति के दूसरे कॉलम से संबंधित मान लौटाता है?"},
-    "options": {"en": ["VLOOKUP", "COUNTIF", "ROUND", "CONCATENATE"], "hi": ["VLOOKUP", "COUNTIF", "ROUND", "CONCATENATE"]},
-    "answer": 0,
-    "explanation": {"en": "VLOOKUP searches vertically in the first column and returns a value from a specified column in the matching row.", "hi": "VLOOKUP पहले कॉलम में लंबवत खोज करता है और मेल खाने वाली पंक्ति के निर्दिष्ट कॉलम से मान लौटाता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "ms-office-044",
-    "sub": "excel",
-    "question": {"en": "Which Excel feature keeps selected rows or columns visible while scrolling through a large worksheet?", "hi": "बड़ी वर्कशीट में स्क्रॉल करते समय चुनी गई पंक्तियों या कॉलम को दिखाई देते रहने देने वाली Excel सुविधा कौन-सी है?"},
-    "options": {"en": ["Sort", "Filter", "Freeze Panes", "Wrap Text"], "hi": ["सॉर्ट", "फ़िल्टर", "फ्रीज़ पेन", "रैप टेक्स्ट"]},
-    "answer": 2,
-    "explanation": {"en": "Freeze Panes keeps selected rows or columns visible while scrolling through the worksheet.", "hi": "Freeze Panes वर्कशीट में स्क्रॉल करते समय चुनी गई पंक्तियों या कॉलम को दिखाई देता रखता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-045",
-    "sub": "powerpoint",
-    "question": {"en": "In PowerPoint, which feature allows a presenter to add private notes that are not normally shown to the audience?", "hi": "PowerPoint में प्रस्तुतकर्ता को निजी नोट्स जोड़ने की सुविधा कौन-सी है, जो सामान्यतः दर्शकों को नहीं दिखाई देते?"},
-    "options": {"en": ["Slide Sorter", "Speaker Notes", "Slide Transition", "Animation Pane"], "hi": ["स्लाइड सॉर्टर", "स्पीकर नोट्स", "स्लाइड ट्रांज़िशन", "एनिमेशन पेन"]},
-    "answer": 1,
-    "explanation": {"en": "Speaker Notes allow presenters to add reminders or additional information for their own reference.", "hi": "Speaker Notes प्रस्तुतकर्ता को अपने संदर्भ के लिए रिमाइंडर या अतिरिक्त जानकारी जोड़ने देते हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-046",
-    "sub": "powerpoint",
-    "question": {"en": "Which keyboard shortcut inserts a new slide in PowerPoint?", "hi": "PowerPoint में नई स्लाइड जोड़ने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग होता है?"},
-    "options": {"en": ["Ctrl + N", "Ctrl + M", "Ctrl + S", "Ctrl + P"], "hi": ["Ctrl + N", "Ctrl + M", "Ctrl + S", "Ctrl + P"]},
-    "answer": 1,
-    "explanation": {"en": "Ctrl + M inserts a new slide in the current presentation. Ctrl + N creates a new presentation.", "hi": "Ctrl + M वर्तमान प्रेजेंटेशन में नई स्लाइड जोड़ता है। Ctrl + N नया प्रेजेंटेशन बनाता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "ms-office-047",
-    "sub": "powerpoint",
-    "question": {"en": "In PowerPoint, what is the visual effect applied when moving from one slide to the next called?", "hi": "PowerPoint में एक स्लाइड से दूसरी स्लाइड पर जाते समय लागू होने वाले दृश्य प्रभाव को क्या कहते हैं?"},
-    "options": {"en": ["Animation", "Layout", "Theme", "Transition"], "hi": ["एनिमेशन", "लेआउट", "थीम", "ट्रांज़िशन"]},
-    "answer": 3,
-    "explanation": {"en": "A transition is the visual effect used when moving between slides. Animations apply to objects within a slide.", "hi": "ट्रांज़िशन स्लाइडों के बीच जाने पर दिखाई देने वाला प्रभाव है। एनिमेशन किसी स्लाइड के अंदर मौजूद ऑब्जेक्ट पर लागू होते हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  }
-]
+    {
+      "id": "ms-office-007",
+      "sub": "word",
+      "question": {
+        "en": "In MS Word, what is a pre-designed document containing predefined formatting, styles and layout called?",
+        "hi": "MS Word में पहले से निर्धारित फॉर्मेटिंग, स्टाइल और लेआउट वाले दस्तावेज़ को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Macro",
+          "Clipboard",
+          "Template",
+          "Bookmark"
+        ],
+        "hi": [
+          "मैक्रो",
+          "क्लिपबोर्ड",
+          "टेम्पलेट",
+          "बुकमार्क"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "A template provides a reusable starting point with predefined formatting, styles and layout.",
+        "hi": "टेम्पलेट पहले से निर्धारित फॉर्मेटिंग, स्टाइल और लेआउट के साथ दोबारा उपयोग करने योग्य प्रारंभिक दस्तावेज़ प्रदान करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-008",
+      "sub": "word",
+      "question": {
+        "en": "Which statement about Mail Merge in MS Word is incorrect?",
+        "hi": "MS Word में Mail Merge के बारे में कौन-सा कथन गलत है?"
+      },
+      "options": {
+        "en": [
+          "It can use an external data source",
+          "Editing a merged letter automatically updates the original data source",
+          "It can generate personalised letters",
+          "It can insert recipient-specific fields"
+        ],
+        "hi": [
+          "यह बाहरी डेटा स्रोत का उपयोग कर सकता है",
+          "मर्ज किए गए पत्र को संपादित करने से मूल डेटा स्रोत अपने आप अपडेट हो जाता है",
+          "यह व्यक्तिगत पत्र बना सकता है",
+          "यह प्राप्तकर्ता के अनुसार अलग-अलग फ़ील्ड जोड़ सकता है"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Editing a generated merged document does not automatically update the original data source.",
+        "hi": "मर्ज किए गए दस्तावेज़ को संपादित करने से मूल डेटा स्रोत अपने आप अपडेट नहीं होता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-009",
+      "sub": "word",
+      "question": {
+        "en": "Which MS Word feature records insertions, deletions and formatting changes made during document editing?",
+        "hi": "दस्तावेज़ संपादन के दौरान किए गए जोड़, हटाने और फॉर्मेटिंग बदलावों को कौन-सी MS Word सुविधा रिकॉर्ड करती है?"
+      },
+      "options": {
+        "en": [
+          "Word Count",
+          "Track Changes",
+          "AutoCorrect",
+          "Mail Merge"
+        ],
+        "hi": [
+          "वर्ड काउंट",
+          "ट्रैक चेंजेस",
+          "ऑटोकरेक्ट",
+          "मेल मर्ज"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Track Changes records edits so reviewers can examine, accept or reject modifications.",
+        "hi": "Track Changes किए गए बदलावों को रिकॉर्ड करता है ताकि समीक्षक उन्हें देख, स्वीकार या अस्वीकार कर सकें।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-010",
+      "sub": "word",
+      "question": {
+        "en": "Which MS Word feature helps apply consistent formatting to headings throughout a document?",
+        "hi": "पूरे दस्तावेज़ में शीर्षकों पर एक समान फॉर्मेटिंग लागू करने के लिए MS Word की कौन-सी सुविधा उपयोगी है?"
+      },
+      "options": {
+        "en": [
+          "Text Highlight",
+          "Heading Styles",
+          "Page Colour",
+          "Find"
+        ],
+        "hi": [
+          "टेक्स्ट हाइलाइट",
+          "हेडिंग स्टाइल्स",
+          "पेज कलर",
+          "फाइंड"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Heading Styles apply predefined formatting consistently and support document navigation.",
+        "hi": "Heading Styles पहले से निर्धारित फॉर्मेटिंग को समान रूप से लागू करते हैं और दस्तावेज़ में नेविगेशन में मदद करते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-011",
+      "sub": "word",
+      "question": {
+        "en": "Which page orientation provides more horizontal space for a wide table in MS Word?",
+        "hi": "MS Word में चौड़ी तालिका के लिए कौन-सा पेज ओरिएंटेशन अधिक क्षैतिज स्थान देता है?"
+      },
+      "options": {
+        "en": [
+          "Landscape",
+          "Portrait",
+          "Book Fold",
+          "Normal"
+        ],
+        "hi": [
+          "लैंडस्केप",
+          "पोर्ट्रेट",
+          "बुक फोल्ड",
+          "नॉर्मल"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Landscape orientation places the page horizontally, providing more width.",
+        "hi": "लैंडस्केप ओरिएंटेशन पेज को क्षैतिज रूप में रखता है, जिससे अधिक चौड़ाई मिलती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-012",
+      "sub": "word",
+      "question": {
+        "en": "Which feature in MS Word displays repeated information, such as page numbers or document titles, at the top or bottom of pages?",
+        "hi": "MS Word में पेज नंबर या दस्तावेज़ का शीर्षक जैसी बार-बार दिखाई जाने वाली जानकारी पेज के ऊपर या नीचे दिखाने के लिए किस सुविधा का उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Header and Footer",
+          "WordArt",
+          "SmartArt",
+          "Text Box"
+        ],
+        "hi": [
+          "हेडर और फुटर",
+          "वर्डआर्ट",
+          "स्मार्टआर्ट",
+          "टेक्स्ट बॉक्स"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Headers and footers display repeated information at the top or bottom of document pages.",
+        "hi": "हेडर और फुटर दस्तावेज़ के पेजों के ऊपर या नीचे बार-बार दिखाई जाने वाली जानकारी प्रदर्शित करते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-013",
+      "sub": "word",
+      "question": {
+        "en": "Which keyboard shortcut reverses the most recent action in MS Word?",
+        "hi": "MS Word में सबसे हाल की क्रिया को वापस लेने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + Z",
+          "Ctrl + Y",
+          "Ctrl + S",
+          "Ctrl + P"
+        ],
+        "hi": [
+          "Ctrl + Z",
+          "Ctrl + Y",
+          "Ctrl + S",
+          "Ctrl + P"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Ctrl + Z performs the Undo command and reverses the most recent action.",
+        "hi": "Ctrl + Z Undo कमांड का उपयोग करके सबसे हाल की क्रिया को वापस लेता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-014",
+      "sub": "word",
+      "question": {
+        "en": "Which paragraph alignment makes both the left and right edges of a paragraph appear straight?",
+        "hi": "कौन-सा पैराग्राफ अलाइनमेंट पैराग्राफ के बाएँ और दाएँ दोनों किनारों को सीधा दिखाता है?"
+      },
+      "options": {
+        "en": [
+          "Left",
+          "Justified",
+          "Right",
+          "Centre"
+        ],
+        "hi": [
+          "बाएँ",
+          "जस्टिफाइड",
+          "दाएँ",
+          "मध्य"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Justified alignment adjusts word spacing so text aligns with both margins.",
+        "hi": "Justified अलाइनमेंट शब्दों के बीच की दूरी समायोजित करके टेक्स्ट को दोनों किनारों से संरेखित करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-015",
+      "sub": "word",
+      "question": {
+        "en": "Which MS Word feature helps identify spelling and grammatical errors in a document?",
+        "hi": "दस्तावेज़ में वर्तनी और व्याकरण संबंधी गलतियों की पहचान करने में MS Word की कौन-सी सुविधा मदद करती है?"
+      },
+      "options": {
+        "en": [
+          "Mail Merge",
+          "Page Border",
+          "WordArt",
+          "Spelling & Grammar"
+        ],
+        "hi": [
+          "मेल मर्ज",
+          "पेज बॉर्डर",
+          "वर्डआर्ट",
+          "स्पेलिंग और ग्रामर"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Spelling & Grammar checks text for possible spelling and grammatical errors.",
+        "hi": "Spelling & Grammar टेक्स्ट में संभावित वर्तनी और व्याकरण संबंधी गलतियों की जाँच करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-016",
+      "sub": "word",
+      "question": {
+        "en": "In an MS Word table, what is the main purpose of a header row?",
+        "hi": "MS Word की तालिका में हेडर रो का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "To delete the first row",
+          "To merge the entire table",
+          "To change page orientation",
+          "To provide labels describing the columns"
+        ],
+        "hi": [
+          "पहली पंक्ति हटाना",
+          "पूरी तालिका को मर्ज करना",
+          "पेज ओरिएंटेशन बदलना",
+          "कॉलम का वर्णन करने वाले लेबल देना"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "A header row contains labels that describe the information in each column.",
+        "hi": "हेडर रो में ऐसे लेबल होते हैं जो प्रत्येक कॉलम की जानकारी का वर्णन करते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-017",
+      "sub": "word",
+      "question": {
+        "en": "Which MS Word table command combines two or more selected cells into a single cell?",
+        "hi": "MS Word में कौन-सा टेबल कमांड चुने गए दो या अधिक सेल को एक सेल में जोड़ता है?"
+      },
+      "options": {
+        "en": [
+          "Split Cells",
+          "AutoFit",
+          "Distribute Rows",
+          "Merge Cells"
+        ],
+        "hi": [
+          "स्प्लिट सेल्स",
+          "ऑटोफिट",
+          "डिस्ट्रिब्यूट रो",
+          "मर्ज सेल्स"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Merge Cells combines selected table cells into one cell.",
+        "hi": "Merge Cells चुने गए टेबल सेल को एक ही सेल में जोड़ता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-018",
+      "sub": "word",
+      "question": {
+        "en": "Which keyboard shortcut opens the Find and Replace interface in MS Word?",
+        "hi": "MS Word में Find and Replace इंटरफेस खोलने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + F",
+          "Ctrl + H",
+          "Ctrl + R",
+          "Ctrl + G"
+        ],
+        "hi": [
+          "Ctrl + F",
+          "Ctrl + H",
+          "Ctrl + R",
+          "Ctrl + G"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Ctrl + H opens the Replace interface, allowing users to find and replace text.",
+        "hi": "Ctrl + H Replace इंटरफेस खोलता है, जिससे टेक्स्ट खोजकर उसे बदला जा सकता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-019",
+      "sub": "word",
+      "question": {
+        "en": "Which keyboard shortcut selects all text and other selectable content in an MS Word document?",
+        "hi": "MS Word दस्तावेज़ में सभी टेक्स्ट और अन्य चयन योग्य सामग्री चुनने के लिए कौन-सा शॉर्टकट उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + C",
+          "Ctrl + X",
+          "Ctrl + V",
+          "Ctrl + A"
+        ],
+        "hi": [
+          "Ctrl + C",
+          "Ctrl + X",
+          "Ctrl + V",
+          "Ctrl + A"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Ctrl + A selects all content in the current document or active editing area.",
+        "hi": "Ctrl + A वर्तमान दस्तावेज़ या सक्रिय एडिटिंग क्षेत्र की पूरी सामग्री चुनता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-020",
+      "sub": "word",
+      "question": {
+        "en": "Which keyboard shortcut centres a paragraph in MS Word?",
+        "hi": "MS Word में पैराग्राफ को बीच में संरेखित करने के लिए कौन-सा शॉर्टकट उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + E",
+          "Ctrl + J",
+          "Ctrl + R",
+          "Ctrl + L"
+        ],
+        "hi": [
+          "Ctrl + E",
+          "Ctrl + J",
+          "Ctrl + R",
+          "Ctrl + L"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Ctrl + E centres the paragraph. Ctrl + J justifies it, Ctrl + R aligns it right, and Ctrl + L aligns it left.",
+        "hi": "Ctrl + E पैराग्राफ को बीच में करता है। Ctrl + J जस्टिफाई, Ctrl + R दाएँ और Ctrl + L बाएँ संरेखित करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-021",
+      "sub": "word",
+      "question": {
+        "en": "Which file extension is the default format for a modern Microsoft Word document?",
+        "hi": "आधुनिक Microsoft Word दस्तावेज़ का डिफ़ॉल्ट फ़ाइल एक्सटेंशन कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          ".xlsx",
+          ".pptx",
+          ".docx",
+          ".txt"
+        ],
+        "hi": [
+          ".xlsx",
+          ".pptx",
+          ".docx",
+          ".txt"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": ".docx is the standard file format used by modern versions of Microsoft Word.",
+        "hi": ".docx आधुनिक Microsoft Word संस्करणों में उपयोग किया जाने वाला मानक फ़ाइल फॉर्मेट है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-022",
+      "sub": "word",
+      "question": {
+        "en": "Which text formatting option places characters slightly below the normal text line?",
+        "hi": "कौन-सा टेक्स्ट फॉर्मेटिंग विकल्प अक्षरों को सामान्य टेक्स्ट लाइन से थोड़ा नीचे रखता है?"
+      },
+      "options": {
+        "en": [
+          "Subscript",
+          "Superscript",
+          "Strikethrough",
+          "Small Caps"
+        ],
+        "hi": [
+          "सबस्क्रिप्ट",
+          "सुपरस्क्रिप्ट",
+          "स्ट्राइकथ्रू",
+          "स्मॉल कैप्स"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Subscript places characters below the baseline, as in H₂O.",
+        "hi": "सबस्क्रिप्ट अक्षरों को आधार रेखा से नीचे रखता है, जैसे H₂O में 2।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-023",
+      "sub": "word",
+      "question": {
+        "en": "Which MS Word tool copies formatting from one section of text and applies it to another?",
+        "hi": "MS Word में कौन-सा टूल एक टेक्स्ट भाग की फॉर्मेटिंग कॉपी करके दूसरे भाग पर लागू करता है?"
+      },
+      "options": {
+        "en": [
+          "Format Painter",
+          "Word Count",
+          "Mail Merge",
+          "Navigation Pane"
+        ],
+        "hi": [
+          "फॉर्मेट पेंटर",
+          "वर्ड काउंट",
+          "मेल मर्ज",
+          "नेविगेशन पेन"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Format Painter copies formatting such as font, size, colour and paragraph settings.",
+        "hi": "Format Painter फ़ॉन्ट, आकार, रंग और पैराग्राफ सेटिंग जैसी फॉर्मेटिंग कॉपी करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-024",
+      "sub": "excel",
+      "question": {
+        "en": "Which Excel feature arranges rows of data in ascending or descending order based on a selected column?",
+        "hi": "Excel में चुने गए कॉलम के आधार पर डेटा की पंक्तियों को आरोही या अवरोही क्रम में व्यवस्थित करने वाली सुविधा कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Filter",
+          "Sort",
+          "Freeze Panes",
+          "Wrap Text"
+        ],
+        "hi": [
+          "फ़िल्टर",
+          "सॉर्ट",
+          "फ्रीज़ पेन",
+          "रैप टेक्स्ट"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Sort rearranges rows according to selected criteria, such as alphabetical or numerical order.",
+        "hi": "Sort चुने गए मानदंडों, जैसे वर्णानुक्रम या संख्यात्मक क्रम, के अनुसार पंक्तियों को व्यवस्थित करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-025",
+      "sub": "excel",
+      "question": {
+        "en": "You receive an Excel workbook containing macros from an unknown sender. What is the safest action?",
+        "hi": "आपको किसी अज्ञात प्रेषक से मैक्रो वाली Excel वर्कबुक मिलती है। सबसे सुरक्षित कदम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Enable all macros immediately",
+          "Keep macros disabled and verify the file and sender before enabling them",
+          "Share the workbook with everyone",
+          "Disable antivirus before opening the workbook"
+        ],
+        "hi": [
+          "तुरंत सभी मैक्रो सक्षम करें",
+          "मैक्रो बंद रखें और सक्षम करने से पहले फ़ाइल तथा प्रेषक की पुष्टि करें",
+          "वर्कबुक सभी के साथ साझा करें",
+          "वर्कबुक खोलने से पहले एंटीवायरस बंद करें"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Macros can execute code and may contain malicious instructions. Enable them only when the source is trusted.",
+        "hi": "मैक्रो कोड चला सकते हैं और उनमें हानिकारक निर्देश हो सकते हैं। इन्हें केवल विश्वसनीय स्रोत से होने पर ही सक्षम करें।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-026",
+      "sub": "excel",
+      "question": {
+        "en": "Which Excel formula correctly adds the values in cells B2 through B6?",
+        "hi": "B2 से B6 तक के सेल के मानों को जोड़ने के लिए कौन-सा Excel फ़ॉर्मूला सही है?"
+      },
+      "options": {
+        "en": [
+          "=ADD(B2-B6)",
+          "=TOTAL(B2:B6)",
+          "=SUM(B2:B6)",
+          "=PLUS(B2:B6)"
+        ],
+        "hi": [
+          "=ADD(B2-B6)",
+          "=TOTAL(B2:B6)",
+          "=SUM(B2:B6)",
+          "=PLUS(B2:B6)"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The SUM function adds all numeric values in the specified range.",
+        "hi": "SUM फ़ंक्शन निर्दिष्ट रेंज में मौजूद सभी संख्यात्मक मानों को जोड़ता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-027",
+      "sub": "excel",
+      "question": {
+        "en": "Cell B2 contains marks obtained and cell C2 contains maximum marks. Which formula calculates the percentage correctly?",
+        "hi": "सेल B2 में प्राप्त अंक और C2 में अधिकतम अंक हैं। प्रतिशत की सही गणना करने वाला फ़ॉर्मूला कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "=B2+C2",
+          "=(B2-C2)*100",
+          "=(C2/B2)*100",
+          "=(B2/C2)*100"
+        ],
+        "hi": [
+          "=B2+C2",
+          "=(B2-C2)*100",
+          "=(C2/B2)*100",
+          "=(B2/C2)*100"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Percentage is calculated by dividing obtained marks by maximum marks and multiplying by 100.",
+        "hi": "प्रतिशत निकालने के लिए प्राप्त अंकों को अधिकतम अंकों से विभाजित करके 100 से गुणा किया जाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-028",
+      "sub": "excel",
+      "question": {
+        "en": "A student's score is in B2. Which formula displays Excellent for scores of 80 or more, Pass for scores of 40 or more, and Fail otherwise?",
+        "hi": "एक विद्यार्थी का स्कोर B2 में है। 80 या अधिक पर Excellent, 40 या अधिक पर Pass और अन्यथा Fail दिखाने वाला फ़ॉर्मूला कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "=IF(B2>=40,\"Pass\",IF(B2>=80,\"Excellent\",\"Fail\"))",
+          "=IF(B2<40,\"Excellent\",IF(B2<80,\"Pass\",\"Fail\"))",
+          "=IF(B2>=80,\"Excellent\",IF(B2>=40,\"Pass\",\"Fail\"))",
+          "=IF(B2=80,\"Excellent\",\"Pass\")"
+        ],
+        "hi": [
+          "=IF(B2>=40,\"Pass\",IF(B2>=80,\"Excellent\",\"Fail\"))",
+          "=IF(B2<40,\"Excellent\",IF(B2<80,\"Pass\",\"Fail\"))",
+          "=IF(B2>=80,\"Excellent\",IF(B2>=40,\"Pass\",\"Fail\"))",
+          "=IF(B2=80,\"Excellent\",\"Pass\")"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The formula checks the highest threshold first, then the lower threshold, and otherwise returns Fail.",
+        "hi": "यह फ़ॉर्मूला पहले सबसे अधिक सीमा जाँचता है, फिर कम सीमा जाँचता है और अन्यथा Fail देता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-029",
+      "sub": "excel",
+      "question": {
+        "en": "What is the result of the Excel formula =INT(7890/1000)?",
+        "hi": "Excel फ़ॉर्मूला =INT(7890/1000) का परिणाम क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "7.89",
+          "7",
+          "8",
+          "7890"
+        ],
+        "hi": [
+          "7.89",
+          "7",
+          "8",
+          "7890"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "7890 divided by 1000 is 7.89. INT rounds a positive number down to the nearest integer, giving 7.",
+        "hi": "7890 को 1000 से भाग देने पर 7.89 मिलता है। INT धनात्मक संख्या को नीचे के निकटतम पूर्णांक में बदलता है, इसलिए परिणाम 7 है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-030",
+      "sub": "excel",
+      "question": {
+        "en": "What error is most likely displayed when a user enters the misspelled formula =AVERGE(A1:A5) in Excel?",
+        "hi": "Excel में गलत वर्तनी वाला फ़ॉर्मूला =AVERGE(A1:A5) दर्ज करने पर सामान्यतः कौन-सी त्रुटि दिखाई देती है?"
+      },
+      "options": {
+        "en": [
+          "#VALUE!",
+          "#NAME?",
+          "#REF!",
+          "#DIV/0!"
+        ],
+        "hi": [
+          "#VALUE!",
+          "#NAME?",
+          "#REF!",
+          "#DIV/0!"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "AVERGE is not a recognised Excel function name, so Excel commonly returns #NAME?.",
+        "hi": "AVERGE Excel का मान्य फ़ंक्शन नाम नहीं है, इसलिए Excel सामान्यतः #NAME? त्रुटि दिखाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-031",
+      "sub": "excel",
+      "question": {
+        "en": "A cell contains the decimal value 0.4. What will be displayed if the cell is formatted as Percentage?",
+        "hi": "एक सेल में दशमलव मान 0.4 है। यदि सेल को Percentage फॉर्मेट किया जाए तो क्या दिखाई देगा?"
+      },
+      "options": {
+        "en": [
+          "0.4%",
+          "40%",
+          "4%",
+          "400%"
+        ],
+        "hi": [
+          "0.4%",
+          "40%",
+          "4%",
+          "400%"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Percentage formatting multiplies the displayed value by 100 and adds the percentage symbol.",
+        "hi": "Percentage फॉर्मेटिंग प्रदर्शित मान को 100 से गुणा करके प्रतिशत चिह्न जोड़ती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-032",
+      "sub": "excel",
+      "question": {
+        "en": "Which Excel feature automatically changes cell formatting when specified conditions are met?",
+        "hi": "निर्धारित शर्तें पूरी होने पर सेल की फॉर्मेटिंग अपने आप बदलने वाली Excel सुविधा कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Data Validation",
+          "Conditional Formatting",
+          "Freeze Panes",
+          "Goal Seek"
+        ],
+        "hi": [
+          "डेटा वैलिडेशन",
+          "कंडीशनल फॉर्मेटिंग",
+          "फ्रीज़ पेन",
+          "गोल सीक"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Conditional Formatting applies formatting based on specified rules or cell values.",
+        "hi": "Conditional Formatting निर्धारित नियमों या सेल के मानों के आधार पर फॉर्मेटिंग लागू करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-033",
+      "sub": "excel",
+      "question": {
+        "en": "What happens when a filter is applied to a table in Excel?",
+        "hi": "Excel में किसी तालिका पर फ़िल्टर लगाने से क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "All nonmatching rows are permanently deleted",
+          "The workbook is converted into a PDF",
+          "Only rows matching the selected criteria are displayed",
+          "All formulas are removed"
+        ],
+        "hi": [
+          "मेल न खाने वाली सभी पंक्तियाँ स्थायी रूप से हट जाती हैं",
+          "वर्कबुक PDF में बदल जाती है",
+          "केवल चुने गए मानदंडों से मेल खाने वाली पंक्तियाँ दिखाई देती हैं",
+          "सभी फ़ॉर्मूले हट जाते हैं"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Filtering temporarily hides rows that do not meet the selected criteria. The underlying data remains.",
+        "hi": "फ़िल्टर चुने गए मानदंडों से मेल न खाने वाली पंक्तियों को अस्थायी रूप से छिपाता है। मूल डेटा बना रहता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-034",
+      "sub": "excel",
+      "question": {
+        "en": "In Excel, which key usually confirms an entry and moves the active cell down one row?",
+        "hi": "Excel में कौन-सी कुंजी सामान्यतः प्रविष्टि की पुष्टि करके सक्रिय सेल को एक पंक्ति नीचे ले जाती है?"
+      },
+      "options": {
+        "en": [
+          "Esc",
+          "Enter",
+          "Tab",
+          "F1"
+        ],
+        "hi": [
+          "Esc",
+          "Enter",
+          "Tab",
+          "F1"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Enter normally confirms the current entry and moves the selection down. Tab generally moves it right.",
+        "hi": "Enter सामान्यतः वर्तमान प्रविष्टि की पुष्टि करके चयन को नीचे ले जाता है। Tab आमतौर पर चयन को दाईं ओर ले जाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-035",
+      "sub": "excel",
+      "question": {
+        "en": "Which chart type is most suitable for comparing sales of different products across two quarters using side-by-side vertical bars?",
+        "hi": "दो तिमाहियों में अलग-अलग उत्पादों की बिक्री की तुलना साथ-साथ खड़े ऊर्ध्वाधर बार से करने के लिए कौन-सा चार्ट सबसे उपयुक्त है?"
+      },
+      "options": {
+        "en": [
+          "Pie Chart",
+          "Clustered Column Chart",
+          "Line Chart",
+          "Doughnut Chart"
+        ],
+        "hi": [
+          "पाई चार्ट",
+          "क्लस्टर्ड कॉलम चार्ट",
+          "लाइन चार्ट",
+          "डोनट चार्ट"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "A clustered column chart displays data series as side-by-side vertical columns for comparison.",
+        "hi": "क्लस्टर्ड कॉलम चार्ट तुलना के लिए डेटा सीरीज़ को साथ-साथ ऊर्ध्वाधर कॉलम के रूप में दिखाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-036",
+      "sub": "excel",
+      "question": {
+        "en": "A chart's vertical axis starts at 90 instead of zero, making a small difference between two values look very large. What is the main issue?",
+        "hi": "किसी चार्ट का ऊर्ध्वाधर अक्ष शून्य के बजाय 90 से शुरू होता है, जिससे दो मानों का छोटा अंतर बहुत बड़ा दिखाई देता है। मुख्य समस्या क्या है?"
+      },
+      "options": {
+        "en": [
+          "The chart contains too many labels",
+          "The chart uses a legend",
+          "The truncated axis exaggerates the visual difference",
+          "The chart has no title"
+        ],
+        "hi": [
+          "चार्ट में बहुत अधिक लेबल हैं",
+          "चार्ट में लेजेंड का उपयोग हुआ है",
+          "कटा हुआ अक्ष दृश्य अंतर को बढ़ा-चढ़ाकर दिखाता है",
+          "चार्ट में शीर्षक नहीं है"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Starting an axis far above zero can exaggerate differences and mislead viewers.",
+        "hi": "अक्ष को शून्य से काफी ऊपर शुरू करने पर अंतर बढ़ा-चढ़ाकर दिखाई दे सकता है और दर्शक भ्रमित हो सकते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-037",
+      "sub": "excel",
+      "question": {
+        "en": "A monthly sales report shows values of 45, 48, 55 and 62 against a target of 50 units. In which month do sales first exceed the target?",
+        "hi": "एक मासिक बिक्री रिपोर्ट में 50 यूनिट के लक्ष्य के मुकाबले 45, 48, 55 और 62 मान दिए गए हैं। किस महीने में बिक्री पहली बार लक्ष्य से अधिक होती है?"
+      },
+      "options": {
+        "en": [
+          "First month",
+          "Second month",
+          "Fourth month",
+          "Third month"
+        ],
+        "hi": [
+          "पहला महीना",
+          "दूसरा महीना",
+          "चौथा महीना",
+          "तीसरा महीना"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The first two values are below 50. The third value, 55, is the first to exceed the target.",
+        "hi": "पहले दो मान 50 से कम हैं। तीसरा मान 55 पहली बार लक्ष्य से अधिक है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-038",
+      "sub": "excel",
+      "question": {
+        "en": "What is the result of the Excel formula =MOD(17,5)?",
+        "hi": "Excel फ़ॉर्मूला =MOD(17,5) का परिणाम क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "3",
+          "5",
+          "12"
+        ],
+        "hi": [
+          "2",
+          "3",
+          "5",
+          "12"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "MOD returns the remainder after division. Dividing 17 by 5 gives a remainder of 2.",
+        "hi": "MOD भाग देने के बाद बचा हुआ शेषफल देता है। 17 को 5 से भाग देने पर शेषफल 2 होता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-039",
+      "sub": "excel",
+      "question": {
+        "en": "What is the result of the Excel formula =ROUND(15.678,1)?",
+        "hi": "Excel फ़ॉर्मूला =ROUND(15.678,1) का परिणाम क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "15.7",
+          "15.6",
+          "16",
+          "15.68"
+        ],
+        "hi": [
+          "15.7",
+          "15.6",
+          "16",
+          "15.68"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "ROUND(number,1) rounds a number to one decimal place. Therefore, 15.678 becomes 15.7.",
+        "hi": "ROUND(number,1) किसी संख्या को एक दशमलव स्थान तक पूर्णांकित करता है। इसलिए 15.678 का परिणाम 15.7 होगा।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-040",
+      "sub": "excel",
+      "question": {
+        "en": "Which Excel function counts all non-empty cells, including cells containing text?",
+        "hi": "टेक्स्ट वाले सेल सहित सभी गैर-खाली सेल की गणना करने वाला Excel फ़ंक्शन कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "SUM",
+          "COUNT",
+          "COUNTA",
+          "AVERAGE"
+        ],
+        "hi": [
+          "SUM",
+          "COUNT",
+          "COUNTA",
+          "AVERAGE"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "COUNTA counts non-empty cells. COUNT, in contrast, counts cells containing numbers.",
+        "hi": "COUNTA सभी गैर-खाली सेल की गणना करता है। इसके विपरीत COUNT केवल संख्याओं वाले सेल गिनता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-041",
+      "sub": "excel",
+      "question": {
+        "en": "Which Excel error commonly appears when a formula attempts to divide a number by zero or an empty cell?",
+        "hi": "जब कोई फ़ॉर्मूला किसी संख्या को शून्य या खाली सेल से विभाजित करने का प्रयास करता है, तो सामान्यतः कौन-सी Excel त्रुटि आती है?"
+      },
+      "options": {
+        "en": [
+          "#REF!",
+          "#NAME?",
+          "#DIV/0!",
+          "#VALUE!"
+        ],
+        "hi": [
+          "#REF!",
+          "#NAME?",
+          "#DIV/0!",
+          "#VALUE!"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The #DIV/0! error indicates an attempt to divide by zero or by a blank cell treated as zero.",
+        "hi": "#DIV/0! त्रुटि तब आती है जब किसी संख्या को शून्य या शून्य माने गए खाली सेल से विभाजित किया जाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-042",
+      "sub": "excel",
+      "question": {
+        "en": "In Excel, what does a series of hash symbols (#####) in a cell most commonly indicate?",
+        "hi": "Excel में किसी सेल में हैश चिह्नों (#####) की श्रृंखला सामान्यतः क्या दर्शाती है?"
+      },
+      "options": {
+        "en": [
+          "The workbook is corrupted",
+          "The column is too narrow to display the value",
+          "The formula has been deleted",
+          "The worksheet is password protected"
+        ],
+        "hi": [
+          "वर्कबुक खराब हो गई है",
+          "कॉलम मान दिखाने के लिए बहुत संकरा है",
+          "फ़ॉर्मूला हटा दिया गया है",
+          "वर्कशीट पासवर्ड से सुरक्षित है"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Hash symbols commonly appear when a column is too narrow to display a formatted number or date.",
+        "hi": "जब कॉलम किसी फॉर्मेट की गई संख्या या तारीख को दिखाने के लिए बहुत संकरा होता है, तो सामान्यतः हैश चिह्न दिखाई देते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-043",
+      "sub": "excel",
+      "question": {
+        "en": "Which Excel function searches for a value in the first column of a table and returns a corresponding value from another column in the same row?",
+        "hi": "कौन-सा Excel फ़ंक्शन तालिका के पहले कॉलम में मान खोजकर उसी पंक्ति के दूसरे कॉलम से संबंधित मान लौटाता है?"
+      },
+      "options": {
+        "en": [
+          "VLOOKUP",
+          "COUNTIF",
+          "ROUND",
+          "CONCATENATE"
+        ],
+        "hi": [
+          "VLOOKUP",
+          "COUNTIF",
+          "ROUND",
+          "CONCATENATE"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "VLOOKUP searches vertically in the first column and returns a value from a specified column in the matching row.",
+        "hi": "VLOOKUP पहले कॉलम में लंबवत खोज करता है और मेल खाने वाली पंक्ति के निर्दिष्ट कॉलम से मान लौटाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "ms-office-044",
+      "sub": "excel",
+      "question": {
+        "en": "Which Excel feature keeps selected rows or columns visible while scrolling through a large worksheet?",
+        "hi": "बड़ी वर्कशीट में स्क्रॉल करते समय चुनी गई पंक्तियों या कॉलम को दिखाई देते रहने देने वाली Excel सुविधा कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Sort",
+          "Filter",
+          "Freeze Panes",
+          "Wrap Text"
+        ],
+        "hi": [
+          "सॉर्ट",
+          "फ़िल्टर",
+          "फ्रीज़ पेन",
+          "रैप टेक्स्ट"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Freeze Panes keeps selected rows or columns visible while scrolling through the worksheet.",
+        "hi": "Freeze Panes वर्कशीट में स्क्रॉल करते समय चुनी गई पंक्तियों या कॉलम को दिखाई देता रखता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-045",
+      "sub": "powerpoint",
+      "question": {
+        "en": "In PowerPoint, which feature allows a presenter to add private notes that are not normally shown to the audience?",
+        "hi": "PowerPoint में प्रस्तुतकर्ता को निजी नोट्स जोड़ने की सुविधा कौन-सी है, जो सामान्यतः दर्शकों को नहीं दिखाई देते?"
+      },
+      "options": {
+        "en": [
+          "Slide Sorter",
+          "Speaker Notes",
+          "Slide Transition",
+          "Animation Pane"
+        ],
+        "hi": [
+          "स्लाइड सॉर्टर",
+          "स्पीकर नोट्स",
+          "स्लाइड ट्रांज़िशन",
+          "एनिमेशन पेन"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Speaker Notes allow presenters to add reminders or additional information for their own reference.",
+        "hi": "Speaker Notes प्रस्तुतकर्ता को अपने संदर्भ के लिए रिमाइंडर या अतिरिक्त जानकारी जोड़ने देते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-046",
+      "sub": "powerpoint",
+      "question": {
+        "en": "Which keyboard shortcut inserts a new slide in PowerPoint?",
+        "hi": "PowerPoint में नई स्लाइड जोड़ने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Ctrl + N",
+          "Ctrl + M",
+          "Ctrl + S",
+          "Ctrl + P"
+        ],
+        "hi": [
+          "Ctrl + N",
+          "Ctrl + M",
+          "Ctrl + S",
+          "Ctrl + P"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Ctrl + M inserts a new slide in the current presentation. Ctrl + N creates a new presentation.",
+        "hi": "Ctrl + M वर्तमान प्रेजेंटेशन में नई स्लाइड जोड़ता है। Ctrl + N नया प्रेजेंटेशन बनाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "ms-office-047",
+      "sub": "powerpoint",
+      "question": {
+        "en": "In PowerPoint, what is the visual effect applied when moving from one slide to the next called?",
+        "hi": "PowerPoint में एक स्लाइड से दूसरी स्लाइड पर जाते समय लागू होने वाले दृश्य प्रभाव को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Animation",
+          "Layout",
+          "Theme",
+          "Transition"
+        ],
+        "hi": [
+          "एनिमेशन",
+          "लेआउट",
+          "थीम",
+          "ट्रांज़िशन"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "A transition is the visual effect used when moving between slides. Animations apply to objects within a slide.",
+        "hi": "ट्रांज़िशन स्लाइडों के बीच जाने पर दिखाई देने वाला प्रभाव है। एनिमेशन किसी स्लाइड के अंदर मौजूद ऑब्जेक्ट पर लागू होते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    }
   ]
 }

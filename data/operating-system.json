@@ -8,8 +8,18 @@
         "hi": "विंडोज़ में टास्क मैनेजर को सीधे खोलने के लिए किस कीबोर्ड शॉर्टकट का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["Ctrl + Shift + Esc", "Ctrl + Alt + S", "Alt + Shift + T", "Windows + P"],
-        "hi": ["Ctrl + Shift + Esc", "Ctrl + Alt + S", "Alt + Shift + T", "Windows + P"]
+        "en": [
+          "Ctrl + Shift + Esc",
+          "Ctrl + Alt + S",
+          "Alt + Shift + T",
+          "Windows + P"
+        ],
+        "hi": [
+          "Ctrl + Shift + Esc",
+          "Ctrl + Alt + S",
+          "Alt + Shift + T",
+          "Windows + P"
+        ]
       },
       "answer": 0,
       "explanation": {
@@ -27,8 +37,18 @@
         "hi": "डिस्क पार्टीशन और ड्राइव वॉल्यूम को प्रबंधित करने के लिए विंडोज़ की किस उपयोगिता का प्रयोग किया जाता है?"
       },
       "options": {
-        "en": ["Device Manager", "Disk Management", "Task Scheduler", "Control Panel"],
-        "hi": ["डिवाइस मैनेजर", "डिस्क मैनेजमेंट", "टास्क शेड्यूलर", "कंट्रोल पैनल"]
+        "en": [
+          "Device Manager",
+          "Disk Management",
+          "Task Scheduler",
+          "Control Panel"
+        ],
+        "hi": [
+          "डिवाइस मैनेजर",
+          "डिस्क मैनेजमेंट",
+          "टास्क शेड्यूलर",
+          "कंट्रोल पैनल"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -36,7 +56,7 @@
         "hi": "डिस्क मैनेजमेंट विंडोज़ की एक उपयोगिता है जिसका उपयोग पार्टीशन बनाने, हटाने, फॉर्मेट करने, उनका आकार बदलने और ड्राइव वॉल्यूम प्रबंधित करने के लिए किया जाता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "operating-system-003",
@@ -46,8 +66,18 @@
         "hi": "विंडोज़ में रीसायकल बिन का मुख्य उद्देश्य क्या है?"
       },
       "options": {
-        "en": ["To store temporary internet files", "To temporarily store deleted files", "To install applications", "To protect files with passwords"],
-        "hi": ["अस्थायी इंटरनेट फाइलें संग्रहीत करना", "हटाई गई फाइलों को अस्थायी रूप से संग्रहीत करना", "एप्लिकेशन इंस्टॉल करना", "फाइलों को पासवर्ड से सुरक्षित करना"]
+        "en": [
+          "To store temporary internet files",
+          "To temporarily store deleted files",
+          "To install applications",
+          "To protect files with passwords"
+        ],
+        "hi": [
+          "अस्थायी इंटरनेट फाइलें संग्रहीत करना",
+          "हटाई गई फाइलों को अस्थायी रूप से संग्रहीत करना",
+          "एप्लिकेशन इंस्टॉल करना",
+          "फाइलों को पासवर्ड से सुरक्षित करना"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -65,8 +95,18 @@
         "hi": "लिनक्स में वर्तमान कार्यशील डायरेक्टरी देखने के लिए किस कमांड का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["ls", "pwd", "cd", "mkdir"],
-        "hi": ["ls", "pwd", "cd", "mkdir"]
+        "en": [
+          "ls",
+          "pwd",
+          "cd",
+          "mkdir"
+        ],
+        "hi": [
+          "ls",
+          "pwd",
+          "cd",
+          "mkdir"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -74,7 +114,7 @@
         "hi": "pwd का पूर्ण रूप Print Working Directory है। यह वर्तमान डायरेक्टरी का पूरा पाथ दिखाता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "operating-system-005",
@@ -84,8 +124,18 @@
         "hi": "लिनक्स में फाइलों और डायरेक्टरी की सूची देखने के लिए सामान्यतः किस कमांड का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["mkdir", "rm", "ls", "touch"],
-        "hi": ["mkdir", "rm", "ls", "touch"]
+        "en": [
+          "mkdir",
+          "rm",
+          "ls",
+          "touch"
+        ],
+        "hi": [
+          "mkdir",
+          "rm",
+          "ls",
+          "touch"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -103,8 +153,18 @@
         "hi": "विंडोज़ में किसी चयनित फाइल को रीसायकल बिन में भेजे बिना स्थायी रूप से हटाने के लिए किस शॉर्टकट का उपयोग किया जाता है?"
       },
       "options": {
-        "en": ["Ctrl + Delete", "Shift + Delete", "Alt + Delete", "Windows + Delete"],
-        "hi": ["Ctrl + Delete", "Shift + Delete", "Alt + Delete", "Windows + Delete"]
+        "en": [
+          "Ctrl + Delete",
+          "Shift + Delete",
+          "Alt + Delete",
+          "Windows + Delete"
+        ],
+        "hi": [
+          "Ctrl + Delete",
+          "Shift + Delete",
+          "Alt + Delete",
+          "Windows + Delete"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -112,370 +172,558 @@
         "hi": "सामान्य विंडोज़ फाइल एक्सप्लोरर में Shift + Delete चयनित फाइल को रीसायकल बिन में भेजे बिना स्थायी रूप से हटा देता है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
-    [
-  {
-    "id": "operating-system-007",
-    "sub": "windows",
-    "question": {
-      "en": "Which software allows an operating system to communicate with a printer?",
-      "hi": "कौन-सा सॉफ्टवेयर ऑपरेटिंग सिस्टम को प्रिंटर के साथ संचार करने में सक्षम बनाता है?"
+    {
+      "id": "operating-system-007",
+      "sub": "windows",
+      "question": {
+        "en": "Which software allows an operating system to communicate with a printer?",
+        "hi": "कौन-सा सॉफ्टवेयर ऑपरेटिंग सिस्टम को प्रिंटर के साथ संचार करने में सक्षम बनाता है?"
+      },
+      "options": {
+        "en": [
+          "Compiler",
+          "Web Browser",
+          "Printer Driver",
+          "Antivirus"
+        ],
+        "hi": [
+          "कंपाइलर",
+          "वेब ब्राउज़र",
+          "प्रिंटर ड्राइवर",
+          "एंटीवायरस"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "A printer driver translates operating system instructions into commands that the printer can understand.",
+        "hi": "प्रिंटर ड्राइवर ऑपरेटिंग सिस्टम के निर्देशों को ऐसे कमांड में बदलता है जिन्हें प्रिंटर समझ सकता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "options": {
-      "en": ["Compiler", "Web Browser", "Printer Driver", "Antivirus"],
-      "hi": ["कंपाइलर", "वेब ब्राउज़र", "प्रिंटर ड्राइवर", "एंटीवायरस"]
+    {
+      "id": "operating-system-008",
+      "sub": "files",
+      "question": {
+        "en": "Which file format is most suitable for sharing a document while preserving its layout across different devices?",
+        "hi": "अलग-अलग डिवाइस पर दस्तावेज़ का लेआउट समान बनाए रखते हुए उसे साझा करने के लिए कौन-सा फाइल फॉर्मेट सबसे उपयुक्त है?"
+      },
+      "options": {
+        "en": [
+          ".txt",
+          ".pdf",
+          ".bmp",
+          ".exe"
+        ],
+        "hi": [
+          ".txt",
+          ".pdf",
+          ".bmp",
+          ".exe"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "PDF preserves document formatting, fonts and layout across different devices and operating systems.",
+        "hi": "PDF अलग-अलग डिवाइस और ऑपरेटिंग सिस्टम पर दस्तावेज़ की फॉर्मेटिंग, फॉन्ट और लेआउट को सुरक्षित रखता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "answer": 2,
-    "explanation": {
-      "en": "A printer driver translates operating system instructions into commands that the printer can understand.",
-      "hi": "प्रिंटर ड्राइवर ऑपरेटिंग सिस्टम के निर्देशों को ऐसे कमांड में बदलता है जिन्हें प्रिंटर समझ सकता है।"
+    {
+      "id": "operating-system-009",
+      "sub": "windows",
+      "question": {
+        "en": "In a shared office computer, which practice provides better security?",
+        "hi": "साझा कार्यालय कंप्यूटर में कौन-सी प्रक्रिया बेहतर सुरक्षा प्रदान करती है?"
+      },
+      "options": {
+        "en": [
+          "Use standard accounts for daily work and an administrator account only for maintenance",
+          "Share one administrator account with everyone",
+          "Disable all user passwords",
+          "Give every user administrator privileges"
+        ],
+        "hi": [
+          "दैनिक कार्यों के लिए सामान्य अकाउंट और केवल रखरखाव के लिए एडमिनिस्ट्रेटर अकाउंट का उपयोग करना",
+          "सभी के साथ एक एडमिनिस्ट्रेटर अकाउंट साझा करना",
+          "सभी यूजर पासवर्ड बंद करना",
+          "हर यूजर को एडमिनिस्ट्रेटर अधिकार देना"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Using standard accounts follows the principle of least privilege and reduces the risk of unauthorised system changes.",
+        "hi": "सामान्य अकाउंट का उपयोग न्यूनतम अधिकार के सिद्धांत का पालन करता है और अनधिकृत सिस्टम बदलावों का जोखिम कम करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "source": "Practice",
-    "difficulty": "Very High"
-  },
-  {
-    "id": "operating-system-008",
-    "sub": "files",
-    "question": {
-      "en": "Which file format is most suitable for sharing a document while preserving its layout across different devices?",
-      "hi": "अलग-अलग डिवाइस पर दस्तावेज़ का लेआउट समान बनाए रखते हुए उसे साझा करने के लिए कौन-सा फाइल फॉर्मेट सबसे उपयुक्त है?"
+    {
+      "id": "operating-system-010",
+      "sub": "files",
+      "question": {
+        "en": "Which file format is commonly used to compress multiple files into a single archive?",
+        "hi": "कई फाइलों को एक ही आर्काइव में संपीड़ित करने के लिए सामान्यतः किस फाइल फॉर्मेट का उपयोग किया जाता है?"
+      },
+      "options": {
+        "en": [
+          ".zip",
+          ".mp3",
+          ".html",
+          ".pptx"
+        ],
+        "hi": [
+          ".zip",
+          ".mp3",
+          ".html",
+          ".pptx"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "ZIP files can combine multiple files and folders into one compressed archive.",
+        "hi": "ZIP फाइलें कई फाइलों और फोल्डरों को एक संपीड़ित आर्काइव में जोड़ सकती हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "options": {
-      "en": [".txt", ".pdf", ".bmp", ".exe"],
-      "hi": [".txt", ".pdf", ".bmp", ".exe"]
+    {
+      "id": "operating-system-011",
+      "sub": "windows",
+      "question": {
+        "en": "What is the appropriate way to remove an installed application in Windows?",
+        "hi": "विंडोज में इंस्टॉल किए गए एप्लिकेशन को हटाने का उचित तरीका क्या है?"
+      },
+      "options": {
+        "en": [
+          "Delete its desktop shortcut only",
+          "Uninstall it through Settings or Control Panel",
+          "Rename its installation folder",
+          "Delete the Recycle Bin"
+        ],
+        "hi": [
+          "केवल उसका डेस्कटॉप शॉर्टकट हटाना",
+          "सेटिंग्स या कंट्रोल पैनल के माध्यम से उसे अनइंस्टॉल करना",
+          "उसके इंस्टॉलेशन फोल्डर का नाम बदलना",
+          "रिसायकल बिन हटाना"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The uninstall option removes the application and its registered components more properly than deleting only its shortcut or folder.",
+        "hi": "अनइंस्टॉल विकल्प एप्लिकेशन और उसके पंजीकृत घटकों को हटाता है। यह केवल शॉर्टकट या फोल्डर हटाने से अधिक उचित तरीका है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "answer": 1,
-    "explanation": {
-      "en": "PDF preserves document formatting, fonts and layout across different devices and operating systems.",
-      "hi": "PDF अलग-अलग डिवाइस और ऑपरेटिंग सिस्टम पर दस्तावेज़ की फॉर्मेटिंग, फॉन्ट और लेआउट को सुरक्षित रखता है।"
+    {
+      "id": "operating-system-012",
+      "sub": "files",
+      "question": {
+        "en": "What does the 'Extract All' option do when used on a ZIP file?",
+        "hi": "ZIP फाइल पर 'Extract All' विकल्प का उपयोग करने से क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "Deletes the ZIP file permanently",
+          "Extracts the compressed contents into a folder",
+          "Encrypts the ZIP file",
+          "Uploads the ZIP file to the internet"
+        ],
+        "hi": [
+          "ZIP फाइल को स्थायी रूप से हटाता है",
+          "संपीड़ित सामग्री को एक फोल्डर में निकालता है",
+          "ZIP फाइल को एन्क्रिप्ट करता है",
+          "ZIP फाइल को इंटरनेट पर अपलोड करता है"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Extract All decompresses the contents of a ZIP archive so that the individual files can be accessed.",
+        "hi": "Extract All ZIP आर्काइव की सामग्री को डिकम्प्रेस करता है, जिससे अलग-अलग फाइलों तक पहुंच बनाई जा सकती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "source": "Practice",
-    "difficulty": "Very High"
-  },
-  {
-    "id": "operating-system-009",
-    "sub": "windows",
-    "question": {
-      "en": "In a shared office computer, which practice provides better security?",
-      "hi": "साझा कार्यालय कंप्यूटर में कौन-सी प्रक्रिया बेहतर सुरक्षा प्रदान करती है?"
+    {
+      "id": "operating-system-013",
+      "sub": "windows",
+      "question": {
+        "en": "What is the process of starting a computer and loading its operating system called?",
+        "hi": "कंप्यूटर को शुरू करने और उसके ऑपरेटिंग सिस्टम को लोड करने की प्रक्रिया क्या कहलाती है?"
+      },
+      "options": {
+        "en": [
+          "Formatting",
+          "Booting",
+          "Scanning",
+          "Debugging"
+        ],
+        "hi": [
+          "फॉर्मेटिंग",
+          "बूटिंग",
+          "स्कैनिंग",
+          "डिबगिंग"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Booting is the process in which a computer starts and loads the operating system into memory.",
+        "hi": "बूटिंग वह प्रक्रिया है जिसमें कंप्यूटर शुरू होता है और ऑपरेटिंग सिस्टम को मेमोरी में लोड करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "options": {
-      "en": ["Use standard accounts for daily work and an administrator account only for maintenance", "Share one administrator account with everyone", "Disable all user passwords", "Give every user administrator privileges"],
-      "hi": ["दैनिक कार्यों के लिए सामान्य अकाउंट और केवल रखरखाव के लिए एडमिनिस्ट्रेटर अकाउंट का उपयोग करना", "सभी के साथ एक एडमिनिस्ट्रेटर अकाउंट साझा करना", "सभी यूजर पासवर्ड बंद करना", "हर यूजर को एडमिनिस्ट्रेटर अधिकार देना"]
+    {
+      "id": "operating-system-014",
+      "sub": "windows",
+      "question": {
+        "en": "Where are pending print jobs generally stored before being sent to a printer?",
+        "hi": "प्रिंटर को भेजे जाने से पहले लंबित प्रिंट जॉब सामान्यतः कहां संग्रहीत होते हैं?"
+      },
+      "options": {
+        "en": [
+          "Print queue",
+          "Recycle Bin",
+          "Clipboard",
+          "Taskbar"
+        ],
+        "hi": [
+          "प्रिंट क्यू",
+          "रिसायकल बिन",
+          "क्लिपबोर्ड",
+          "टास्कबार"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "The print queue stores pending print jobs and manages the order in which they are processed.",
+        "hi": "प्रिंट क्यू लंबित प्रिंट जॉब को संग्रहीत करती है और उनके प्रिंट होने का क्रम निर्धारित करती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "answer": 0,
-    "explanation": {
-      "en": "Using standard accounts follows the principle of least privilege and reduces the risk of unauthorised system changes.",
-      "hi": "सामान्य अकाउंट का उपयोग न्यूनतम अधिकार के सिद्धांत का पालन करता है और अनधिकृत सिस्टम बदलावों का जोखिम कम करता है।"
+    {
+      "id": "operating-system-015",
+      "sub": "windows",
+      "question": {
+        "en": "A print job is stuck and preventing other documents from printing. What should you try first?",
+        "hi": "एक प्रिंट जॉब अटक गई है और अन्य दस्तावेज़ों को प्रिंट होने से रोक रही है। सबसे पहले क्या प्रयास करना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Cancel the stuck job and restart the print queue if necessary",
+          "Format the hard disk",
+          "Reinstall Windows immediately",
+          "Delete all personal documents"
+        ],
+        "hi": [
+          "अटकी हुई जॉब को रद्द करें और आवश्यकता पड़ने पर प्रिंट क्यू को पुनः शुरू करें",
+          "हार्ड डिस्क को फॉर्मेट करें",
+          "तुरंत विंडोज दोबारा इंस्टॉल करें",
+          "सभी व्यक्तिगत दस्तावेज़ हटा दें"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Cancelling the failed job and restarting the print queue can clear the blockage and allow other jobs to proceed.",
+        "hi": "खराब जॉब को रद्द करने और प्रिंट क्यू को दोबारा शुरू करने से रुकावट दूर हो सकती है और अन्य जॉब प्रिंट हो सकती हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "source": "Practice",
-    "difficulty": "Very High"
-  },
-  {
-    "id": "operating-system-010",
-    "sub": "files",
-    "question": {
-      "en": "Which file format is commonly used to compress multiple files into a single archive?",
-      "hi": "कई फाइलों को एक ही आर्काइव में संपीड़ित करने के लिए सामान्यतः किस फाइल फॉर्मेट का उपयोग किया जाता है?"
+    {
+      "id": "operating-system-016",
+      "sub": "files",
+      "question": {
+        "en": "What should you do before physically removing a USB storage device from a computer?",
+        "hi": "कंप्यूटर से USB स्टोरेज डिवाइस को भौतिक रूप से निकालने से पहले क्या करना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Use the Safely Remove Hardware or Eject option",
+          "Switch off the monitor only",
+          "Rename the USB drive",
+          "Delete all files from the USB drive"
+        ],
+        "hi": [
+          "Safely Remove Hardware या Eject विकल्प का उपयोग करना",
+          "केवल मॉनिटर बंद करना",
+          "USB ड्राइव का नाम बदलना",
+          "USB ड्राइव की सभी फाइलें हटाना"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Safely ejecting a USB device helps ensure pending write operations are completed and reduces the risk of data corruption.",
+        "hi": "USB डिवाइस को सुरक्षित रूप से निकालने से लंबित डेटा लिखने की प्रक्रिया पूरी हो सकती है और डेटा खराब होने का जोखिम कम होता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "options": {
-      "en": [".zip", ".mp3", ".html", ".pptx"],
-      "hi": [".zip", ".mp3", ".html", ".pptx"]
+    {
+      "id": "operating-system-017",
+      "sub": "files",
+      "question": {
+        "en": "What happens when you copy a file from one folder to another?",
+        "hi": "जब आप किसी फाइल को एक फोल्डर से दूसरे फोल्डर में कॉपी करते हैं, तो क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "The original file remains and a duplicate is created",
+          "The original file is deleted",
+          "The file is permanently encrypted",
+          "The file is automatically compressed"
+        ],
+        "hi": [
+          "मूल फाइल बनी रहती है और उसकी एक प्रतिलिपि बन जाती है",
+          "मूल फाइल हट जाती है",
+          "फाइल स्थायी रूप से एन्क्रिप्ट हो जाती है",
+          "फाइल अपने आप संपीड़ित हो जाती है"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Copying creates another instance of the file while leaving the original in its location. Cutting and pasting moves it.",
+        "hi": "कॉपी करने से फाइल की एक दूसरी प्रतिलिपि बनती है और मूल फाइल अपनी जगह बनी रहती है। कट और पेस्ट करने से फाइल स्थानांतरित होती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "answer": 0,
-    "explanation": {
-      "en": "ZIP files can combine multiple files and folders into one compressed archive.",
-      "hi": "ZIP फाइलें कई फाइलों और फोल्डरों को एक संपीड़ित आर्काइव में जोड़ सकती हैं।"
+    {
+      "id": "operating-system-018",
+      "sub": "windows",
+      "question": {
+        "en": "An application stops responding, but the rest of Windows is working normally. What is the most appropriate action?",
+        "hi": "एक एप्लिकेशन प्रतिक्रिया देना बंद कर देता है, लेकिन विंडोज के अन्य कार्य सामान्य रूप से चल रहे हैं। सबसे उचित कदम क्या है?"
+      },
+      "options": {
+        "en": [
+          "Immediately reinstall the operating system",
+          "Disconnect the computer from power",
+          "Wait briefly, then use Task Manager to close the unresponsive application if needed",
+          "Delete the application's installation folder"
+        ],
+        "hi": [
+          "तुरंत ऑपरेटिंग सिस्टम दोबारा इंस्टॉल करना",
+          "कंप्यूटर की बिजली काट देना",
+          "कुछ समय प्रतीक्षा करें, फिर आवश्यकता होने पर टास्क मैनेजर से एप्लिकेशन बंद करें",
+          "एप्लिकेशन का इंस्टॉलेशन फोल्डर हटा देना"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "An application may recover after a short wait. Task Manager can close the affected application without shutting down the entire system.",
+        "hi": "कुछ समय बाद एप्लिकेशन दोबारा काम करना शुरू कर सकता है। टास्क मैनेजर पूरे सिस्टम को बंद किए बिना प्रभावित एप्लिकेशन को बंद कर सकता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "source": "Practice",
-    "difficulty": "Very High"
-  },
-  {
-    "id": "operating-system-011",
-    "sub": "windows",
-    "question": {
-      "en": "What is the appropriate way to remove an installed application in Windows?",
-      "hi": "विंडोज में इंस्टॉल किए गए एप्लिकेशन को हटाने का उचित तरीका क्या है?"
+    {
+      "id": "operating-system-019",
+      "sub": "files",
+      "question": {
+        "en": "In Windows, what determines which application opens a particular file type by default?",
+        "hi": "विंडोज में यह किससे निर्धारित होता है कि किसी विशेष फाइल टाइप को डिफॉल्ट रूप से कौन-सा एप्लिकेशन खोलेगा?"
+      },
+      "options": {
+        "en": [
+          "Screen resolution",
+          "File size",
+          "Recycle Bin settings",
+          "Default app or file association"
+        ],
+        "hi": [
+          "स्क्रीन रिज़ॉल्यूशन",
+          "फाइल का आकार",
+          "रिसायकल बिन सेटिंग्स",
+          "डिफॉल्ट ऐप या फाइल एसोसिएशन"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "File associations connect file extensions, such as .pdf or .jpg, with the applications used to open them.",
+        "hi": "फाइल एसोसिएशन .pdf या .jpg जैसे फाइल एक्सटेंशन को उन्हें खोलने वाले एप्लिकेशन से जोड़ता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "options": {
-      "en": ["Delete its desktop shortcut only", "Uninstall it through Settings or Control Panel", "Rename its installation folder", "Delete the Recycle Bin"],
-      "hi": ["केवल उसका डेस्कटॉप शॉर्टकट हटाना", "सेटिंग्स या कंट्रोल पैनल के माध्यम से उसे अनइंस्टॉल करना", "उसके इंस्टॉलेशन फोल्डर का नाम बदलना", "रिसायकल बिन हटाना"]
+    {
+      "id": "operating-system-020",
+      "sub": "windows",
+      "question": {
+        "en": "Which function key commonly opens the Help section in Windows applications?",
+        "hi": "विंडोज एप्लिकेशन में सामान्यतः कौन-सी फंक्शन की Help सेक्शन खोलती है?"
+      },
+      "options": {
+        "en": [
+          "F2",
+          "F5",
+          "F1",
+          "F12"
+        ],
+        "hi": [
+          "F2",
+          "F5",
+          "F1",
+          "F12"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "F1 is commonly assigned to open Help in many Windows applications.",
+        "hi": "कई विंडोज एप्लिकेशन में F1 कुंजी का उपयोग Help खोलने के लिए किया जाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "answer": 1,
-    "explanation": {
-      "en": "The uninstall option removes the application and its registered components more properly than deleting only its shortcut or folder.",
-      "hi": "अनइंस्टॉल विकल्प एप्लिकेशन और उसके पंजीकृत घटकों को हटाता है। यह केवल शॉर्टकट या फोल्डर हटाने से अधिक उचित तरीका है।"
+    {
+      "id": "operating-system-021",
+      "sub": "windows",
+      "question": {
+        "en": "Which Windows option should you use when another person needs to sign in to the same computer using a different account?",
+        "hi": "जब किसी अन्य व्यक्ति को उसी कंप्यूटर पर अलग अकाउंट से साइन इन करना हो, तो विंडोज का कौन-सा विकल्प उपयोग करना चाहिए?"
+      },
+      "options": {
+        "en": [
+          "Sleep",
+          "Restart",
+          "Sign out",
+          "Shut down"
+        ],
+        "hi": [
+          "स्लीप",
+          "रीस्टार्ट",
+          "साइन आउट",
+          "शट डाउन"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Signing out ends the current user's session and allows another user to sign in with a separate account.",
+        "hi": "साइन आउट करने से वर्तमान यूजर का सेशन समाप्त हो जाता है और दूसरा यूजर अपने अलग अकाउंट से साइन इन कर सकता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "source": "Practice",
-    "difficulty": "Very High"
-  },
-  {
-    "id": "operating-system-012",
-    "sub": "files",
-    "question": {
-      "en": "What does the 'Extract All' option do when used on a ZIP file?",
-      "hi": "ZIP फाइल पर 'Extract All' विकल्प का उपयोग करने से क्या होता है?"
+    {
+      "id": "operating-system-022",
+      "sub": "files",
+      "question": {
+        "en": "Which folder naming practice is most useful for organising monthly reports chronologically?",
+        "hi": "मासिक रिपोर्ट को कालानुक्रमिक क्रम में व्यवस्थित करने के लिए कौन-सी फोल्डर नामकरण प्रक्रिया सबसे उपयोगी है?"
+      },
+      "options": {
+        "en": [
+          "Use a date-first format such as 2026-01-January",
+          "Give every folder the same name",
+          "Use random symbols as folder names",
+          "Avoid using dates in folder names"
+        ],
+        "hi": [
+          "2026-01-January जैसे तारीख-प्रथम फॉर्मेट का उपयोग करना",
+          "हर फोल्डर का नाम समान रखना",
+          "फोल्डर के नाम में यादृच्छिक प्रतीकों का उपयोग करना",
+          "फोल्डर के नाम में तारीख का उपयोग न करना"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "A year-month-day naming pattern sorts folders chronologically and makes them easier to search.",
+        "hi": "वर्ष-महीना-दिन वाला नामकरण फोल्डरों को कालानुक्रमिक क्रम में व्यवस्थित करता है और उन्हें खोजना आसान बनाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
     },
-    "options": {
-      "en": ["Deletes the ZIP file permanently", "Extracts the compressed contents into a folder", "Encrypts the ZIP file", "Uploads the ZIP file to the internet"],
-      "hi": ["ZIP फाइल को स्थायी रूप से हटाता है", "संपीड़ित सामग्री को एक फोल्डर में निकालता है", "ZIP फाइल को एन्क्रिप्ट करता है", "ZIP फाइल को इंटरनेट पर अपलोड करता है"]
+    {
+      "id": "operating-system-023",
+      "sub": "windows",
+      "question": {
+        "en": "Which keyboard shortcut quickly locks a Windows computer?",
+        "hi": "विंडोज कंप्यूटर को तुरंत लॉक करने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग किया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Windows + L",
+          "Ctrl + L",
+          "Alt + L",
+          "Shift + L"
+        ],
+        "hi": [
+          "Windows + L",
+          "Ctrl + L",
+          "Alt + L",
+          "Shift + L"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Windows + L locks the current Windows session and requires authentication to access it again.",
+        "hi": "Windows + L वर्तमान विंडोज सेशन को लॉक करता है और दोबारा उपयोग करने के लिए प्रमाणीकरण आवश्यक होता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
     },
-    "answer": 1,
-    "explanation": {
-      "en": "Extract All decompresses the contents of a ZIP archive so that the individual files can be accessed.",
-      "hi": "Extract All ZIP आर्काइव की सामग्री को डिकम्प्रेस करता है, जिससे अलग-अलग फाइलों तक पहुंच बनाई जा सकती है।"
+    {
+      "id": "operating-system-024",
+      "sub": "files",
+      "question": {
+        "en": "Which function key is commonly used to rename a selected file or folder in Windows?",
+        "hi": "विंडोज में चुनी हुई फाइल या फोल्डर का नाम बदलने के लिए सामान्यतः कौन-सी फंक्शन कुंजी उपयोग की जाती है?"
+      },
+      "options": {
+        "en": [
+          "F1",
+          "F2",
+          "F5",
+          "F12"
+        ],
+        "hi": [
+          "F1",
+          "F2",
+          "F5",
+          "F12"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Pressing F2 in File Explorer activates the rename function for the selected item.",
+        "hi": "फाइल एक्सप्लोरर में F2 दबाने से चुनी हुई फाइल या फोल्डर का नाम बदलने का विकल्प सक्रिय होता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
     },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-013",
-    "sub": "windows",
-    "question": {
-      "en": "What is the process of starting a computer and loading its operating system called?",
-      "hi": "कंप्यूटर को शुरू करने और उसके ऑपरेटिंग सिस्टम को लोड करने की प्रक्रिया क्या कहलाती है?"
-    },
-    "options": {
-      "en": ["Formatting", "Booting", "Scanning", "Debugging"],
-      "hi": ["फॉर्मेटिंग", "बूटिंग", "स्कैनिंग", "डिबगिंग"]
-    },
-    "answer": 1,
-    "explanation": {
-      "en": "Booting is the process in which a computer starts and loads the operating system into memory.",
-      "hi": "बूटिंग वह प्रक्रिया है जिसमें कंप्यूटर शुरू होता है और ऑपरेटिंग सिस्टम को मेमोरी में लोड करता है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-014",
-    "sub": "windows",
-    "question": {
-      "en": "Where are pending print jobs generally stored before being sent to a printer?",
-      "hi": "प्रिंटर को भेजे जाने से पहले लंबित प्रिंट जॉब सामान्यतः कहां संग्रहीत होते हैं?"
-    },
-    "options": {
-      "en": ["Print queue", "Recycle Bin", "Clipboard", "Taskbar"],
-      "hi": ["प्रिंट क्यू", "रिसायकल बिन", "क्लिपबोर्ड", "टास्कबार"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "The print queue stores pending print jobs and manages the order in which they are processed.",
-      "hi": "प्रिंट क्यू लंबित प्रिंट जॉब को संग्रहीत करती है और उनके प्रिंट होने का क्रम निर्धारित करती है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-015",
-    "sub": "windows",
-    "question": {
-      "en": "A print job is stuck and preventing other documents from printing. What should you try first?",
-      "hi": "एक प्रिंट जॉब अटक गई है और अन्य दस्तावेज़ों को प्रिंट होने से रोक रही है। सबसे पहले क्या प्रयास करना चाहिए?"
-    },
-    "options": {
-      "en": ["Cancel the stuck job and restart the print queue if necessary", "Format the hard disk", "Reinstall Windows immediately", "Delete all personal documents"],
-      "hi": ["अटकी हुई जॉब को रद्द करें और आवश्यकता पड़ने पर प्रिंट क्यू को पुनः शुरू करें", "हार्ड डिस्क को फॉर्मेट करें", "तुरंत विंडोज दोबारा इंस्टॉल करें", "सभी व्यक्तिगत दस्तावेज़ हटा दें"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "Cancelling the failed job and restarting the print queue can clear the blockage and allow other jobs to proceed.",
-      "hi": "खराब जॉब को रद्द करने और प्रिंट क्यू को दोबारा शुरू करने से रुकावट दूर हो सकती है और अन्य जॉब प्रिंट हो सकती हैं।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-016",
-    "sub": "files",
-    "question": {
-      "en": "What should you do before physically removing a USB storage device from a computer?",
-      "hi": "कंप्यूटर से USB स्टोरेज डिवाइस को भौतिक रूप से निकालने से पहले क्या करना चाहिए?"
-    },
-    "options": {
-      "en": ["Use the Safely Remove Hardware or Eject option", "Switch off the monitor only", "Rename the USB drive", "Delete all files from the USB drive"],
-      "hi": ["Safely Remove Hardware या Eject विकल्प का उपयोग करना", "केवल मॉनिटर बंद करना", "USB ड्राइव का नाम बदलना", "USB ड्राइव की सभी फाइलें हटाना"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "Safely ejecting a USB device helps ensure pending write operations are completed and reduces the risk of data corruption.",
-      "hi": "USB डिवाइस को सुरक्षित रूप से निकालने से लंबित डेटा लिखने की प्रक्रिया पूरी हो सकती है और डेटा खराब होने का जोखिम कम होता है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-017",
-    "sub": "files",
-    "question": {
-      "en": "What happens when you copy a file from one folder to another?",
-      "hi": "जब आप किसी फाइल को एक फोल्डर से दूसरे फोल्डर में कॉपी करते हैं, तो क्या होता है?"
-    },
-    "options": {
-      "en": ["The original file remains and a duplicate is created", "The original file is deleted", "The file is permanently encrypted", "The file is automatically compressed"],
-      "hi": ["मूल फाइल बनी रहती है और उसकी एक प्रतिलिपि बन जाती है", "मूल फाइल हट जाती है", "फाइल स्थायी रूप से एन्क्रिप्ट हो जाती है", "फाइल अपने आप संपीड़ित हो जाती है"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "Copying creates another instance of the file while leaving the original in its location. Cutting and pasting moves it.",
-      "hi": "कॉपी करने से फाइल की एक दूसरी प्रतिलिपि बनती है और मूल फाइल अपनी जगह बनी रहती है। कट और पेस्ट करने से फाइल स्थानांतरित होती है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-018",
-    "sub": "windows",
-    "question": {
-      "en": "An application stops responding, but the rest of Windows is working normally. What is the most appropriate action?",
-      "hi": "एक एप्लिकेशन प्रतिक्रिया देना बंद कर देता है, लेकिन विंडोज के अन्य कार्य सामान्य रूप से चल रहे हैं। सबसे उचित कदम क्या है?"
-    },
-    "options": {
-      "en": ["Immediately reinstall the operating system", "Disconnect the computer from power", "Wait briefly, then use Task Manager to close the unresponsive application if needed", "Delete the application's installation folder"],
-      "hi": ["तुरंत ऑपरेटिंग सिस्टम दोबारा इंस्टॉल करना", "कंप्यूटर की बिजली काट देना", "कुछ समय प्रतीक्षा करें, फिर आवश्यकता होने पर टास्क मैनेजर से एप्लिकेशन बंद करें", "एप्लिकेशन का इंस्टॉलेशन फोल्डर हटा देना"]
-    },
-    "answer": 2,
-    "explanation": {
-      "en": "An application may recover after a short wait. Task Manager can close the affected application without shutting down the entire system.",
-      "hi": "कुछ समय बाद एप्लिकेशन दोबारा काम करना शुरू कर सकता है। टास्क मैनेजर पूरे सिस्टम को बंद किए बिना प्रभावित एप्लिकेशन को बंद कर सकता है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-019",
-    "sub": "files",
-    "question": {
-      "en": "In Windows, what determines which application opens a particular file type by default?",
-      "hi": "विंडोज में यह किससे निर्धारित होता है कि किसी विशेष फाइल टाइप को डिफॉल्ट रूप से कौन-सा एप्लिकेशन खोलेगा?"
-    },
-    "options": {
-      "en": ["Screen resolution", "File size", "Recycle Bin settings", "Default app or file association"],
-      "hi": ["स्क्रीन रिज़ॉल्यूशन", "फाइल का आकार", "रिसायकल बिन सेटिंग्स", "डिफॉल्ट ऐप या फाइल एसोसिएशन"]
-    },
-    "answer": 3,
-    "explanation": {
-      "en": "File associations connect file extensions, such as .pdf or .jpg, with the applications used to open them.",
-      "hi": "फाइल एसोसिएशन .pdf या .jpg जैसे फाइल एक्सटेंशन को उन्हें खोलने वाले एप्लिकेशन से जोड़ता है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-020",
-    "sub": "windows",
-    "question": {
-      "en": "Which function key commonly opens the Help section in Windows applications?",
-      "hi": "विंडोज एप्लिकेशन में सामान्यतः कौन-सी फंक्शन की Help सेक्शन खोलती है?"
-    },
-    "options": {
-      "en": ["F2", "F5", "F1", "F12"],
-      "hi": ["F2", "F5", "F1", "F12"]
-    },
-    "answer": 2,
-    "explanation": {
-      "en": "F1 is commonly assigned to open Help in many Windows applications.",
-      "hi": "कई विंडोज एप्लिकेशन में F1 कुंजी का उपयोग Help खोलने के लिए किया जाता है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-021",
-    "sub": "windows",
-    "question": {
-      "en": "Which Windows option should you use when another person needs to sign in to the same computer using a different account?",
-      "hi": "जब किसी अन्य व्यक्ति को उसी कंप्यूटर पर अलग अकाउंट से साइन इन करना हो, तो विंडोज का कौन-सा विकल्प उपयोग करना चाहिए?"
-    },
-    "options": {
-      "en": ["Sleep", "Restart", "Sign out", "Shut down"],
-      "hi": ["स्लीप", "रीस्टार्ट", "साइन आउट", "शट डाउन"]
-    },
-    "answer": 2,
-    "explanation": {
-      "en": "Signing out ends the current user's session and allows another user to sign in with a separate account.",
-      "hi": "साइन आउट करने से वर्तमान यूजर का सेशन समाप्त हो जाता है और दूसरा यूजर अपने अलग अकाउंट से साइन इन कर सकता है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-022",
-    "sub": "files",
-    "question": {
-      "en": "Which folder naming practice is most useful for organising monthly reports chronologically?",
-      "hi": "मासिक रिपोर्ट को कालानुक्रमिक क्रम में व्यवस्थित करने के लिए कौन-सी फोल्डर नामकरण प्रक्रिया सबसे उपयोगी है?"
-    },
-    "options": {
-      "en": ["Use a date-first format such as 2026-01-January", "Give every folder the same name", "Use random symbols as folder names", "Avoid using dates in folder names"],
-      "hi": ["2026-01-January जैसे तारीख-प्रथम फॉर्मेट का उपयोग करना", "हर फोल्डर का नाम समान रखना", "फोल्डर के नाम में यादृच्छिक प्रतीकों का उपयोग करना", "फोल्डर के नाम में तारीख का उपयोग न करना"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "A year-month-day naming pattern sorts folders chronologically and makes them easier to search.",
-      "hi": "वर्ष-महीना-दिन वाला नामकरण फोल्डरों को कालानुक्रमिक क्रम में व्यवस्थित करता है और उन्हें खोजना आसान बनाता है।"
-    },
-    "source": "Practice",
-    "difficulty": "High"
-  },
-  {
-    "id": "operating-system-023",
-    "sub": "windows",
-    "question": {
-      "en": "Which keyboard shortcut quickly locks a Windows computer?",
-      "hi": "विंडोज कंप्यूटर को तुरंत लॉक करने के लिए कौन-सा कीबोर्ड शॉर्टकट उपयोग किया जाता है?"
-    },
-    "options": {
-      "en": ["Windows + L", "Ctrl + L", "Alt + L", "Shift + L"],
-      "hi": ["Windows + L", "Ctrl + L", "Alt + L", "Shift + L"]
-    },
-    "answer": 0,
-    "explanation": {
-      "en": "Windows + L locks the current Windows session and requires authentication to access it again.",
-      "hi": "Windows + L वर्तमान विंडोज सेशन को लॉक करता है और दोबारा उपयोग करने के लिए प्रमाणीकरण आवश्यक होता है।"
-    },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "operating-system-024",
-    "sub": "files",
-    "question": {
-      "en": "Which function key is commonly used to rename a selected file or folder in Windows?",
-      "hi": "विंडोज में चुनी हुई फाइल या फोल्डर का नाम बदलने के लिए सामान्यतः कौन-सी फंक्शन कुंजी उपयोग की जाती है?"
-    },
-    "options": {
-      "en": ["F1", "F2", "F5", "F12"],
-      "hi": ["F1", "F2", "F5", "F12"]
-    },
-    "answer": 1,
-    "explanation": {
-      "en": "Pressing F2 in File Explorer activates the rename function for the selected item.",
-      "hi": "फाइल एक्सप्लोरर में F2 दबाने से चुनी हुई फाइल या फोल्डर का नाम बदलने का विकल्प सक्रिय होता है।"
-    },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "operating-system-025",
-    "sub": "windows",
-    "question": {
-      "en": "In Windows, where can you manage applications that launch automatically when the computer starts?",
-      "hi": "विंडोज में कंप्यूटर शुरू होते ही अपने आप चलने वाले एप्लिकेशन को कहां नियंत्रित किया जा सकता है?"
-    },
-    "options": {
-      "en": ["Recycle Bin", "Disk Management", "Startup tab in Task Manager", "Paint"],
-      "hi": ["रिसायकल बिन", "डिस्क मैनेजमेंट", "टास्क मैनेजर का स्टार्टअप टैब", "पेंट"]
-    },
-    "answer": 2,
-    "explanation": {
-      "en": "The Startup tab in Task Manager allows users to enable or disable applications that launch automatically at sign-in.",
-      "hi": "टास्क मैनेजर का स्टार्टअप टैब यूजर को साइन-इन के समय अपने आप शुरू होने वाले एप्लिकेशन चालू या बंद करने की सुविधा देता है।"
-    },
-    "source": "Practice",
-    "difficulty": "Moderate"
-  }
-]
+    {
+      "id": "operating-system-025",
+      "sub": "windows",
+      "question": {
+        "en": "In Windows, where can you manage applications that launch automatically when the computer starts?",
+        "hi": "विंडोज में कंप्यूटर शुरू होते ही अपने आप चलने वाले एप्लिकेशन को कहां नियंत्रित किया जा सकता है?"
+      },
+      "options": {
+        "en": [
+          "Recycle Bin",
+          "Disk Management",
+          "Startup tab in Task Manager",
+          "Paint"
+        ],
+        "hi": [
+          "रिसायकल बिन",
+          "डिस्क मैनेजमेंट",
+          "टास्क मैनेजर का स्टार्टअप टैब",
+          "पेंट"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The Startup tab in Task Manager allows users to enable or disable applications that launch automatically at sign-in.",
+        "hi": "टास्क मैनेजर का स्टार्टअप टैब यूजर को साइन-इन के समय अपने आप शुरू होने वाले एप्लिकेशन चालू या बंद करने की सुविधा देता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    }
   ]
 }

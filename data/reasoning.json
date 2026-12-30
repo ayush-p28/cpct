@@ -8,8 +8,18 @@
         "hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, 30, ?"
       },
       "options": {
-        "en": ["36", "40", "42", "44"],
-        "hi": ["36", "40", "42", "44"]
+        "en": [
+          "36",
+          "40",
+          "42",
+          "44"
+        ],
+        "hi": [
+          "36",
+          "40",
+          "42",
+          "44"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -17,7 +27,7 @@
         "hi": "अंतरों का क्रम 4, 6, 8 और 10 है। अगला अंतर 12 होगा। इसलिए 30 + 12 = 42।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "reasoning-002",
@@ -27,8 +37,18 @@
         "hi": "यदि CAT को प्रत्येक अक्षर को अंग्रेजी वर्णमाला में एक स्थान आगे बढ़ाकर DBU लिखा जाता है, तो DOG को कैसे लिखा जाएगा?"
       },
       "options": {
-        "en": ["EPH", "EOG", "FPI", "DPH"],
-        "hi": ["EPH", "EOG", "FPI", "DPH"]
+        "en": [
+          "EPH",
+          "EOG",
+          "FPI",
+          "DPH"
+        ],
+        "hi": [
+          "EPH",
+          "EOG",
+          "FPI",
+          "DPH"
+        ]
       },
       "answer": 0,
       "explanation": {
@@ -46,8 +66,18 @@
         "hi": "कथन: सभी गुलाब फूल हैं। कुछ फूल जल्दी मुरझा जाते हैं। निष्कर्ष: सभी गुलाब फूल हैं। कौन-सा विकल्प सही है?"
       },
       "options": {
-        "en": ["The conclusion follows", "The conclusion does not follow", "The conclusion contradicts the statements", "Insufficient information"],
-        "hi": ["निष्कर्ष अनुसरण करता है", "निष्कर्ष अनुसरण नहीं करता", "निष्कर्ष कथनों का विरोध करता है", "जानकारी अपर्याप्त है"]
+        "en": [
+          "The conclusion follows",
+          "The conclusion does not follow",
+          "The conclusion contradicts the statements",
+          "Insufficient information"
+        ],
+        "hi": [
+          "निष्कर्ष अनुसरण करता है",
+          "निष्कर्ष अनुसरण नहीं करता",
+          "निष्कर्ष कथनों का विरोध करता है",
+          "जानकारी अपर्याप्त है"
+        ]
       },
       "answer": 0,
       "explanation": {
@@ -65,8 +95,18 @@
         "hi": "यदि सभी पेन स्टेशनरी की वस्तुएँ हैं और सभी स्टेशनरी की वस्तुएँ उपयोगी वस्तुएँ हैं, तो कौन-सा निष्कर्ष निश्चित रूप से सही होगा?"
       },
       "options": {
-        "en": ["All useful objects are pens", "All pens are useful objects", "No pen is useful", "Some pens are not stationery items"],
-        "hi": ["सभी उपयोगी वस्तुएँ पेन हैं", "सभी पेन उपयोगी वस्तुएँ हैं", "कोई पेन उपयोगी नहीं है", "कुछ पेन स्टेशनरी की वस्तुएँ नहीं हैं"]
+        "en": [
+          "All useful objects are pens",
+          "All pens are useful objects",
+          "No pen is useful",
+          "Some pens are not stationery items"
+        ],
+        "hi": [
+          "सभी उपयोगी वस्तुएँ पेन हैं",
+          "सभी पेन उपयोगी वस्तुएँ हैं",
+          "कोई पेन उपयोगी नहीं है",
+          "कुछ पेन स्टेशनरी की वस्तुएँ नहीं हैं"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -74,7 +114,7 @@
         "hi": "चूँकि सभी पेन स्टेशनरी की वस्तुएँ हैं और सभी स्टेशनरी की वस्तुएँ उपयोगी हैं, इसलिए सभी पेन उपयोगी वस्तुएँ होंगे।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "reasoning-005",
@@ -84,8 +124,18 @@
         "hi": "A, B का भाई है। B, C की बहन है। A का C से क्या संबंध है?"
       },
       "options": {
-        "en": ["Father", "Brother", "Uncle", "Cousin"],
-        "hi": ["पिता", "भाई", "चाचा/मामा", "चचेरा/ममेरा भाई"]
+        "en": [
+          "Father",
+          "Brother",
+          "Uncle",
+          "Cousin"
+        ],
+        "hi": [
+          "पिता",
+          "भाई",
+          "चाचा/मामा",
+          "चचेरा/ममेरा भाई"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -103,8 +153,18 @@
         "hi": "एक व्यक्ति 5 किमी उत्तर की ओर चलता है, फिर 3 किमी पूर्व की ओर और अंत में 5 किमी दक्षिण की ओर चलता है। वह प्रारंभिक स्थान से किस दिशा में है?"
       },
       "options": {
-        "en": ["North", "South", "East", "West"],
-        "hi": ["उत्तर", "दक्षिण", "पूर्व", "पश्चिम"]
+        "en": [
+          "North",
+          "South",
+          "East",
+          "West"
+        ],
+        "hi": [
+          "उत्तर",
+          "दक्षिण",
+          "पूर्व",
+          "पश्चिम"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -112,109 +172,297 @@
         "hi": "उत्तर की ओर 5 किमी और दक्षिण की ओर 5 किमी की दूरी एक-दूसरे को समाप्त कर देती है। व्यक्ति प्रारंभिक स्थान से 3 किमी पूर्व में है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
-    [
-  {
-    "id": "reasoning-007",
-    "sub": "logic",
-    "question": {"en": "Six people A, B, C, D, E and F sit in a circle facing the centre. B is immediately to the right of A, F is immediately to the left of A, and C is between B and D. Who sits opposite A?", "hi": "छह व्यक्ति A, B, C, D, E और F एक वृत्त में केंद्र की ओर मुख करके बैठे हैं। B, A के ठीक दाईं ओर है, F, A के ठीक बाईं ओर है और C, B तथा D के बीच में है। A के विपरीत कौन बैठा है?"},
-    "options": {"en": ["B", "C", "E", "D"], "hi": ["B", "C", "E", "D"]},
-    "answer": 3,
-    "explanation": {"en": "The circular order is A, B, C, D, E and F. The person opposite A is D.", "hi": "वृत्त में बैठने का क्रम A, B, C, D, E और F है। A के विपरीत D बैठा है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reasoning-008",
-    "sub": "relations",
-    "question": {"en": "Neha ranks 7th from the top in a class. Amit ranks 12th from the bottom. If Neha is ahead of Amit and there are five students between them, how many students are there in the class?", "hi": "एक कक्षा में नेहा ऊपर से 7वें स्थान पर है। अमित नीचे से 12वें स्थान पर है। यदि नेहा, अमित से आगे है और उनके बीच पाँच विद्यार्थी हैं, तो कक्षा में कुल कितने विद्यार्थी हैं?"},
-    "options": {"en": ["23", "24", "25", "26"], "hi": ["23", "24", "25", "26"]},
-    "answer": 1,
-    "explanation": {"en": "Amit is 13th from the top because five students are between him and Neha. Total students = 13 + 12 - 1 = 24.", "hi": "नेहा और अमित के बीच पाँच विद्यार्थी हैं, इसलिए अमित ऊपर से 13वें स्थान पर है। कुल विद्यार्थी = 13 + 12 - 1 = 24।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reasoning-009",
-    "sub": "relations",
-    "question": {"en": "In a row of students, A is 7th from the left and B is 9th from the right. After A and B exchange positions, A becomes 11th from the left. How many students are in the row?", "hi": "विद्यार्थियों की एक पंक्ति में A बाईं ओर से 7वें और B दाईं ओर से 9वें स्थान पर है। A और B के स्थान बदलने के बाद A बाईं ओर से 11वें स्थान पर हो जाता है। पंक्ति में कुल कितने विद्यार्थी हैं?"},
-    "options": {"en": ["17", "18", "20", "19"], "hi": ["17", "18", "20", "19"]},
-    "answer": 3,
-    "explanation": {"en": "After exchanging positions, A occupies B's original position, which is 11th from the left. Total students = 11 + 9 - 1 = 19.", "hi": "स्थान बदलने के बाद A, B के मूल स्थान पर पहुँचता है, जो बाईं ओर से 11वाँ है। कुल विद्यार्थी = 11 + 9 - 1 = 19।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reasoning-010",
-    "sub": "series",
-    "question": {"en": "In a coding pattern, first replace each consonant with the previous letter and each vowel with the next letter, then reverse the resulting word. If TIGER is coded using this rule, what is the code?", "hi": "एक कूटलेखन नियम में प्रत्येक व्यंजन को पिछले अक्षर और प्रत्येक स्वर को अगले अक्षर से बदला जाता है, फिर बने हुए शब्द को उल्टा लिखा जाता है। इसी नियम से TIGER का कूट क्या होगा?"},
-    "options": {"en": ["QFFJS", "SJFFQ", "QGJFS", "RFJQS"], "hi": ["QFFJS", "SJFFQ", "QGJFS", "RFJQS"]},
-    "answer": 0,
-    "explanation": {"en": "T→S, I→J, G→F, E→F and R→Q, giving SJFFQ. Reversing this result gives QFFJS.", "hi": "T→S, I→J, G→F, E→F और R→Q करने पर SJFFQ मिलता है। इसे उल्टा करने पर QFFJS प्राप्त होता है।"},
-    "source": "Practice",
-    "difficulty": "Hard"
-  },
-  {
-    "id": "reasoning-011",
-    "sub": "series",
-    "question": {"en": "If CAT is coded as XZG using the opposite-letter alphabet pattern (A↔Z, B↔Y, and so on), how will BOOK be coded?", "hi": "यदि विपरीत अक्षर वर्णमाला नियम (A↔Z, B↔Y आदि) के अनुसार CAT का कूट XZG है, तो BOOK का कूट क्या होगा?"},
-    "options": {"en": ["YLLP", "XLLP", "YKKP", "ZLLQ"], "hi": ["YLLP", "XLLP", "YKKP", "ZLLQ"]},
-    "answer": 0,
-    "explanation": {"en": "Using opposite alphabet letters: B→Y, O→L, O→L and K→P. Therefore, BOOK becomes YLLP.", "hi": "विपरीत वर्णमाला अक्षरों के अनुसार B→Y, O→L, O→L और K→P होगा। इसलिए BOOK का कूट YLLP है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reasoning-012",
-    "sub": "logic",
-    "question": {"en": "Which group is different from the others?", "hi": "निम्नलिखित में से कौन-सा समूह अन्य समूहों से अलग है?"},
-    "options": {"en": ["ADG", "PRU", "BEH", "CFI"], "hi": ["ADG", "PRU", "BEH", "CFI"]},
-    "answer": 1,
-    "explanation": {"en": "In ADG, BEH and CFI, the letters advance by three positions each time. PRU does not follow this pattern.", "hi": "ADG, BEH और CFI में प्रत्येक अगला अक्षर तीन स्थान आगे बढ़ता है। PRU इस नियम का पालन नहीं करता।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reasoning-013",
-    "sub": "logic",
-    "question": {"en": "Five boxes A, B, C, D and E are stacked vertically. E is at the top, C is at the bottom, B is immediately above D, and A is immediately above C. Which box is third from the top?", "hi": "पाँच डिब्बे A, B, C, D और E एक के ऊपर एक रखे गए हैं। E सबसे ऊपर है, C सबसे नीचे है, B ठीक D के ऊपर है और A ठीक C के ऊपर है। ऊपर से तीसरे स्थान पर कौन-सा डिब्बा है?"},
-    "options": {"en": ["A", "B", "C", "D"], "hi": ["A", "B", "C", "D"]},
-    "answer": 3,
-    "explanation": {"en": "The order from top to bottom is E, B, D, A, C. Therefore, D is third from the top.", "hi": "ऊपर से नीचे तक क्रम E, B, D, A, C है। इसलिए D ऊपर से तीसरे स्थान पर है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reasoning-014",
-    "sub": "series",
-    "question": {"en": "In the word MANIPULATEQORS, how many consonants are immediately preceded and followed by vowels?", "hi": "शब्द MANIPULATEQORS में कितने व्यंजन ऐसे हैं जिनके ठीक पहले और ठीक बाद स्वर आता है?"},
-    "options": {"en": ["3", "4", "6", "5"], "hi": ["3", "4", "6", "5"]},
-    "answer": 3,
-    "explanation": {"en": "The consonants N, P, L, T and Q are each immediately surrounded by vowels. Therefore, the answer is five.", "hi": "N, P, L, T और Q प्रत्येक के ठीक पहले और बाद में स्वर है। इसलिए उत्तर पाँच है।"},
-    "source": "Practice",
-    "difficulty": "Hard"
-  },
-  {
-    "id": "reasoning-015",
-    "sub": "relations",
-    "question": {"en": "A person walks 3 km north and then 4 km east. What is the shortest straight-line distance from the starting point?", "hi": "एक व्यक्ति 3 किमी उत्तर की ओर चलता है और फिर 4 किमी पूर्व की ओर चलता है। प्रारंभिक स्थान से उसकी सबसे छोटी सीधी दूरी कितनी है?"},
-    "options": {"en": ["7 km", "6 km", "5 km", "4 km"], "hi": ["7 किमी", "6 किमी", "5 किमी", "4 किमी"]},
-    "answer": 2,
-    "explanation": {"en": "The route forms a right-angled triangle with sides 3 km and 4 km. By the Pythagorean theorem, the distance is √(3² + 4²) = 5 km.", "hi": "यह मार्ग 3 किमी और 4 किमी भुजाओं वाला समकोण त्रिभुज बनाता है। पाइथागोरस प्रमेय से दूरी = √(3² + 4²) = 5 किमी।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "reasoning-016",
-    "sub": "logic",
-    "question": {"en": "If today is Monday, what day of the week will it be after 100 days?", "hi": "यदि आज सोमवार है, तो 100 दिनों बाद सप्ताह का कौन-सा दिन होगा?"},
-    "options": {"en": ["Monday", "Wednesday", "Thursday", "Friday"], "hi": ["सोमवार", "बुधवार", "गुरुवार", "शुक्रवार"]},
-    "answer": 1,
-    "explanation": {"en": "A week has seven days. Dividing 100 by 7 gives a remainder of 2. Two days after Monday is Wednesday.", "hi": "एक सप्ताह में सात दिन होते हैं। 100 को 7 से भाग देने पर शेषफल 2 आता है। सोमवार के दो दिन बाद बुधवार होता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  }
-]
+    {
+      "id": "reasoning-007",
+      "sub": "logic",
+      "question": {
+        "en": "Six people A, B, C, D, E and F sit in a circle facing the centre. B is immediately to the right of A, F is immediately to the left of A, and C is between B and D. Who sits opposite A?",
+        "hi": "छह व्यक्ति A, B, C, D, E और F एक वृत्त में केंद्र की ओर मुख करके बैठे हैं। B, A के ठीक दाईं ओर है, F, A के ठीक बाईं ओर है और C, B तथा D के बीच में है। A के विपरीत कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "B",
+          "C",
+          "E",
+          "D"
+        ],
+        "hi": [
+          "B",
+          "C",
+          "E",
+          "D"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The circular order is A, B, C, D, E and F. The person opposite A is D.",
+        "hi": "वृत्त में बैठने का क्रम A, B, C, D, E और F है। A के विपरीत D बैठा है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "reasoning-008",
+      "sub": "relations",
+      "question": {
+        "en": "Neha ranks 7th from the top in a class. Amit ranks 12th from the bottom. If Neha is ahead of Amit and there are five students between them, how many students are there in the class?",
+        "hi": "एक कक्षा में नेहा ऊपर से 7वें स्थान पर है। अमित नीचे से 12वें स्थान पर है। यदि नेहा, अमित से आगे है और उनके बीच पाँच विद्यार्थी हैं, तो कक्षा में कुल कितने विद्यार्थी हैं?"
+      },
+      "options": {
+        "en": [
+          "23",
+          "24",
+          "25",
+          "26"
+        ],
+        "hi": [
+          "23",
+          "24",
+          "25",
+          "26"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Amit is 13th from the top because five students are between him and Neha. Total students = 13 + 12 - 1 = 24.",
+        "hi": "नेहा और अमित के बीच पाँच विद्यार्थी हैं, इसलिए अमित ऊपर से 13वें स्थान पर है। कुल विद्यार्थी = 13 + 12 - 1 = 24।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "reasoning-009",
+      "sub": "relations",
+      "question": {
+        "en": "In a row of students, A is 7th from the left and B is 9th from the right. After A and B exchange positions, A becomes 11th from the left. How many students are in the row?",
+        "hi": "विद्यार्थियों की एक पंक्ति में A बाईं ओर से 7वें और B दाईं ओर से 9वें स्थान पर है। A और B के स्थान बदलने के बाद A बाईं ओर से 11वें स्थान पर हो जाता है। पंक्ति में कुल कितने विद्यार्थी हैं?"
+      },
+      "options": {
+        "en": [
+          "17",
+          "18",
+          "20",
+          "19"
+        ],
+        "hi": [
+          "17",
+          "18",
+          "20",
+          "19"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "After exchanging positions, A occupies B's original position, which is 11th from the left. Total students = 11 + 9 - 1 = 19.",
+        "hi": "स्थान बदलने के बाद A, B के मूल स्थान पर पहुँचता है, जो बाईं ओर से 11वाँ है। कुल विद्यार्थी = 11 + 9 - 1 = 19।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "reasoning-010",
+      "sub": "series",
+      "question": {
+        "en": "In a coding pattern, first replace each consonant with the previous letter and each vowel with the next letter, then reverse the resulting word. If TIGER is coded using this rule, what is the code?",
+        "hi": "एक कूटलेखन नियम में प्रत्येक व्यंजन को पिछले अक्षर और प्रत्येक स्वर को अगले अक्षर से बदला जाता है, फिर बने हुए शब्द को उल्टा लिखा जाता है। इसी नियम से TIGER का कूट क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "QFFJS",
+          "SJFFQ",
+          "QGJFS",
+          "RFJQS"
+        ],
+        "hi": [
+          "QFFJS",
+          "SJFFQ",
+          "QGJFS",
+          "RFJQS"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "T→S, I→J, G→F, E→F and R→Q, giving SJFFQ. Reversing this result gives QFFJS.",
+        "hi": "T→S, I→J, G→F, E→F और R→Q करने पर SJFFQ मिलता है। इसे उल्टा करने पर QFFJS प्राप्त होता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "reasoning-011",
+      "sub": "series",
+      "question": {
+        "en": "If CAT is coded as XZG using the opposite-letter alphabet pattern (A↔Z, B↔Y, and so on), how will BOOK be coded?",
+        "hi": "यदि विपरीत अक्षर वर्णमाला नियम (A↔Z, B↔Y आदि) के अनुसार CAT का कूट XZG है, तो BOOK का कूट क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "YLLP",
+          "XLLP",
+          "YKKP",
+          "ZLLQ"
+        ],
+        "hi": [
+          "YLLP",
+          "XLLP",
+          "YKKP",
+          "ZLLQ"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Using opposite alphabet letters: B→Y, O→L, O→L and K→P. Therefore, BOOK becomes YLLP.",
+        "hi": "विपरीत वर्णमाला अक्षरों के अनुसार B→Y, O→L, O→L और K→P होगा। इसलिए BOOK का कूट YLLP है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "reasoning-012",
+      "sub": "logic",
+      "question": {
+        "en": "Which group is different from the others?",
+        "hi": "निम्नलिखित में से कौन-सा समूह अन्य समूहों से अलग है?"
+      },
+      "options": {
+        "en": [
+          "ADG",
+          "PRU",
+          "BEH",
+          "CFI"
+        ],
+        "hi": [
+          "ADG",
+          "PRU",
+          "BEH",
+          "CFI"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "In ADG, BEH and CFI, the letters advance by three positions each time. PRU does not follow this pattern.",
+        "hi": "ADG, BEH और CFI में प्रत्येक अगला अक्षर तीन स्थान आगे बढ़ता है। PRU इस नियम का पालन नहीं करता।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "reasoning-013",
+      "sub": "logic",
+      "question": {
+        "en": "Five boxes A, B, C, D and E are stacked vertically. E is at the top, C is at the bottom, B is immediately above D, and A is immediately above C. Which box is third from the top?",
+        "hi": "पाँच डिब्बे A, B, C, D और E एक के ऊपर एक रखे गए हैं। E सबसे ऊपर है, C सबसे नीचे है, B ठीक D के ऊपर है और A ठीक C के ऊपर है। ऊपर से तीसरे स्थान पर कौन-सा डिब्बा है?"
+      },
+      "options": {
+        "en": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "hi": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The order from top to bottom is E, B, D, A, C. Therefore, D is third from the top.",
+        "hi": "ऊपर से नीचे तक क्रम E, B, D, A, C है। इसलिए D ऊपर से तीसरे स्थान पर है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "reasoning-014",
+      "sub": "series",
+      "question": {
+        "en": "In the word MANIPULATEQORS, how many consonants are immediately preceded and followed by vowels?",
+        "hi": "शब्द MANIPULATEQORS में कितने व्यंजन ऐसे हैं जिनके ठीक पहले और ठीक बाद स्वर आता है?"
+      },
+      "options": {
+        "en": [
+          "3",
+          "4",
+          "6",
+          "5"
+        ],
+        "hi": [
+          "3",
+          "4",
+          "6",
+          "5"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The consonants N, P, L, T and Q are each immediately surrounded by vowels. Therefore, the answer is five.",
+        "hi": "N, P, L, T और Q प्रत्येक के ठीक पहले और बाद में स्वर है। इसलिए उत्तर पाँच है।"
+      },
+      "source": "Practice",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "reasoning-015",
+      "sub": "relations",
+      "question": {
+        "en": "A person walks 3 km north and then 4 km east. What is the shortest straight-line distance from the starting point?",
+        "hi": "एक व्यक्ति 3 किमी उत्तर की ओर चलता है और फिर 4 किमी पूर्व की ओर चलता है। प्रारंभिक स्थान से उसकी सबसे छोटी सीधी दूरी कितनी है?"
+      },
+      "options": {
+        "en": [
+          "7 km",
+          "6 km",
+          "5 km",
+          "4 km"
+        ],
+        "hi": [
+          "7 किमी",
+          "6 किमी",
+          "5 किमी",
+          "4 किमी"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The route forms a right-angled triangle with sides 3 km and 4 km. By the Pythagorean theorem, the distance is √(3² + 4²) = 5 km.",
+        "hi": "यह मार्ग 3 किमी और 4 किमी भुजाओं वाला समकोण त्रिभुज बनाता है। पाइथागोरस प्रमेय से दूरी = √(3² + 4²) = 5 किमी।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "reasoning-016",
+      "sub": "logic",
+      "question": {
+        "en": "If today is Monday, what day of the week will it be after 100 days?",
+        "hi": "यदि आज सोमवार है, तो 100 दिनों बाद सप्ताह का कौन-सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Monday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "hi": [
+          "सोमवार",
+          "बुधवार",
+          "गुरुवार",
+          "शुक्रवार"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "A week has seven days. Dividing 100 by 7 gives a remainder of 2. Two days after Monday is Wednesday.",
+        "hi": "एक सप्ताह में सात दिन होते हैं। 100 को 7 से भाग देने पर शेषफल 2 आता है। सोमवार के दो दिन बाद बुधवार होता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    }
   ]
 }

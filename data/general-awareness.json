@@ -8,8 +8,18 @@
         "hi": "मध्य प्रदेश की राजधानी कौन-सा शहर है?"
       },
       "options": {
-        "en": ["Indore", "Jabalpur", "Bhopal", "Gwalior"],
-        "hi": ["इंदौर", "जबलपुर", "भोपाल", "ग्वालियर"]
+        "en": [
+          "Indore",
+          "Jabalpur",
+          "Bhopal",
+          "Gwalior"
+        ],
+        "hi": [
+          "इंदौर",
+          "जबलपुर",
+          "भोपाल",
+          "ग्वालियर"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -27,8 +37,18 @@
         "hi": "सांची स्तूप, जो यूनेस्को विश्व धरोहर स्थल है, किस राज्य में स्थित है?"
       },
       "options": {
-        "en": ["Rajasthan", "Madhya Pradesh", "Uttar Pradesh", "Bihar"],
-        "hi": ["राजस्थान", "मध्य प्रदेश", "उत्तर प्रदेश", "बिहार"]
+        "en": [
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Uttar Pradesh",
+          "Bihar"
+        ],
+        "hi": [
+          "राजस्थान",
+          "मध्य प्रदेश",
+          "उत्तर प्रदेश",
+          "बिहार"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -46,8 +66,18 @@
         "hi": "संविधान सभा द्वारा भारतीय संविधान किस तिथि को अपनाया गया था?"
       },
       "options": {
-        "en": ["15 August 1947", "26 January 1950", "26 November 1949", "2 October 1949"],
-        "hi": ["15 अगस्त 1947", "26 जनवरी 1950", "26 नवंबर 1949", "2 अक्टूबर 1949"]
+        "en": [
+          "15 August 1947",
+          "26 January 1950",
+          "26 November 1949",
+          "2 October 1949"
+        ],
+        "hi": [
+          "15 अगस्त 1947",
+          "26 जनवरी 1950",
+          "26 नवंबर 1949",
+          "2 अक्टूबर 1949"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -55,7 +85,7 @@
         "hi": "संविधान सभा ने 26 नवंबर 1949 को भारतीय संविधान अपनाया था। यह 26 जनवरी 1950 को लागू हुआ।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "general-awareness-004",
@@ -65,8 +95,18 @@
         "hi": "भारतीय संविधान के किस भाग में मौलिक अधिकार दिए गए हैं?"
       },
       "options": {
-        "en": ["Part I", "Part II", "Part III", "Part IV"],
-        "hi": ["भाग I", "भाग II", "भाग III", "भाग IV"]
+        "en": [
+          "Part I",
+          "Part II",
+          "Part III",
+          "Part IV"
+        ],
+        "hi": [
+          "भाग I",
+          "भाग II",
+          "भाग III",
+          "भाग IV"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -74,7 +114,7 @@
         "hi": "भारतीय संविधान का भाग III, जिसमें अनुच्छेद 12 से 35 शामिल हैं, मौलिक अधिकारों से संबंधित है।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "general-awareness-005",
@@ -84,8 +124,18 @@
         "hi": "प्रकाश संश्लेषण के दौरान हरे पौधे मुख्य रूप से किस गैस को अवशोषित करते हैं?"
       },
       "options": {
-        "en": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
-        "hi": ["ऑक्सीजन", "नाइट्रोजन", "कार्बन डाइऑक्साइड", "हाइड्रोजन"]
+        "en": [
+          "Oxygen",
+          "Nitrogen",
+          "Carbon dioxide",
+          "Hydrogen"
+        ],
+        "hi": [
+          "ऑक्सीजन",
+          "नाइट्रोजन",
+          "कार्बन डाइऑक्साइड",
+          "हाइड्रोजन"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -103,8 +153,18 @@
         "hi": "25°C तापमान पर शुद्ध जल का लगभग pH मान कितना होता है?"
       },
       "options": {
-        "en": ["3", "5", "7", "9"],
-        "hi": ["3", "5", "7", "9"]
+        "en": [
+          "3",
+          "5",
+          "7",
+          "9"
+        ],
+        "hi": [
+          "3",
+          "5",
+          "7",
+          "9"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -122,8 +182,18 @@
         "hi": "जनवरी 2024 में किस भारतीय अंतरिक्ष मिशन ने सूर्य-पृथ्वी L1 बिंदु के चारों ओर हेलो कक्षा में सफलतापूर्वक अपना अंतरिक्ष यान स्थापित किया?"
       },
       "options": {
-        "en": ["Chandrayaan-2", "Mangalyaan", "Aditya-L1", "Chandrayaan-3"],
-        "hi": ["चंद्रयान-2", "मंगलयान", "आदित्य-L1", "चंद्रयान-3"]
+        "en": [
+          "Chandrayaan-2",
+          "Mangalyaan",
+          "Aditya-L1",
+          "Chandrayaan-3"
+        ],
+        "hi": [
+          "चंद्रयान-2",
+          "मंगलयान",
+          "आदित्य-L1",
+          "चंद्रयान-3"
+        ]
       },
       "answer": 2,
       "explanation": {
@@ -131,7 +201,7 @@
         "hi": "इसरो ने 6 जनवरी 2024 को आदित्य-L1 को सूर्य-पृथ्वी L1 बिंदु के चारों ओर निर्धारित हेलो कक्षा में सफलतापूर्वक स्थापित किया।"
       },
       "source": "Practice",
-      "difficulty": "Moderate"
+      "difficulty": "Medium"
     },
     {
       "id": "general-awareness-008",
@@ -141,8 +211,18 @@
         "hi": "2023 में G20 नेताओं के शिखर सम्मेलन की मेजबानी किस देश ने की थी?"
       },
       "options": {
-        "en": ["Brazil", "India", "Indonesia", "South Africa"],
-        "hi": ["ब्राज़ील", "भारत", "इंडोनेशिया", "दक्षिण अफ्रीका"]
+        "en": [
+          "Brazil",
+          "India",
+          "Indonesia",
+          "South Africa"
+        ],
+        "hi": [
+          "ब्राज़ील",
+          "भारत",
+          "इंडोनेशिया",
+          "दक्षिण अफ्रीका"
+        ]
       },
       "answer": 1,
       "explanation": {
@@ -152,207 +232,585 @@
       "source": "Practice",
       "difficulty": "Easy"
     },
-    [
-  {
-    "id": "general-awareness-009",
-    "sub": "india",
-    "question": {"en": "Which major political change followed the Revolt of 1857 in India?", "hi": "भारत में 1857 के विद्रोह के बाद कौन-सा प्रमुख राजनीतिक परिवर्तन हुआ?"},
-    "options": {"en": ["The Mughal Empire was restored", "The British Crown took direct control from the East India Company", "India became independent", "The Indian National Congress was formed"], "hi": ["मुगल साम्राज्य पुनः स्थापित हुआ", "ब्रिटिश क्राउन ने ईस्ट इंडिया कंपनी से सीधे शासन का नियंत्रण ले लिया", "भारत स्वतंत्र हो गया", "भारतीय राष्ट्रीय कांग्रेस की स्थापना हुई"]},
-    "answer": 1,
-    "explanation": {"en": "After the Revolt of 1857, the Government of India Act 1858 transferred the administration of India from the East India Company to the British Crown.", "hi": "1857 के विद्रोह के बाद भारत शासन अधिनियम 1858 द्वारा भारत का प्रशासन ईस्ट इंडिया कंपनी से ब्रिटिश क्राउन को सौंप दिया गया।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-010",
-    "sub": "india",
-    "question": {"en": "The Swadeshi Movement encouraged Indians primarily to:", "hi": "स्वदेशी आंदोलन ने मुख्य रूप से भारतीयों को किस बात के लिए प्रोत्साहित किया?"},
-    "options": {"en": ["Use indigenous goods and boycott British goods", "Join the British army", "Stop all forms of education", "Support foreign imports"], "hi": ["स्वदेशी वस्तुओं का उपयोग और ब्रिटिश वस्तुओं का बहिष्कार", "ब्रिटिश सेना में शामिल होना", "सभी प्रकार की शिक्षा बंद करना", "विदेशी आयात का समर्थन करना"]},
-    "answer": 0,
-    "explanation": {"en": "The Swadeshi Movement promoted Indian-made goods and the boycott of foreign, particularly British, goods. It gained strength after the Partition of Bengal in 1905.", "hi": "स्वदेशी आंदोलन ने भारत में बनी वस्तुओं के उपयोग और विदेशी, विशेषकर ब्रिटिश वस्तुओं के बहिष्कार को बढ़ावा दिया। 1905 में बंगाल विभाजन के बाद इसे गति मिली।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-011",
-    "sub": "india",
-    "question": {"en": "What was one major objective of India's economic reforms introduced in 1991?", "hi": "1991 में भारत में शुरू किए गए आर्थिक सुधारों का एक प्रमुख उद्देश्य क्या था?"},
-    "options": {"en": ["To increase foreign investment and integrate the economy with global markets", "To end all private businesses", "To stop international trade", "To nationalise every small business"], "hi": ["विदेशी निवेश बढ़ाना और अर्थव्यवस्था को वैश्विक बाजारों से जोड़ना", "सभी निजी व्यवसाय समाप्त करना", "अंतरराष्ट्रीय व्यापार रोकना", "हर छोटे व्यवसाय का राष्ट्रीयकरण करना"]},
-    "answer": 0,
-    "explanation": {"en": "The 1991 reforms introduced liberalisation, privatisation and globalisation measures to improve competitiveness and encourage investment.", "hi": "1991 के सुधारों में प्रतिस्पर्धा बढ़ाने और निवेश को प्रोत्साहित करने के लिए उदारीकरण, निजीकरण और वैश्वीकरण के उपाय शुरू किए गए।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-012",
-    "sub": "mp",
-    "question": {"en": "The Narmada River originates near Amarkantak and flows mainly in which direction before draining into the Arabian Sea?", "hi": "नर्मदा नदी अमरकंटक के पास से निकलती है और अरब सागर में मिलने से पहले मुख्य रूप से किस दिशा में बहती है?"},
-    "options": {"en": ["East", "North", "West", "South"], "hi": ["पूर्व", "उत्तर", "पश्चिम", "दक्षिण"]},
-    "answer": 2,
-    "explanation": {"en": "The Narmada flows westward through a rift valley and empties into the Arabian Sea.", "hi": "नर्मदा नदी भ्रंश घाटी से होकर पश्चिम दिशा में बहती है और अरब सागर में मिलती है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-013",
-    "sub": "india",
-    "question": {"en": "What is the approximate latitudinal extent of mainland India?", "hi": "भारत की मुख्य भूमि का लगभग अक्षांशीय विस्तार कितना है?"},
-    "options": {"en": ["6°45'N to 35°30'N", "8°4'N to 37°6'N", "10°N to 40°N", "12°30'N to 30°N"], "hi": ["6°45' उत्तर से 35°30' उत्तर", "8°4' उत्तर से 37°6' उत्तर", "10° उत्तर से 40° उत्तर", "12°30' उत्तर से 30° उत्तर"]},
-    "answer": 1,
-    "explanation": {"en": "The mainland of India extends approximately from 8°4'N to 37°6'N latitude. The southernmost point of the country, including islands, lies farther south.", "hi": "भारत की मुख्य भूमि लगभग 8°4' उत्तर से 37°6' उत्तर अक्षांश तक फैली हुई है। द्वीपों सहित देश का सबसे दक्षिणी बिंदु इससे भी दक्षिण में स्थित है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-014",
-    "sub": "india",
-    "question": {"en": "Which statement about the Green Revolution in India is incorrect?", "hi": "भारत में हरित क्रांति के संबंध में कौन-सा कथन गलत है?"},
-    "options": {"en": ["It increased the production of food grains", "It began during the First Five-Year Plan and focused mainly on cotton and jute", "It involved high-yielding varieties of seeds", "It was associated with increased use of irrigation and fertilisers"], "hi": ["इससे खाद्यान्न उत्पादन में वृद्धि हुई", "यह पहली पंचवर्षीय योजना के दौरान शुरू हुई और मुख्य रूप से कपास तथा जूट पर केंद्रित थी", "इसमें अधिक उपज देने वाली बीज किस्मों का उपयोग हुआ", "यह सिंचाई और उर्वरकों के बढ़ते उपयोग से जुड़ी थी"]},
-    "answer": 1,
-    "explanation": {"en": "The Green Revolution in India began in the mid-1960s, not during the First Five-Year Plan. It focused mainly on food grains such as wheat and rice.", "hi": "भारत में हरित क्रांति 1960 के दशक के मध्य में शुरू हुई थी, न कि पहली पंचवर्षीय योजना के दौरान। इसका मुख्य ध्यान गेहूँ और चावल जैसे खाद्यान्नों पर था।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-015",
-    "sub": "india",
-    "question": {"en": "Which statement about the Indian economy around the time of independence is incorrect?", "hi": "स्वतंत्रता के समय के आसपास भारतीय अर्थव्यवस्था के संबंध में कौन-सा कथन गलत है?"},
-    "options": {"en": ["The service sector was the largest contributor to India's GDP in 1950", "Agriculture employed a large share of the population", "Industrial development was limited", "The economy was largely dependent on agriculture"], "hi": ["1950 में सेवा क्षेत्र भारत की GDP में सबसे बड़ा योगदानकर्ता था", "जनसंख्या का बड़ा हिस्सा कृषि में कार्यरत था", "औद्योगिक विकास सीमित था", "अर्थव्यवस्था काफी हद तक कृषि पर निर्भर थी"]},
-    "answer": 0,
-    "explanation": {"en": "At the time of independence, agriculture was the dominant sector in employment and economic activity. The service sector did not have the largest contribution as stated.", "hi": "स्वतंत्रता के समय रोजगार और आर्थिक गतिविधियों में कृषि प्रमुख क्षेत्र था। सेवा क्षेत्र का योगदान बताए गए तरीके से सबसे अधिक नहीं था।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-016",
-    "sub": "india",
-    "question": {"en": "What is a key objective of rural development programmes?", "hi": "ग्रामीण विकास कार्यक्रमों का एक प्रमुख उद्देश्य क्या है?"},
-    "options": {"en": ["To reduce access to public services", "To move all rural residents to cities", "To improve village infrastructure and basic amenities", "To discourage agricultural activities"], "hi": ["सार्वजनिक सेवाओं तक पहुँच कम करना", "सभी ग्रामीण निवासियों को शहरों में भेजना", "गाँवों के बुनियादी ढाँचे और आवश्यक सुविधाओं में सुधार करना", "कृषि गतिविधियों को हतोत्साहित करना"]},
-    "answer": 2,
-    "explanation": {"en": "Rural development programmes aim to improve living standards through better roads, sanitation, drinking water, education, healthcare and livelihood opportunities.", "hi": "ग्रामीण विकास कार्यक्रमों का उद्देश्य बेहतर सड़कें, स्वच्छता, पेयजल, शिक्षा, स्वास्थ्य सेवाएँ और आजीविका के अवसर प्रदान करके जीवन स्तर सुधारना है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-017",
-    "sub": "india",
-    "question": {"en": "Where is the headquarters of NITI Aayog located?", "hi": "नीति आयोग का मुख्यालय कहाँ स्थित है?"},
-    "options": {"en": ["Mumbai", "Bhopal", "New Delhi", "Bengaluru"], "hi": ["मुंबई", "भोपाल", "नई दिल्ली", "बेंगलुरु"]},
-    "answer": 2,
-    "explanation": {"en": "NITI Aayog is headquartered in New Delhi. It was established in 2015, replacing the Planning Commission.", "hi": "नीति आयोग का मुख्यालय नई दिल्ली में है। इसकी स्थापना 2015 में योजना आयोग के स्थान पर की गई थी।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-018",
-    "sub": "science",
-    "question": {"en": "Which Indian organisation is responsible for the country's space programme?", "hi": "भारत के अंतरिक्ष कार्यक्रम के लिए कौन-सा भारतीय संगठन जिम्मेदार है?"},
-    "options": {"en": ["ISRO", "DRDO", "CSIR", "BARC"], "hi": ["इसरो", "डीआरडीओ", "सीएसआईआर", "बीएआरसी"]},
-    "answer": 0,
-    "explanation": {"en": "The Indian Space Research Organisation (ISRO) is India's national space agency and is responsible for implementing its space programme.", "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) भारत की राष्ट्रीय अंतरिक्ष एजेंसी है और देश के अंतरिक्ष कार्यक्रम को लागू करने के लिए जिम्मेदार है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-019",
-    "sub": "science",
-    "question": {"en": "What is biotechnology?", "hi": "जैव प्रौद्योगिकी (Biotechnology) क्या है?"},
-    "options": {"en": ["The use of living organisms or their components to develop useful products and processes", "The study of stars and planets", "The design of mechanical engines only", "The study of ancient languages"], "hi": ["उपयोगी उत्पाद और प्रक्रियाएँ विकसित करने के लिए जीवों या उनके घटकों का उपयोग", "तारों और ग्रहों का अध्ययन", "केवल यांत्रिक इंजनों का डिजाइन", "प्राचीन भाषाओं का अध्ययन"]},
-    "answer": 0,
-    "explanation": {"en": "Biotechnology uses living organisms, cells or biological processes to create useful products and technologies, such as vaccines and improved crops.", "hi": "जैव प्रौद्योगिकी में जीवों, कोशिकाओं या जैविक प्रक्रियाओं का उपयोग करके उपयोगी उत्पाद और तकनीक विकसित की जाती हैं, जैसे टीके और बेहतर फसलें।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-020",
-    "sub": "science",
-    "question": {"en": "Which statement about wearable technology is incorrect?", "hi": "पहनने योग्य तकनीक (Wearable Technology) के संबंध में कौन-सा कथन गलत है?"},
-    "options": {"en": ["Wearable devices can monitor heart rate and sleep", "Some wearable devices can track physical activity", "Wearable technology can provide health-related alerts", "Wearable devices are used only for counting steps"], "hi": ["पहनने योग्य उपकरण हृदय गति और नींद की निगरानी कर सकते हैं", "कुछ पहनने योग्य उपकरण शारीरिक गतिविधि ट्रैक कर सकते हैं", "पहनने योग्य तकनीक स्वास्थ्य संबंधी अलर्ट दे सकती है", "पहनने योग्य उपकरण केवल कदम गिनने के लिए उपयोग किए जाते हैं"]},
-    "answer": 3,
-    "explanation": {"en": "Wearable devices have several functions beyond step counting, including heart-rate monitoring, sleep tracking and health notifications.", "hi": "पहनने योग्य उपकरण कदम गिनने के अलावा हृदय गति की निगरानी, नींद ट्रैक करने और स्वास्थ्य सूचनाएँ देने जैसे कई कार्य करते हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-021",
-    "sub": "india",
-    "question": {"en": "On which date did the Constitution of India come into force?", "hi": "भारत का संविधान किस तारीख को लागू हुआ?"},
-    "options": {"en": ["15 August 1947", "26 January 1950", "26 November 1949", "2 October 1950"], "hi": ["15 अगस्त 1947", "26 जनवरी 1950", "26 नवंबर 1949", "2 अक्टूबर 1950"]},
-    "answer": 1,
-    "explanation": {"en": "The Constitution of India came into force on 26 January 1950, which is celebrated annually as Republic Day. It was adopted on 26 November 1949.", "hi": "भारत का संविधान 26 जनवरी 1950 को लागू हुआ, जिसे हर वर्ष गणतंत्र दिवस के रूप में मनाया जाता है। इसे 26 नवंबर 1949 को अपनाया गया था।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-022",
-    "sub": "india",
-    "question": {"en": "Which Article of the Indian Constitution guarantees the Right to Constitutional Remedies?", "hi": "भारतीय संविधान का कौन-सा अनुच्छेद संवैधानिक उपचारों के अधिकार की गारंटी देता है?"},
-    "options": {"en": ["Article 32", "Article 14", "Article 19", "Article 21"], "hi": ["अनुच्छेद 32", "अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21"]},
-    "answer": 0,
-    "explanation": {"en": "Article 32 allows individuals to approach the Supreme Court for enforcement of Fundamental Rights.", "hi": "अनुच्छेद 32 व्यक्तियों को मौलिक अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-023",
-    "sub": "mp",
-    "question": {"en": "Where is the principal seat of the Madhya Pradesh High Court located?", "hi": "मध्य प्रदेश उच्च न्यायालय का मुख्य पीठ कहाँ स्थित है?"},
-    "options": {"en": ["Indore", "Jabalpur", "Bhopal", "Gwalior"], "hi": ["इंदौर", "जबलपुर", "भोपाल", "ग्वालियर"]},
-    "answer": 1,
-    "explanation": {"en": "The principal seat of the Madhya Pradesh High Court is at Jabalpur. It also has benches at Indore and Gwalior.", "hi": "मध्य प्रदेश उच्च न्यायालय की मुख्य पीठ जबलपुर में है। इसकी पीठें इंदौर और ग्वालियर में भी हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-024",
-    "sub": "mp",
-    "question": {"en": "In which district of Madhya Pradesh are the Bhimbetka rock shelters located?", "hi": "मध्य प्रदेश के किस जिले में भीमबेटका शैलाश्रय स्थित हैं?"},
-    "options": {"en": ["Dhar", "Sehore", "Betul", "Raisen"], "hi": ["धार", "सीहोर", "बैतूल", "रायसेन"]},
-    "answer": 3,
-    "explanation": {"en": "The Bhimbetka rock shelters are located in Raisen district of Madhya Pradesh and are recognised as a UNESCO World Heritage Site.", "hi": "भीमबेटका शैलाश्रय मध्य प्रदेश के रायसेन जिले में स्थित हैं और यूनेस्को विश्व धरोहर स्थल के रूप में मान्यता प्राप्त हैं।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-025",
-    "sub": "mp",
-    "question": {"en": "The Tapti River originates near which place in Madhya Pradesh?", "hi": "ताप्ती नदी मध्य प्रदेश में किस स्थान के पास से निकलती है?"},
-    "options": {"en": ["Amarkantak", "Maheshwar", "Pachmarhi", "Multai in Betul district"], "hi": ["अमरकंटक", "महेश्वर", "पचमढ़ी", "बैतूल जिले का मुलताई"]},
-    "answer": 3,
-    "explanation": {"en": "The Tapti River originates near Multai in Betul district of Madhya Pradesh and flows westward towards the Arabian Sea.", "hi": "ताप्ती नदी मध्य प्रदेश के बैतूल जिले में मुलताई के पास से निकलती है और पश्चिम दिशा में अरब सागर की ओर बहती है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-026",
-    "sub": "science",
-    "question": {"en": "On which date did Chandrayaan-3 successfully land on the Moon?", "hi": "चंद्रयान-3 ने चंद्रमा पर सफलतापूर्वक किस तारीख को लैंडिंग की थी?"},
-    "options": {"en": ["23 August 2023", "15 August 2023", "2 September 2023", "14 July 2023"], "hi": ["23 अगस्त 2023", "15 अगस्त 2023", "2 सितंबर 2023", "14 जुलाई 2023"]},
-    "answer": 0,
-    "explanation": {"en": "Chandrayaan-3 successfully landed on the Moon on 23 August 2023. India observes this date as National Space Day.", "hi": "चंद्रयान-3 ने 23 अगस्त 2023 को चंद्रमा पर सफलतापूर्वक लैंडिंग की थी। भारत इस तारीख को राष्ट्रीय अंतरिक्ष दिवस के रूप में मनाता है।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  },
-  {
-    "id": "general-awareness-027",
-    "sub": "science",
-    "question": {"en": "What is the primary objective of India's Aditya-L1 mission?", "hi": "भारत के आदित्य-L1 मिशन का मुख्य उद्देश्य क्या है?"},
-    "options": {"en": ["To study Mars", "To study the Sun", "To explore the Moon", "To study Jupiter"], "hi": ["मंगल ग्रह का अध्ययन करना", "सूर्य का अध्ययन करना", "चंद्रमा का अन्वेषण करना", "बृहस्पति का अध्ययन करना"]},
-    "answer": 1,
-    "explanation": {"en": "Aditya-L1 is India's solar observatory mission designed to study the Sun and its outer atmosphere from a halo orbit around the Sun-Earth L1 point.", "hi": "आदित्य-L1 भारत का सौर वेधशाला मिशन है, जिसे सूर्य-पृथ्वी L1 बिंदु के चारों ओर हेलो कक्षा से सूर्य और उसके बाहरी वातावरण का अध्ययन करने के लिए बनाया गया है।"},
-    "source": "Practice",
-    "difficulty": "Moderate"
-  },
-  {
-    "id": "general-awareness-028",
-    "sub": "india",
-    "question": {"en": "Which organisation developed the Unified Payments Interface (UPI) in India?", "hi": "भारत में यूनिफाइड पेमेंट्स इंटरफेस (UPI) का विकास किस संगठन ने किया?"},
-    "options": {"en": ["Reserve Bank of India", "National Payments Corporation of India", "State Bank of India", "Ministry of Finance"], "hi": ["भारतीय रिजर्व बैंक", "भारतीय राष्ट्रीय भुगतान निगम", "भारतीय स्टेट बैंक", "वित्त मंत्रालय"]},
-    "answer": 1,
-    "explanation": {"en": "The National Payments Corporation of India (NPCI) developed UPI to enable instant bank-to-bank digital payments.", "hi": "भारतीय राष्ट्रीय भुगतान निगम (NPCI) ने बैंक-से-बैंक तुरंत डिजिटल भुगतान की सुविधा देने के लिए UPI विकसित किया।"},
-    "source": "Practice",
-    "difficulty": "Easy"
-  }
-]
+    {
+      "id": "general-awareness-009",
+      "sub": "india",
+      "question": {
+        "en": "Which major political change followed the Revolt of 1857 in India?",
+        "hi": "भारत में 1857 के विद्रोह के बाद कौन-सा प्रमुख राजनीतिक परिवर्तन हुआ?"
+      },
+      "options": {
+        "en": [
+          "The Mughal Empire was restored",
+          "The British Crown took direct control from the East India Company",
+          "India became independent",
+          "The Indian National Congress was formed"
+        ],
+        "hi": [
+          "मुगल साम्राज्य पुनः स्थापित हुआ",
+          "ब्रिटिश क्राउन ने ईस्ट इंडिया कंपनी से सीधे शासन का नियंत्रण ले लिया",
+          "भारत स्वतंत्र हो गया",
+          "भारतीय राष्ट्रीय कांग्रेस की स्थापना हुई"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "After the Revolt of 1857, the Government of India Act 1858 transferred the administration of India from the East India Company to the British Crown.",
+        "hi": "1857 के विद्रोह के बाद भारत शासन अधिनियम 1858 द्वारा भारत का प्रशासन ईस्ट इंडिया कंपनी से ब्रिटिश क्राउन को सौंप दिया गया।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-010",
+      "sub": "india",
+      "question": {
+        "en": "The Swadeshi Movement encouraged Indians primarily to:",
+        "hi": "स्वदेशी आंदोलन ने मुख्य रूप से भारतीयों को किस बात के लिए प्रोत्साहित किया?"
+      },
+      "options": {
+        "en": [
+          "Use indigenous goods and boycott British goods",
+          "Join the British army",
+          "Stop all forms of education",
+          "Support foreign imports"
+        ],
+        "hi": [
+          "स्वदेशी वस्तुओं का उपयोग और ब्रिटिश वस्तुओं का बहिष्कार",
+          "ब्रिटिश सेना में शामिल होना",
+          "सभी प्रकार की शिक्षा बंद करना",
+          "विदेशी आयात का समर्थन करना"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "The Swadeshi Movement promoted Indian-made goods and the boycott of foreign, particularly British, goods. It gained strength after the Partition of Bengal in 1905.",
+        "hi": "स्वदेशी आंदोलन ने भारत में बनी वस्तुओं के उपयोग और विदेशी, विशेषकर ब्रिटिश वस्तुओं के बहिष्कार को बढ़ावा दिया। 1905 में बंगाल विभाजन के बाद इसे गति मिली।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-011",
+      "sub": "india",
+      "question": {
+        "en": "What was one major objective of India's economic reforms introduced in 1991?",
+        "hi": "1991 में भारत में शुरू किए गए आर्थिक सुधारों का एक प्रमुख उद्देश्य क्या था?"
+      },
+      "options": {
+        "en": [
+          "To increase foreign investment and integrate the economy with global markets",
+          "To end all private businesses",
+          "To stop international trade",
+          "To nationalise every small business"
+        ],
+        "hi": [
+          "विदेशी निवेश बढ़ाना और अर्थव्यवस्था को वैश्विक बाजारों से जोड़ना",
+          "सभी निजी व्यवसाय समाप्त करना",
+          "अंतरराष्ट्रीय व्यापार रोकना",
+          "हर छोटे व्यवसाय का राष्ट्रीयकरण करना"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "The 1991 reforms introduced liberalisation, privatisation and globalisation measures to improve competitiveness and encourage investment.",
+        "hi": "1991 के सुधारों में प्रतिस्पर्धा बढ़ाने और निवेश को प्रोत्साहित करने के लिए उदारीकरण, निजीकरण और वैश्वीकरण के उपाय शुरू किए गए।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-012",
+      "sub": "mp",
+      "question": {
+        "en": "The Narmada River originates near Amarkantak and flows mainly in which direction before draining into the Arabian Sea?",
+        "hi": "नर्मदा नदी अमरकंटक के पास से निकलती है और अरब सागर में मिलने से पहले मुख्य रूप से किस दिशा में बहती है?"
+      },
+      "options": {
+        "en": [
+          "East",
+          "North",
+          "West",
+          "South"
+        ],
+        "hi": [
+          "पूर्व",
+          "उत्तर",
+          "पश्चिम",
+          "दक्षिण"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The Narmada flows westward through a rift valley and empties into the Arabian Sea.",
+        "hi": "नर्मदा नदी भ्रंश घाटी से होकर पश्चिम दिशा में बहती है और अरब सागर में मिलती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-013",
+      "sub": "india",
+      "question": {
+        "en": "What is the approximate latitudinal extent of mainland India?",
+        "hi": "भारत की मुख्य भूमि का लगभग अक्षांशीय विस्तार कितना है?"
+      },
+      "options": {
+        "en": [
+          "6°45'N to 35°30'N",
+          "8°4'N to 37°6'N",
+          "10°N to 40°N",
+          "12°30'N to 30°N"
+        ],
+        "hi": [
+          "6°45' उत्तर से 35°30' उत्तर",
+          "8°4' उत्तर से 37°6' उत्तर",
+          "10° उत्तर से 40° उत्तर",
+          "12°30' उत्तर से 30° उत्तर"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The mainland of India extends approximately from 8°4'N to 37°6'N latitude. The southernmost point of the country, including islands, lies farther south.",
+        "hi": "भारत की मुख्य भूमि लगभग 8°4' उत्तर से 37°6' उत्तर अक्षांश तक फैली हुई है। द्वीपों सहित देश का सबसे दक्षिणी बिंदु इससे भी दक्षिण में स्थित है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-014",
+      "sub": "india",
+      "question": {
+        "en": "Which statement about the Green Revolution in India is incorrect?",
+        "hi": "भारत में हरित क्रांति के संबंध में कौन-सा कथन गलत है?"
+      },
+      "options": {
+        "en": [
+          "It increased the production of food grains",
+          "It began during the First Five-Year Plan and focused mainly on cotton and jute",
+          "It involved high-yielding varieties of seeds",
+          "It was associated with increased use of irrigation and fertilisers"
+        ],
+        "hi": [
+          "इससे खाद्यान्न उत्पादन में वृद्धि हुई",
+          "यह पहली पंचवर्षीय योजना के दौरान शुरू हुई और मुख्य रूप से कपास तथा जूट पर केंद्रित थी",
+          "इसमें अधिक उपज देने वाली बीज किस्मों का उपयोग हुआ",
+          "यह सिंचाई और उर्वरकों के बढ़ते उपयोग से जुड़ी थी"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The Green Revolution in India began in the mid-1960s, not during the First Five-Year Plan. It focused mainly on food grains such as wheat and rice.",
+        "hi": "भारत में हरित क्रांति 1960 के दशक के मध्य में शुरू हुई थी, न कि पहली पंचवर्षीय योजना के दौरान। इसका मुख्य ध्यान गेहूँ और चावल जैसे खाद्यान्नों पर था।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-015",
+      "sub": "india",
+      "question": {
+        "en": "Which statement about the Indian economy around the time of independence is incorrect?",
+        "hi": "स्वतंत्रता के समय के आसपास भारतीय अर्थव्यवस्था के संबंध में कौन-सा कथन गलत है?"
+      },
+      "options": {
+        "en": [
+          "The service sector was the largest contributor to India's GDP in 1950",
+          "Agriculture employed a large share of the population",
+          "Industrial development was limited",
+          "The economy was largely dependent on agriculture"
+        ],
+        "hi": [
+          "1950 में सेवा क्षेत्र भारत की GDP में सबसे बड़ा योगदानकर्ता था",
+          "जनसंख्या का बड़ा हिस्सा कृषि में कार्यरत था",
+          "औद्योगिक विकास सीमित था",
+          "अर्थव्यवस्था काफी हद तक कृषि पर निर्भर थी"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "At the time of independence, agriculture was the dominant sector in employment and economic activity. The service sector did not have the largest contribution as stated.",
+        "hi": "स्वतंत्रता के समय रोजगार और आर्थिक गतिविधियों में कृषि प्रमुख क्षेत्र था। सेवा क्षेत्र का योगदान बताए गए तरीके से सबसे अधिक नहीं था।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-016",
+      "sub": "india",
+      "question": {
+        "en": "What is a key objective of rural development programmes?",
+        "hi": "ग्रामीण विकास कार्यक्रमों का एक प्रमुख उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "To reduce access to public services",
+          "To move all rural residents to cities",
+          "To improve village infrastructure and basic amenities",
+          "To discourage agricultural activities"
+        ],
+        "hi": [
+          "सार्वजनिक सेवाओं तक पहुँच कम करना",
+          "सभी ग्रामीण निवासियों को शहरों में भेजना",
+          "गाँवों के बुनियादी ढाँचे और आवश्यक सुविधाओं में सुधार करना",
+          "कृषि गतिविधियों को हतोत्साहित करना"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Rural development programmes aim to improve living standards through better roads, sanitation, drinking water, education, healthcare and livelihood opportunities.",
+        "hi": "ग्रामीण विकास कार्यक्रमों का उद्देश्य बेहतर सड़कें, स्वच्छता, पेयजल, शिक्षा, स्वास्थ्य सेवाएँ और आजीविका के अवसर प्रदान करके जीवन स्तर सुधारना है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-017",
+      "sub": "india",
+      "question": {
+        "en": "Where is the headquarters of NITI Aayog located?",
+        "hi": "नीति आयोग का मुख्यालय कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Mumbai",
+          "Bhopal",
+          "New Delhi",
+          "Bengaluru"
+        ],
+        "hi": [
+          "मुंबई",
+          "भोपाल",
+          "नई दिल्ली",
+          "बेंगलुरु"
+        ]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "NITI Aayog is headquartered in New Delhi. It was established in 2015, replacing the Planning Commission.",
+        "hi": "नीति आयोग का मुख्यालय नई दिल्ली में है। इसकी स्थापना 2015 में योजना आयोग के स्थान पर की गई थी।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-018",
+      "sub": "science",
+      "question": {
+        "en": "Which Indian organisation is responsible for the country's space programme?",
+        "hi": "भारत के अंतरिक्ष कार्यक्रम के लिए कौन-सा भारतीय संगठन जिम्मेदार है?"
+      },
+      "options": {
+        "en": [
+          "ISRO",
+          "DRDO",
+          "CSIR",
+          "BARC"
+        ],
+        "hi": [
+          "इसरो",
+          "डीआरडीओ",
+          "सीएसआईआर",
+          "बीएआरसी"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "The Indian Space Research Organisation (ISRO) is India's national space agency and is responsible for implementing its space programme.",
+        "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) भारत की राष्ट्रीय अंतरिक्ष एजेंसी है और देश के अंतरिक्ष कार्यक्रम को लागू करने के लिए जिम्मेदार है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-019",
+      "sub": "science",
+      "question": {
+        "en": "What is biotechnology?",
+        "hi": "जैव प्रौद्योगिकी (Biotechnology) क्या है?"
+      },
+      "options": {
+        "en": [
+          "The use of living organisms or their components to develop useful products and processes",
+          "The study of stars and planets",
+          "The design of mechanical engines only",
+          "The study of ancient languages"
+        ],
+        "hi": [
+          "उपयोगी उत्पाद और प्रक्रियाएँ विकसित करने के लिए जीवों या उनके घटकों का उपयोग",
+          "तारों और ग्रहों का अध्ययन",
+          "केवल यांत्रिक इंजनों का डिजाइन",
+          "प्राचीन भाषाओं का अध्ययन"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Biotechnology uses living organisms, cells or biological processes to create useful products and technologies, such as vaccines and improved crops.",
+        "hi": "जैव प्रौद्योगिकी में जीवों, कोशिकाओं या जैविक प्रक्रियाओं का उपयोग करके उपयोगी उत्पाद और तकनीक विकसित की जाती हैं, जैसे टीके और बेहतर फसलें।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-020",
+      "sub": "science",
+      "question": {
+        "en": "Which statement about wearable technology is incorrect?",
+        "hi": "पहनने योग्य तकनीक (Wearable Technology) के संबंध में कौन-सा कथन गलत है?"
+      },
+      "options": {
+        "en": [
+          "Wearable devices can monitor heart rate and sleep",
+          "Some wearable devices can track physical activity",
+          "Wearable technology can provide health-related alerts",
+          "Wearable devices are used only for counting steps"
+        ],
+        "hi": [
+          "पहनने योग्य उपकरण हृदय गति और नींद की निगरानी कर सकते हैं",
+          "कुछ पहनने योग्य उपकरण शारीरिक गतिविधि ट्रैक कर सकते हैं",
+          "पहनने योग्य तकनीक स्वास्थ्य संबंधी अलर्ट दे सकती है",
+          "पहनने योग्य उपकरण केवल कदम गिनने के लिए उपयोग किए जाते हैं"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "Wearable devices have several functions beyond step counting, including heart-rate monitoring, sleep tracking and health notifications.",
+        "hi": "पहनने योग्य उपकरण कदम गिनने के अलावा हृदय गति की निगरानी, नींद ट्रैक करने और स्वास्थ्य सूचनाएँ देने जैसे कई कार्य करते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-021",
+      "sub": "india",
+      "question": {
+        "en": "On which date did the Constitution of India come into force?",
+        "hi": "भारत का संविधान किस तारीख को लागू हुआ?"
+      },
+      "options": {
+        "en": [
+          "15 August 1947",
+          "26 January 1950",
+          "26 November 1949",
+          "2 October 1950"
+        ],
+        "hi": [
+          "15 अगस्त 1947",
+          "26 जनवरी 1950",
+          "26 नवंबर 1949",
+          "2 अक्टूबर 1950"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The Constitution of India came into force on 26 January 1950, which is celebrated annually as Republic Day. It was adopted on 26 November 1949.",
+        "hi": "भारत का संविधान 26 जनवरी 1950 को लागू हुआ, जिसे हर वर्ष गणतंत्र दिवस के रूप में मनाया जाता है। इसे 26 नवंबर 1949 को अपनाया गया था।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-022",
+      "sub": "india",
+      "question": {
+        "en": "Which Article of the Indian Constitution guarantees the Right to Constitutional Remedies?",
+        "hi": "भारतीय संविधान का कौन-सा अनुच्छेद संवैधानिक उपचारों के अधिकार की गारंटी देता है?"
+      },
+      "options": {
+        "en": [
+          "Article 32",
+          "Article 14",
+          "Article 19",
+          "Article 21"
+        ],
+        "hi": [
+          "अनुच्छेद 32",
+          "अनुच्छेद 14",
+          "अनुच्छेद 19",
+          "अनुच्छेद 21"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Article 32 allows individuals to approach the Supreme Court for enforcement of Fundamental Rights.",
+        "hi": "अनुच्छेद 32 व्यक्तियों को मौलिक अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-023",
+      "sub": "mp",
+      "question": {
+        "en": "Where is the principal seat of the Madhya Pradesh High Court located?",
+        "hi": "मध्य प्रदेश उच्च न्यायालय का मुख्य पीठ कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Indore",
+          "Jabalpur",
+          "Bhopal",
+          "Gwalior"
+        ],
+        "hi": [
+          "इंदौर",
+          "जबलपुर",
+          "भोपाल",
+          "ग्वालियर"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The principal seat of the Madhya Pradesh High Court is at Jabalpur. It also has benches at Indore and Gwalior.",
+        "hi": "मध्य प्रदेश उच्च न्यायालय की मुख्य पीठ जबलपुर में है। इसकी पीठें इंदौर और ग्वालियर में भी हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-024",
+      "sub": "mp",
+      "question": {
+        "en": "In which district of Madhya Pradesh are the Bhimbetka rock shelters located?",
+        "hi": "मध्य प्रदेश के किस जिले में भीमबेटका शैलाश्रय स्थित हैं?"
+      },
+      "options": {
+        "en": [
+          "Dhar",
+          "Sehore",
+          "Betul",
+          "Raisen"
+        ],
+        "hi": [
+          "धार",
+          "सीहोर",
+          "बैतूल",
+          "रायसेन"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The Bhimbetka rock shelters are located in Raisen district of Madhya Pradesh and are recognised as a UNESCO World Heritage Site.",
+        "hi": "भीमबेटका शैलाश्रय मध्य प्रदेश के रायसेन जिले में स्थित हैं और यूनेस्को विश्व धरोहर स्थल के रूप में मान्यता प्राप्त हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-025",
+      "sub": "mp",
+      "question": {
+        "en": "The Tapti River originates near which place in Madhya Pradesh?",
+        "hi": "ताप्ती नदी मध्य प्रदेश में किस स्थान के पास से निकलती है?"
+      },
+      "options": {
+        "en": [
+          "Amarkantak",
+          "Maheshwar",
+          "Pachmarhi",
+          "Multai in Betul district"
+        ],
+        "hi": [
+          "अमरकंटक",
+          "महेश्वर",
+          "पचमढ़ी",
+          "बैतूल जिले का मुलताई"
+        ]
+      },
+      "answer": 3,
+      "explanation": {
+        "en": "The Tapti River originates near Multai in Betul district of Madhya Pradesh and flows westward towards the Arabian Sea.",
+        "hi": "ताप्ती नदी मध्य प्रदेश के बैतूल जिले में मुलताई के पास से निकलती है और पश्चिम दिशा में अरब सागर की ओर बहती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-026",
+      "sub": "science",
+      "question": {
+        "en": "On which date did Chandrayaan-3 successfully land on the Moon?",
+        "hi": "चंद्रयान-3 ने चंद्रमा पर सफलतापूर्वक किस तारीख को लैंडिंग की थी?"
+      },
+      "options": {
+        "en": [
+          "23 August 2023",
+          "15 August 2023",
+          "2 September 2023",
+          "14 July 2023"
+        ],
+        "hi": [
+          "23 अगस्त 2023",
+          "15 अगस्त 2023",
+          "2 सितंबर 2023",
+          "14 जुलाई 2023"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Chandrayaan-3 successfully landed on the Moon on 23 August 2023. India observes this date as National Space Day.",
+        "hi": "चंद्रयान-3 ने 23 अगस्त 2023 को चंद्रमा पर सफलतापूर्वक लैंडिंग की थी। भारत इस तारीख को राष्ट्रीय अंतरिक्ष दिवस के रूप में मनाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "general-awareness-027",
+      "sub": "science",
+      "question": {
+        "en": "What is the primary objective of India's Aditya-L1 mission?",
+        "hi": "भारत के आदित्य-L1 मिशन का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "To study Mars",
+          "To study the Sun",
+          "To explore the Moon",
+          "To study Jupiter"
+        ],
+        "hi": [
+          "मंगल ग्रह का अध्ययन करना",
+          "सूर्य का अध्ययन करना",
+          "चंद्रमा का अन्वेषण करना",
+          "बृहस्पति का अध्ययन करना"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Aditya-L1 is India's solar observatory mission designed to study the Sun and its outer atmosphere from a halo orbit around the Sun-Earth L1 point.",
+        "hi": "आदित्य-L1 भारत का सौर वेधशाला मिशन है, जिसे सूर्य-पृथ्वी L1 बिंदु के चारों ओर हेलो कक्षा से सूर्य और उसके बाहरी वातावरण का अध्ययन करने के लिए बनाया गया है।"
+      },
+      "source": "Practice",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "general-awareness-028",
+      "sub": "india",
+      "question": {
+        "en": "Which organisation developed the Unified Payments Interface (UPI) in India?",
+        "hi": "भारत में यूनिफाइड पेमेंट्स इंटरफेस (UPI) का विकास किस संगठन ने किया?"
+      },
+      "options": {
+        "en": [
+          "Reserve Bank of India",
+          "National Payments Corporation of India",
+          "State Bank of India",
+          "Ministry of Finance"
+        ],
+        "hi": [
+          "भारतीय रिजर्व बैंक",
+          "भारतीय राष्ट्रीय भुगतान निगम",
+          "भारतीय स्टेट बैंक",
+          "वित्त मंत्रालय"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The National Payments Corporation of India (NPCI) developed UPI to enable instant bank-to-bank digital payments.",
+        "hi": "भारतीय राष्ट्रीय भुगतान निगम (NPCI) ने बैंक-से-बैंक तुरंत डिजिटल भुगतान की सुविधा देने के लिए UPI विकसित किया।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    }
   ]
 }
