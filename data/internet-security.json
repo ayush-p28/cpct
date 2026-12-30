@@ -1,3 +1,673 @@
 {
- "questions": []
+  "questions": [
+    {
+      "id": "internet-security-001",
+      "sub": "internet",
+      "question": {
+        "en": "What is the full form of URL?",
+        "hi": "URL का पूर्ण रूप क्या है?"
+      },
+      "options": {
+        "en": ["Uniform Resource Locator", "Universal Reference Link", "Unified Resource Language", "Uniform Routing Location"],
+        "hi": ["यूनिफॉर्म रिसोर्स लोकेटर", "यूनिवर्सल रेफरेंस लिंक", "यूनिफाइड रिसोर्स लैंग्वेज", "यूनिफॉर्म रूटिंग लोकेशन"]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "URL stands for Uniform Resource Locator. It specifies the address of a resource available on the internet.",
+        "hi": "URL का अर्थ यूनिफॉर्म रिसोर्स लोकेटर है। यह इंटरनेट पर उपलब्ध किसी संसाधन का पता बताता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "internet-security-002",
+      "sub": "internet",
+      "question": {
+        "en": "Which email field allows recipients to receive a message without revealing their addresses to other recipients?",
+        "hi": "ईमेल का कौन-सा फील्ड प्राप्तकर्ताओं के ईमेल पते को अन्य प्राप्तकर्ताओं से छिपाकर संदेश भेजने की सुविधा देता है?"
+      },
+      "options": {
+        "en": ["To", "CC", "BCC", "Subject"],
+        "hi": ["To", "CC", "BCC", "Subject"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "BCC stands for Blind Carbon Copy. Addresses entered in this field are hidden from other recipients.",
+        "hi": "BCC का अर्थ ब्लाइंड कार्बन कॉपी है। इस फील्ड में दर्ज पते अन्य प्राप्तकर्ताओं को दिखाई नहीं देते।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "internet-security-003",
+      "sub": "network",
+      "question": {
+        "en": "Which device forwards data packets between different computer networks?",
+        "hi": "कौन-सा उपकरण विभिन्न कंप्यूटर नेटवर्कों के बीच डेटा पैकेट को अग्रेषित करता है?"
+      },
+      "options": {
+        "en": ["Hub", "Router", "Repeater", "Keyboard"],
+        "hi": ["हब", "राउटर", "रिपीटर", "कीबोर्ड"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "A router connects different networks and forwards data packets using network-layer addressing.",
+        "hi": "राउटर विभिन्न नेटवर्कों को जोड़ता है और नेटवर्क लेयर एड्रेसिंग की सहायता से डेटा पैकेट को आगे भेजता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "internet-security-004",
+      "sub": "network",
+      "question": {
+        "en": "Which protocol is primarily used to securely transfer web pages over the internet?",
+        "hi": "इंटरनेट पर वेब पेजों को सुरक्षित रूप से स्थानांतरित करने के लिए मुख्य रूप से किस प्रोटोकॉल का उपयोग किया जाता है?"
+      },
+      "options": {
+        "en": ["HTTP", "FTP", "HTTPS", "SMTP"],
+        "hi": ["HTTP", "FTP", "HTTPS", "SMTP"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "HTTPS uses HTTP over TLS to protect communication between a browser and a website through encryption and authentication.",
+        "hi": "HTTPS, TLS के माध्यम से HTTP संचार को सुरक्षित करता है और ब्राउज़र तथा वेबसाइट के बीच डेटा को एन्क्रिप्शन और प्रमाणीकरण द्वारा सुरक्षित रखता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "internet-security-005",
+      "sub": "security",
+      "question": {
+        "en": "What is phishing in cyber security?",
+        "hi": "साइबर सुरक्षा में फिशिंग क्या है?"
+      },
+      "options": {
+        "en": ["A method of compressing files", "A fraudulent attempt to obtain sensitive information by impersonation", "A method of increasing internet speed", "A type of computer hardware"],
+        "hi": ["फाइलों को संपीड़ित करने की विधि", "किसी की नकल करके संवेदनशील जानकारी प्राप्त करने का धोखाधड़ीपूर्ण प्रयास", "इंटरनेट की गति बढ़ाने की विधि", "कंप्यूटर हार्डवेयर का एक प्रकार"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Phishing is a social engineering attack in which attackers impersonate trusted entities to trick users into revealing passwords, banking details or other sensitive information.",
+        "hi": "फिशिंग एक सोशल इंजीनियरिंग हमला है, जिसमें हमलावर विश्वसनीय संस्था का रूप धारण करके उपयोगकर्ताओं से पासवर्ड, बैंकिंग विवरण या अन्य संवेदनशील जानकारी प्राप्त करने का प्रयास करते हैं।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "internet-security-006",
+      "sub": "security",
+      "question": {
+        "en": "Which security method requires two different forms of verification to access an account?",
+        "hi": "किस सुरक्षा विधि में किसी अकाउंट तक पहुँचने के लिए दो अलग-अलग प्रकार के सत्यापन की आवश्यकता होती है?"
+      },
+      "options": {
+        "en": ["Single Sign-On", "Two-Factor Authentication", "File Compression", "Disk Formatting"],
+        "hi": ["सिंगल साइन-ऑन", "टू-फैक्टर ऑथेंटिकेशन", "फाइल कम्प्रेशन", "डिस्क फॉर्मेटिंग"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Two-Factor Authentication (2FA) requires two verification factors, such as a password and a one-time code, to improve account security.",
+        "hi": "टू-फैक्टर ऑथेंटिकेशन (2FA) में सुरक्षा बढ़ाने के लिए दो सत्यापन कारकों, जैसे पासवर्ड और वन-टाइम कोड, की आवश्यकता होती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Easy"
+    },
+    [
+  {
+    "id": "internet-security-007",
+    "sub": "security",
+    "question": {
+      "en": "Which backup practice offers the strongest protection against ransomware?",
+      "hi": "रैनसमवेयर से बचाव के लिए कौन-सी बैकअप प्रक्रिया सबसे मजबूत सुरक्षा प्रदान करती है?"
+    },
+    "options": {
+      "en": ["Keep the only backup permanently connected to the computer", "Maintain versioned backups offline or on storage inaccessible to the infected computer", "Store all backups in the same folder as original files", "Disable backup verification"],
+      "hi": ["एकमात्र बैकअप को हमेशा कंप्यूटर से कनेक्ट रखना", "ऑफलाइन या संक्रमित कंप्यूटर की पहुंच से बाहर वर्जन वाले बैकअप रखना", "सभी बैकअप को मूल फाइलों वाले फोल्डर में रखना", "बैकअप सत्यापन बंद करना"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "Ransomware can encrypt files that the infected computer can access. Offline or protected versioned backups help recover earlier copies.",
+      "hi": "रैनसमवेयर उन फाइलों को एन्क्रिप्ट कर सकता है जिन तक संक्रमित कंप्यूटर की पहुंच होती है। ऑफलाइन या सुरक्षित वर्जन वाले बैकअप से पुरानी फाइलें वापस पाई जा सकती हैं।"
+    },
+    "source": "Practice",
+    "difficulty": "Very High"
+  },
+  {
+    "id": "internet-security-008",
+    "sub": "security",
+    "question": {
+      "en": "Which of the following is the strongest password?",
+      "hi": "निम्नलिखित में से सबसे मजबूत पासवर्ड कौन-सा है?"
+    },
+    "options": {
+      "en": ["password123", "12345678", "River!Kite72Lamp#Moon", "abcdef"],
+      "hi": ["password123", "12345678", "River!Kite72Lamp#Moon", "abcdef"]
+    },
+    "answer": 2,
+    "explanation": {
+      "en": "A long password containing a combination of words, uppercase and lowercase letters, numbers and symbols is generally harder to guess.",
+      "hi": "शब्दों, बड़े और छोटे अक्षरों, अंकों तथा प्रतीकों से बना लंबा पासवर्ड सामान्यतः अनुमान लगाना अधिक कठिन होता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-009",
+    "sub": "security",
+    "question": {
+      "en": "A pop-up claims that your computer is infected and asks you to call an unknown support number. What should you do?",
+      "hi": "एक पॉप-अप दावा करता है कि आपका कंप्यूटर संक्रमित है और आपसे किसी अज्ञात सपोर्ट नंबर पर कॉल करने को कहता है। आपको क्या करना चाहिए?"
+    },
+    "options": {
+      "en": ["Call the number immediately", "Install the software recommended by the pop-up", "Share your password with the displayed support agent", "Close the suspicious pop-up and scan using trusted security software"],
+      "hi": ["तुरंत उस नंबर पर कॉल करना", "पॉप-अप द्वारा सुझाया गया सॉफ्टवेयर इंस्टॉल करना", "दिखाए गए सपोर्ट एजेंट के साथ अपना पासवर्ड साझा करना", "संदिग्ध पॉप-अप बंद करके विश्वसनीय सुरक्षा सॉफ्टवेयर से स्कैन करना"]
+    },
+    "answer": 3,
+    "explanation": {
+      "en": "Such pop-ups are commonly used in technical-support scams. Avoid calling the number or installing unknown software.",
+      "hi": "इस तरह के पॉप-अप का उपयोग अक्सर टेक्निकल-सपोर्ट धोखाधड़ी में किया जाता है। दिए गए नंबर पर कॉल करने या अज्ञात सॉफ्टवेयर इंस्टॉल करने से बचें।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-010",
+    "sub": "security",
+    "question": {
+      "en": "Why is it important to install operating system security updates regularly?",
+      "hi": "ऑपरेटिंग सिस्टम के सुरक्षा अपडेट नियमित रूप से इंस्टॉल करना क्यों महत्वपूर्ण है?"
+    },
+    "options": {
+      "en": ["They help fix known security vulnerabilities", "They permanently increase screen size", "They remove the need for passwords", "They disable all internet connections"],
+      "hi": ["वे ज्ञात सुरक्षा कमजोरियों को ठीक करने में मदद करते हैं", "वे स्क्रीन का आकार स्थायी रूप से बढ़ाते हैं", "वे पासवर्ड की आवश्यकता समाप्त करते हैं", "वे सभी इंटरनेट कनेक्शन बंद कर देते हैं"]
+    },
+    "answer": 0,
+    "explanation": {
+      "en": "Security updates patch vulnerabilities that attackers might otherwise exploit to compromise a system.",
+      "hi": "सुरक्षा अपडेट उन कमजोरियों को ठीक करते हैं जिनका उपयोग हमलावर सिस्टम को नुकसान पहुंचाने के लिए कर सकते हैं।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-011",
+    "sub": "security",
+    "question": {
+      "en": "Which security feature monitors and controls incoming and outgoing network traffic according to predefined rules?",
+      "hi": "कौन-सी सुरक्षा सुविधा निर्धारित नियमों के अनुसार आने वाले और जाने वाले नेटवर्क ट्रैफिक को नियंत्रित करती है?"
+    },
+    "options": {
+      "en": ["Defragmenter", "Firewall", "Task Scheduler", "Disk Cleanup"],
+      "hi": ["डिफ्रैगमेंटर", "फायरवॉल", "टास्क शेड्यूलर", "डिस्क क्लीनअप"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "A firewall filters network traffic according to security rules and helps block unauthorised connections.",
+      "hi": "फायरवॉल सुरक्षा नियमों के अनुसार नेटवर्क ट्रैफिक को फिल्टर करता है और अनधिकृत कनेक्शन रोकने में मदद करता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  [
+  {
+    "id": "internet-security-012",
+    "sub": "security",
+    "question": {
+      "en": "Which process converts readable data into an unreadable form that can be restored using the correct key?",
+      "hi": "कौन-सी प्रक्रिया पढ़े जा सकने वाले डेटा को ऐसे रूप में बदलती है जिसे सही कुंजी की सहायता से पुनः प्राप्त किया जा सकता है?"
+    },
+    "options": {
+      "en": ["Defragmentation", "Compression", "Formatting", "Encryption"],
+      "hi": ["डिफ्रैगमेंटेशन", "संपीड़न", "फॉर्मेटिंग", "एन्क्रिप्शन"]
+    },
+    "answer": 3,
+    "explanation": {
+      "en": "Encryption transforms readable information into ciphertext. The correct decryption key is needed to restore the original data.",
+      "hi": "एन्क्रिप्शन पढ़े जा सकने वाले डेटा को सिफरटेक्स्ट में बदलता है। मूल डेटा वापस पाने के लिए सही डिक्रिप्शन कुंजी आवश्यक होती है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-013",
+    "sub": "security",
+    "question": {
+      "en": "Which type of malicious software secretly collects information about a user's activities?",
+      "hi": "किस प्रकार का दुर्भावनापूर्ण सॉफ्टवेयर गुप्त रूप से उपयोगकर्ता की गतिविधियों की जानकारी एकत्र करता है?"
+    },
+    "options": {
+      "en": ["Firewall", "Spyware", "Device Driver", "Compiler"],
+      "hi": ["फायरवॉल", "स्पाइवेयर", "डिवाइस ड्राइवर", "कंपाइलर"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "Spyware secretly monitors user activity and may collect personal information without the user's knowledge or consent.",
+      "hi": "स्पाइवेयर गुप्त रूप से उपयोगकर्ता की गतिविधियों पर नजर रखता है और उसकी जानकारी या सहमति के बिना व्यक्तिगत जानकारी एकत्र कर सकता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-014",
+    "sub": "security",
+    "question": {
+      "en": "Which indicator in a browser address bar generally shows that a website connection uses HTTPS?",
+      "hi": "ब्राउज़र के एड्रेस बार में कौन-सा संकेत सामान्यतः बताता है कि वेबसाइट का कनेक्शन HTTPS का उपयोग करता है?"
+    },
+    "options": {
+      "en": ["A red warning triangle", "A file download icon", "A printer icon", "A padlock or secure-connection indicator"],
+      "hi": ["लाल चेतावनी त्रिकोण", "फाइल डाउनलोड आइकन", "प्रिंटर आइकन", "ताले का चिन्ह या सुरक्षित कनेक्शन संकेत"]
+    },
+    "answer": 3,
+    "explanation": {
+      "en": "HTTPS uses TLS encryption to protect data exchanged between the browser and website. It does not guarantee that the website itself is trustworthy.",
+      "hi": "HTTPS ब्राउज़र और वेबसाइट के बीच आदान-प्रदान होने वाले डेटा की सुरक्षा के लिए TLS एन्क्रिप्शन का उपयोग करता है। हालांकि, यह वेबसाइट की विश्वसनीयता की गारंटी नहीं देता।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-015",
+    "sub": "internet",
+    "question": {
+      "en": "Which search strategy is most effective when searching for a specific technical error on the internet?",
+      "hi": "इंटरनेट पर किसी विशेष तकनीकी त्रुटि को खोजने के लिए कौन-सी खोज रणनीति सबसे प्रभावी है?"
+    },
+    "options": {
+      "en": ["Search only for the word 'error'", "Use unrelated popular keywords", "Search without specifying the problem", "Use specific error messages, product names and relevant keywords"],
+      "hi": ["केवल 'error' शब्द खोजें", "असंबंधित लोकप्रिय कीवर्ड का उपयोग करें", "समस्या बताए बिना खोजें", "विशिष्ट त्रुटि संदेश, उत्पाद के नाम और संबंधित कीवर्ड का उपयोग करें"]
+    },
+    "answer": 3,
+    "explanation": {
+      "en": "Specific search terms help narrow results and make it easier to find relevant troubleshooting information.",
+      "hi": "विशिष्ट खोज शब्द परिणामों को सीमित करते हैं और संबंधित समस्या-समाधान जानकारी ढूंढना आसान बनाते हैं।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-016",
+    "sub": "internet",
+    "question": {
+      "en": "A team needs to edit the same document online and see each other's changes. Which service is most suitable?",
+      "hi": "एक टीम को एक ही दस्तावेज़ ऑनलाइन संपादित करना है और एक-दूसरे के बदलाव देखने हैं। इसके लिए कौन-सी सेवा सबसे उपयुक्त है?"
+    },
+    "options": {
+      "en": ["Offline calculator", "Cloud-based collaborative document editor", "Local image viewer", "Desktop wallpaper manager"],
+      "hi": ["ऑफलाइन कैलकुलेटर", "क्लाउड आधारित सहयोगी दस्तावेज़ संपादक", "स्थानीय इमेज व्यूअर", "डेस्कटॉप वॉलपेपर मैनेजर"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "Cloud-based collaborative editors allow multiple authorised users to edit and view changes to a shared document.",
+      "hi": "क्लाउड आधारित सहयोगी संपादक कई अधिकृत उपयोगकर्ताओं को साझा दस्तावेज़ में बदलाव करने और उन्हें देखने की सुविधा देते हैं।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-017",
+    "sub": "internet",
+    "question": {
+      "en": "Which Google search query can be used to find pages about cloud storage while excluding results containing the word 'rain'?",
+      "hi": "'rain' शब्द वाले परिणामों को हटाकर क्लाउड स्टोरेज से संबंधित पेज खोजने के लिए कौन-सी Google सर्च क्वेरी उपयोग की जा सकती है?"
+    },
+    "options": {
+      "en": ["cloud storage + rain", "cloud storage OR rain", "cloud storage -rain", "rain cloud storage"],
+      "hi": ["cloud storage + rain", "cloud storage OR rain", "cloud storage -rain", "rain cloud storage"]
+    },
+    "answer": 2,
+    "explanation": {
+      "en": "The minus sign before a word excludes pages containing that word from the search results.",
+      "hi": "किसी शब्द के पहले माइनस चिह्न लगाने से उस शब्द वाले पेज खोज परिणामों से बाहर हो जाते हैं।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-018",
+    "sub": "internet",
+    "question": {
+      "en": "Which Google search operator can be used to find PDF documents on a particular topic?",
+      "hi": "किसी विशेष विषय पर PDF दस्तावेज़ खोजने के लिए Google का कौन-सा सर्च ऑपरेटर उपयोग किया जा सकता है?"
+    },
+    "options": {
+      "en": ["site:", "filetype:", "related:", "cache:"],
+      "hi": ["site:", "filetype:", "related:", "cache:"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "The filetype: operator restricts search results to a specified file format, such as filetype:pdf.",
+      "hi": "filetype: ऑपरेटर खोज परिणामों को किसी विशेष फाइल फॉर्मेट तक सीमित करता है, जैसे filetype:pdf।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-019",
+    "sub": "internet",
+    "question": {
+      "en": "In the web address https://www.example.org, which part represents the domain name?",
+      "hi": "वेब एड्रेस https://www.example.org में कौन-सा भाग डोमेन नाम दर्शाता है?"
+    },
+    "options": {
+      "en": ["https", "www", "example.org", "The final slash"],
+      "hi": ["https", "www", "example.org", "अंतिम स्लैश"]
+    },
+    "answer": 2,
+    "explanation": {
+      "en": "example.org is the domain name that identifies the website's address on the internet.",
+      "hi": "example.org डोमेन नाम है, जो इंटरनेट पर वेबसाइट के पते की पहचान करता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-020",
+    "sub": "network",
+    "question": {
+      "en": "Two computers on the same network have accidentally been assigned the same IP address. What problem may occur?",
+      "hi": "एक ही नेटवर्क के दो कंप्यूटरों को गलती से एक ही IP एड्रेस दे दिया गया है। इससे कौन-सी समस्या हो सकती है?"
+    },
+    "options": {
+      "en": ["Improved network speed", "IP address conflict", "Automatic file compression", "Increased storage capacity"],
+      "hi": ["नेटवर्क की गति बढ़ना", "IP एड्रेस कॉन्फ्लिक्ट", "स्वचालित फाइल संपीड़न", "स्टोरेज क्षमता बढ़ना"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "An IP address conflict occurs when multiple devices on the same network use the same IP address, potentially disrupting communication.",
+      "hi": "जब एक ही नेटवर्क पर कई डिवाइस एक ही IP एड्रेस का उपयोग करते हैं, तो IP एड्रेस कॉन्फ्लिक्ट होता है, जिससे संचार बाधित हो सकता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-021",
+    "sub": "network",
+    "question": {
+      "en": "A computer cannot access the internet, but other devices on the same Wi-Fi network can. What should you check first?",
+      "hi": "एक कंप्यूटर इंटरनेट एक्सेस नहीं कर पा रहा है, लेकिन उसी Wi-Fi नेटवर्क के अन्य डिवाइस इंटरनेट चला रहे हैं। सबसे पहले क्या जांचना चाहिए?"
+    },
+    "options": {
+      "en": ["Replace the office router immediately", "Delete the operating system", "Change the internet service provider", "Check the computer's Wi-Fi connection, network cable and network settings"],
+      "hi": ["तुरंत ऑफिस का राउटर बदलना", "ऑपरेटिंग सिस्टम हटाना", "इंटरनेट सेवा प्रदाता बदलना", "कंप्यूटर का Wi-Fi कनेक्शन, नेटवर्क केबल और नेटवर्क सेटिंग्स जांचना"]
+    },
+    "answer": 3,
+    "explanation": {
+      "en": "If other devices work normally, the issue is likely related to the affected computer's connection or network configuration.",
+      "hi": "यदि अन्य डिवाइस सामान्य रूप से काम कर रहे हैं, तो समस्या संभवतः प्रभावित कंप्यूटर के कनेक्शन या नेटवर्क कॉन्फ़िगरेशन से संबंधित है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-022",
+    "sub": "network",
+    "question": {
+      "en": "Which technology creates a secure, encrypted connection over a public network such as the internet?",
+      "hi": "इंटरनेट जैसे सार्वजनिक नेटवर्क पर सुरक्षित और एन्क्रिप्टेड कनेक्शन बनाने के लिए किस तकनीक का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": ["FTP", "DNS", "DHCP", "VPN"],
+      "hi": ["FTP", "DNS", "DHCP", "VPN"]
+    },
+    "answer": 3,
+    "explanation": {
+      "en": "A Virtual Private Network (VPN) creates an encrypted connection between a device and a VPN server over a network.",
+      "hi": "वर्चुअल प्राइवेट नेटवर्क (VPN) नेटवर्क के माध्यम से डिवाइस और VPN सर्वर के बीच एन्क्रिप्टेड कनेक्शन बनाता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-023",
+    "sub": "network",
+    "question": {
+      "en": "Which protocol provides secure file transfer over an SSH connection?",
+      "hi": "SSH कनेक्शन के माध्यम से सुरक्षित फाइल ट्रांसफर के लिए किस प्रोटोकॉल का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": ["HTTP", "SMTP", "SFTP", "POP3"],
+      "hi": ["HTTP", "SMTP", "SFTP", "POP3"]
+    },
+    "answer": 2,
+    "explanation": {
+      "en": "SFTP stands for SSH File Transfer Protocol and provides secure file transfer over an SSH connection.",
+      "hi": "SFTP का पूरा नाम SSH File Transfer Protocol है। यह SSH कनेक्शन के माध्यम से सुरक्षित फाइल ट्रांसफर प्रदान करता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-024",
+    "sub": "internet",
+    "question": {
+      "en": "Sending a file from your local computer to a remote server is called:",
+      "hi": "अपने स्थानीय कंप्यूटर से किसी रिमोट सर्वर पर फाइल भेजने की प्रक्रिया क्या कहलाती है?"
+    },
+    "options": {
+      "en": ["Uploading", "Downloading", "Browsing", "Streaming"],
+      "hi": ["अपलोडिंग", "डाउनलोडिंग", "ब्राउज़िंग", "स्ट्रीमिंग"]
+    },
+    "answer": 0,
+    "explanation": {
+      "en": "Uploading transfers data from a local device to a remote server or online service.",
+      "hi": "अपलोडिंग में स्थानीय डिवाइस से डेटा किसी रिमोट सर्वर या ऑनलाइन सेवा पर भेजा जाता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-025",
+    "sub": "internet",
+    "question": {
+      "en": "You need to share a large file with a colleague without attaching it to an email. Which method is most suitable?",
+      "hi": "आपको किसी सहकर्मी के साथ बड़ी फाइल साझा करनी है, लेकिन उसे ईमेल में अटैच नहीं करना है। कौन-सा तरीका सबसे उपयुक्त है?"
+    },
+    "options": {
+      "en": ["Send the file as plain text", "Rename the file and send its name", "Upload it to an approved cloud storage service and share a controlled link", "Delete the file after creating a shortcut"],
+      "hi": ["फाइल को सामान्य टेक्स्ट के रूप में भेजना", "फाइल का नाम बदलकर केवल उसका नाम भेजना", "फाइल को स्वीकृत क्लाउड स्टोरेज सेवा पर अपलोड करके नियंत्रित लिंक साझा करना", "शॉर्टकट बनाने के बाद फाइल हटाना"]
+    },
+    "answer": 2,
+    "explanation": {
+      "en": "Cloud storage allows large files to be shared through links, avoiding email attachment size limits. Access permissions should be configured appropriately.",
+      "hi": "क्लाउड स्टोरेज लिंक के माध्यम से बड़ी फाइलें साझा करने की सुविधा देता है, जिससे ईमेल अटैचमेंट की आकार सीमा से बचा जा सकता है। एक्सेस अनुमति सही ढंग से निर्धारित करनी चाहिए।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-026",
+    "sub": "internet",
+    "question": {
+      "en": "Which online service allows people in different locations to communicate through live audio and video?",
+      "hi": "कौन-सी ऑनलाइन सेवा अलग-अलग स्थानों पर मौजूद लोगों को लाइव ऑडियो और वीडियो के माध्यम से संवाद करने देती है?"
+    },
+    "options": {
+      "en": ["File compression", "Video conferencing", "Offline word processing", "Disk formatting"],
+      "hi": ["फाइल संपीड़न", "वीडियो कॉन्फ्रेंसिंग", "ऑफलाइन वर्ड प्रोसेसिंग", "डिस्क फॉर्मेटिंग"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "Video conferencing enables participants in different locations to communicate in real time using audio and video.",
+      "hi": "वीडियो कॉन्फ्रेंसिंग अलग-अलग स्थानों पर मौजूद प्रतिभागियों को ऑडियो और वीडियो के माध्यम से वास्तविक समय में संवाद करने देती है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-027",
+    "sub": "internet",
+    "question": {
+      "en": "Two colleagues edit the same cloud document offline and later upload different versions. What is the best way to resolve the conflict?",
+      "hi": "दो सहकर्मी एक ही क्लाउड दस्तावेज़ को ऑफलाइन संपादित करते हैं और बाद में अलग-अलग संस्करण अपलोड करते हैं। इस समस्या को हल करने का सबसे अच्छा तरीका क्या है?"
+    },
+    "options": {
+      "en": ["Delete both versions immediately", "Compare and merge the conflicting versions, preserving required changes", "Keep only the oldest version without checking", "Rename both files and ignore the changes"],
+      "hi": ["दोनों संस्करण तुरंत हटा देना", "आवश्यक बदलाव सुरक्षित रखते हुए दोनों संस्करणों की तुलना करके उन्हें मर्ज करना", "बिना जांचे केवल सबसे पुराना संस्करण रखना", "दोनों फाइलों का नाम बदलकर बदलावों को अनदेखा करना"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "Comparing and merging versions helps preserve useful edits made by both users instead of losing changes.",
+      "hi": "संस्करणों की तुलना और मर्ज करने से दोनों उपयोगकर्ताओं के उपयोगी बदलाव सुरक्षित रहते हैं और डेटा खोने से बचता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-028",
+    "sub": "network",
+    "question": {
+      "en": "Which protocol is primarily used to send email messages from a client to a mail server?",
+      "hi": "क्लाइंट से मेल सर्वर तक ईमेल संदेश भेजने के लिए मुख्य रूप से किस प्रोटोकॉल का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": ["POP3", "IMAP", "SMTP", "FTP"],
+      "hi": ["POP3", "IMAP", "SMTP", "FTP"]
+    },
+    "answer": 2,
+    "explanation": {
+      "en": "SMTP (Simple Mail Transfer Protocol) is used to send and relay email messages. POP3 and IMAP are commonly used to retrieve email.",
+      "hi": "SMTP (Simple Mail Transfer Protocol) का उपयोग ईमेल भेजने और आगे पहुंचाने के लिए किया जाता है। POP3 और IMAP का उपयोग सामान्यतः ईमेल प्राप्त करने के लिए होता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-029",
+    "sub": "network",
+    "question": {
+      "en": "Which system translates human-readable domain names into IP addresses?",
+      "hi": "कौन-सी प्रणाली मानव द्वारा पढ़े जा सकने वाले डोमेन नामों को IP एड्रेस में बदलती है?"
+    },
+    "options": {
+      "en": ["DNS", "FTP", "SMTP", "HTML"],
+      "hi": ["DNS", "FTP", "SMTP", "HTML"]
+    },
+    "answer": 0,
+    "explanation": {
+      "en": "The Domain Name System (DNS) resolves domain names, such as example.com, into IP addresses used by network devices.",
+      "hi": "डोमेन नेम सिस्टम (DNS) example.com जैसे डोमेन नामों को नेटवर्क डिवाइस द्वारा उपयोग किए जाने वाले IP एड्रेस में बदलता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-030",
+    "sub": "network",
+    "question": {
+      "en": "Which protocol automatically assigns IP addresses to devices on a network?",
+      "hi": "नेटवर्क पर डिवाइस को स्वचालित रूप से IP एड्रेस कौन-सा प्रोटोकॉल प्रदान करता है?"
+    },
+    "options": {
+      "en": ["DHCP", "HTTP", "SMTP", "SNMP"],
+      "hi": ["DHCP", "HTTP", "SMTP", "SNMP"]
+    },
+    "answer": 0,
+    "explanation": {
+      "en": "Dynamic Host Configuration Protocol (DHCP) automatically provides network configuration, including IP addresses, to devices.",
+      "hi": "डायनेमिक होस्ट कॉन्फ़िगरेशन प्रोटोकॉल (DHCP) डिवाइस को IP एड्रेस सहित नेटवर्क कॉन्फ़िगरेशन स्वचालित रूप से प्रदान करता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-031",
+    "sub": "network",
+    "question": {
+      "en": "Which Windows command displays the IP configuration of network adapters?",
+      "hi": "नेटवर्क एडेप्टर का IP कॉन्फ़िगरेशन देखने के लिए विंडोज में किस कमांड का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": ["ping", "tracert", "ipconfig", "format"],
+      "hi": ["ping", "tracert", "ipconfig", "format"]
+    },
+    "answer": 2,
+    "explanation": {
+      "en": "The ipconfig command displays TCP/IP configuration information for network adapters, including IP addresses.",
+      "hi": "ipconfig कमांड नेटवर्क एडेप्टर की TCP/IP कॉन्फ़िगरेशन जानकारी दिखाती है, जिसमें IP एड्रेस भी शामिल हैं।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-032",
+    "sub": "network",
+    "question": {
+      "en": "Which command is commonly used to test basic network connectivity to another device?",
+      "hi": "किसी अन्य डिवाइस के साथ बुनियादी नेटवर्क कनेक्टिविटी जांचने के लिए सामान्यतः किस कमांड का उपयोग किया जाता है?"
+    },
+    "options": {
+      "en": ["copy", "ping", "rename", "mkdir"],
+      "hi": ["copy", "ping", "rename", "mkdir"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "The ping command sends ICMP Echo Request messages and checks whether the destination responds.",
+      "hi": "ping कमांड ICMP Echo Request संदेश भेजती है और जांचती है कि लक्ष्य डिवाइस प्रतिक्रिया देता है या नहीं।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-033",
+    "sub": "network",
+    "question": {
+      "en": "A computer network that connects devices within a limited geographical area, such as an office or building, is called:",
+      "hi": "किसी कार्यालय या भवन जैसे सीमित भौगोलिक क्षेत्र में डिवाइस को जोड़ने वाले कंप्यूटर नेटवर्क को क्या कहा जाता है?"
+    },
+    "options": {
+      "en": ["WAN", "MAN", "PAN", "LAN"],
+      "hi": ["WAN", "MAN", "PAN", "LAN"]
+    },
+    "answer": 3,
+    "explanation": {
+      "en": "A Local Area Network (LAN) connects devices within a relatively small area, such as a home, office or building.",
+      "hi": "लोकल एरिया नेटवर्क (LAN) घर, कार्यालय या भवन जैसे अपेक्षाकृत छोटे क्षेत्र में डिवाइस को जोड़ता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-034",
+    "sub": "internet",
+    "question": {
+      "en": "Which type of website commonly publishes regularly updated articles or posts, often displayed in reverse chronological order?",
+      "hi": "किस प्रकार की वेबसाइट पर नियमित रूप से लेख या पोस्ट प्रकाशित किए जाते हैं, जिन्हें अक्सर नवीनतम से पुराने क्रम में दिखाया जाता है?"
+    },
+    "options": {
+      "en": ["Spreadsheet", "Blog", "Operating system", "Compiler"],
+      "hi": ["स्प्रेडशीट", "ब्लॉग", "ऑपरेटिंग सिस्टम", "कंपाइलर"]
+    },
+    "answer": 1,
+    "explanation": {
+      "en": "A blog is a website or section of a website that publishes posts, commonly arranged with the newest entries first.",
+      "hi": "ब्लॉग एक वेबसाइट या वेबसाइट का ऐसा भाग है जहां पोस्ट प्रकाशित की जाती हैं और सामान्यतः नवीनतम पोस्ट पहले दिखाई जाती हैं।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  },
+  {
+    "id": "internet-security-035",
+    "sub": "network",
+    "question": {
+      "en": "How many bits are used in an IPv4 address?",
+      "hi": "IPv4 एड्रेस में कितने बिट होते हैं?"
+    },
+    "options": {
+      "en": ["32 bits", "64 bits", "128 bits", "256 bits"],
+      "hi": ["32 बिट", "64 बिट", "128 बिट", "256 बिट"]
+    },
+    "answer": 0,
+    "explanation": {
+      "en": "An IPv4 address is 32 bits long, usually represented as four decimal numbers separated by dots.",
+      "hi": "IPv4 एड्रेस 32 बिट का होता है, जिसे सामान्यतः बिंदुओं से अलग किए गए चार दशमलव अंकों के रूप में दर्शाया जाता है।"
+    },
+    "source": "Practice",
+    "difficulty": "High"
+  }
+]
+]
+  ]
 }

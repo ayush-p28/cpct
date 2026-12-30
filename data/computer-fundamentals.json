@@ -1,787 +1,405 @@
 {
- "questions": [
-  {
-   "id": "cf-hardware-01",
-   "sub": "hardware",
-   "question": {
-    "en": "Which part is the main circuit board connecting the computer's components?",
-    "hi": "कंप्यूटर के घटकों को जोड़ने वाला मुख्य सर्किट बोर्ड कौन-सा है?"
-   },
-   "options": {
-    "en": [
-     "Motherboard",
-     "SMPS",
-     "Heat sink",
-     "Sound card"
-    ],
-    "hi": [
-     "मदरबोर्ड",
-     "SMPS",
-     "हीट सिंक",
-     "साउंड कार्ड"
-    ]
-   },
-   "answer": 0,
-   "explanation": {
-    "en": "The CPU, RAM and expansion cards connect through the motherboard.",
-    "hi": "CPU, RAM और एक्सपेंशन कार्ड मदरबोर्ड से जुड़ते हैं।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
+  "questions": [
+    {
+      "id": "computer-fundamentals-001",
+      "sub": "hardware",
+      "question": {
+        "en": "Which component is commonly known as the brain of a computer?",
+        "hi": "कंप्यूटर के किस घटक को सामान्यतः कंप्यूटर का मस्तिष्क कहा जाता है?"
+      },
+      "options": {
+        "en": ["RAM", "CPU", "Hard Disk", "Motherboard"],
+        "hi": ["रैम", "सीपीयू", "हार्ड डिस्क", "मदरबोर्ड"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The CPU processes instructions, performs calculations and controls the execution of computer operations. Therefore, it is called the brain of the computer.",
+        "hi": "सीपीयू निर्देशों को संसाधित करता है, गणनाएँ करता है और कंप्यूटर के कार्यों को नियंत्रित करता है। इसलिए इसे कंप्यूटर का मस्तिष्क कहा जाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-002",
+      "sub": "hardware",
+      "question": {
+        "en": "Which unit of the CPU performs arithmetic and logical operations?",
+        "hi": "सीपीयू की कौन-सी इकाई अंकगणितीय और तार्किक क्रियाएँ करती है?"
+      },
+      "options": {
+        "en": ["Control Unit", "Memory Unit", "Arithmetic Logic Unit", "Input Unit"],
+        "hi": ["कंट्रोल यूनिट", "मेमोरी यूनिट", "अंकगणितीय तर्क इकाई", "इनपुट यूनिट"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "The Arithmetic Logic Unit (ALU) performs mathematical calculations and logical comparisons such as addition, subtraction and comparison operations.",
+        "hi": "अंकगणितीय तर्क इकाई (ALU) गणितीय गणनाएँ और तार्किक तुलनाएँ करती है, जैसे जोड़ना, घटाना और तुलना करना।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-003",
+      "sub": "hardware",
+      "question": {
+        "en": "Which of the following is an Optical Character Recognition (OCR) device?",
+        "hi": "निम्नलिखित में से कौन-सा ऑप्टिकल कैरेक्टर रिकग्निशन (OCR) उपकरण है?"
+      },
+      "options": {
+        "en": ["OCR Scanner", "Plotter", "Speaker", "Joystick"],
+        "hi": ["OCR स्कैनर", "प्लॉटर", "स्पीकर", "जॉयस्टिक"]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "OCR technology recognizes printed or handwritten characters from scanned images and converts them into machine-readable text.",
+        "hi": "OCR तकनीक स्कैन की गई छवियों में मौजूद मुद्रित या हस्तलिखित अक्षरों को पहचानकर उन्हें मशीन द्वारा पढ़े जाने योग्य टेक्स्ट में बदलती है।"
+      },
+      "source": "Practice",
+      "difficulty": "High"
+    },
+    {
+      "id": "computer-fundamentals-004",
+      "sub": "hardware",
+      "question": {
+        "en": "Which type of printer produces output by physically striking an ink ribbon against paper?",
+        "hi": "किस प्रकार का प्रिंटर स्याही वाली रिबन पर भौतिक प्रहार करके कागज पर प्रिंट करता है?"
+      },
+      "options": {
+        "en": ["Laser Printer", "Inkjet Printer", "Dot Matrix Printer", "Thermal Printer"],
+        "hi": ["लेजर प्रिंटर", "इंकजेट प्रिंटर", "डॉट मैट्रिक्स प्रिंटर", "थर्मल प्रिंटर"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "A dot matrix printer is an impact printer. Its print head strikes an ink ribbon against paper to create characters and images using dots.",
+        "hi": "डॉट मैट्रिक्स प्रिंटर एक इम्पैक्ट प्रिंटर है। इसका प्रिंट हेड स्याही वाली रिबन पर प्रहार करके बिंदुओं की सहायता से अक्षर और चित्र बनाता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-005",
+      "sub": "hardware",
+      "question": {
+        "en": "Which technology was primarily used in first-generation computers?",
+        "hi": "पहली पीढ़ी के कंप्यूटरों में मुख्य रूप से किस तकनीक का उपयोग किया जाता था?"
+      },
+      "options": {
+        "en": ["Transistors", "Vacuum Tubes", "Integrated Circuits", "Microprocessors"],
+        "hi": ["ट्रांजिस्टर", "वैक्यूम ट्यूब", "इंटीग्रेटेड सर्किट", "माइक्रोप्रोसेसर"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "First-generation computers used vacuum tubes for electronic circuitry. They were large, expensive and consumed considerable electrical power.",
+        "hi": "पहली पीढ़ी के कंप्यूटरों में इलेक्ट्रॉनिक सर्किट के लिए वैक्यूम ट्यूब का उपयोग किया जाता था। ये आकार में बड़े, महंगे और अधिक बिजली की खपत करने वाले थे।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-006",
+      "sub": "hardware",
+      "question": {
+        "en": "Which component connects and enables communication between the major internal components of a computer?",
+        "hi": "कंप्यूटर के प्रमुख आंतरिक घटकों को जोड़ने और उनके बीच संचार स्थापित करने का कार्य कौन-सा घटक करता है?"
+      },
+      "options": {
+        "en": ["Hard Disk", "Motherboard", "Power Supply Unit", "Monitor"],
+        "hi": ["हार्ड डिस्क", "मदरबोर्ड", "पावर सप्लाई यूनिट", "मॉनिटर"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "The motherboard is the main circuit board that provides connections and communication pathways for the CPU, RAM, storage and other components.",
+        "hi": "मदरबोर्ड मुख्य सर्किट बोर्ड है, जो सीपीयू, रैम, स्टोरेज और अन्य घटकों को जोड़ने तथा उनके बीच संचार के लिए मार्ग प्रदान करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-007",
+      "sub": "memory",
+      "question": {
+        "en": "Which type of computer memory is volatile and loses its stored data when power is switched off?",
+        "hi": "कंप्यूटर की किस प्रकार की मेमोरी अस्थायी होती है और बिजली बंद होने पर अपना संग्रहीत डेटा खो देती है?"
+      },
+      "options": {
+        "en": ["ROM", "RAM", "DVD", "Hard Disk"],
+        "hi": ["रोम", "रैम", "डीवीडी", "हार्ड डिस्क"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "RAM is volatile memory. It temporarily stores data and instructions currently being used by the computer and loses its contents when power is removed.",
+        "hi": "रैम अस्थायी मेमोरी होती है। यह कंप्यूटर द्वारा वर्तमान में उपयोग किए जा रहे डेटा और निर्देशों को अस्थायी रूप से संग्रहीत करती है और बिजली बंद होने पर डेटा खो देती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-008",
+      "sub": "memory",
+      "question": {
+        "en": "Which type of RAM requires periodic refreshing to retain its stored data?",
+        "hi": "डेटा को बनाए रखने के लिए किस प्रकार की रैम को समय-समय पर रिफ्रेश करना आवश्यक होता है?"
+      },
+      "options": {
+        "en": ["SRAM", "DRAM", "ROM", "PROM"],
+        "hi": ["SRAM", "DRAM", "ROM", "PROM"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Dynamic RAM (DRAM) stores data in capacitors that gradually lose their charge. Therefore, it requires periodic refreshing to retain data.",
+        "hi": "डायनेमिक रैम (DRAM) डेटा को कैपेसिटर में संग्रहीत करती है, जिनका चार्ज धीरे-धीरे कम हो जाता है। इसलिए डेटा बनाए रखने के लिए इसे समय-समय पर रिफ्रेश करना पड़ता है।"
+      },
+      "source": "Practice",
+      "difficulty": "High"
+    },
+    {
+      "id": "computer-fundamentals-009",
+      "sub": "memory",
+      "question": {
+        "en": "What is the full form of PROM in computer memory?",
+        "hi": "कंप्यूटर मेमोरी के संदर्भ में PROM का पूर्ण रूप क्या है?"
+      },
+      "options": {
+        "en": [
+          "Programmable Read Only Memory",
+          "Periodic Read Only Memory",
+          "Programmable Random Output Memory",
+          "Primary Read Only Memory"
+        ],
+        "hi": [
+          "प्रोग्रामेबल रीड ओनली मेमोरी",
+          "पीरियॉडिक रीड ओनली मेमोरी",
+          "प्रोग्रामेबल रैंडम आउटपुट मेमोरी",
+          "प्राइमरी रीड ओनली मेमोरी"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "PROM stands for Programmable Read Only Memory. It is a non-volatile memory that can be programmed by the user once.",
+        "hi": "PROM का अर्थ प्रोग्रामेबल रीड ओनली मेमोरी है। यह एक नॉन-वोलेटाइल मेमोरी है जिसे उपयोगकर्ता एक बार प्रोग्राम कर सकता है।"
+      },
+      "source": "Practice",
+      "difficulty": "High"
+    },
+    {
+      "id": "computer-fundamentals-010",
+      "sub": "memory",
+      "question": {
+        "en": "Which of the following represents the correct ascending order of data storage units?",
+        "hi": "निम्नलिखित में से डेटा स्टोरेज इकाइयों का सही आरोही क्रम कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Byte, Kilobyte, Megabyte, Gigabyte, Terabyte",
+          "Kilobyte, Byte, Gigabyte, Megabyte, Terabyte",
+          "Megabyte, Kilobyte, Byte, Terabyte, Gigabyte",
+          "Byte, Megabyte, Kilobyte, Terabyte, Gigabyte"
+        ],
+        "hi": [
+          "बाइट, किलोबाइट, मेगाबाइट, गीगाबाइट, टेराबाइट",
+          "किलोबाइट, बाइट, गीगाबाइट, मेगाबाइट, टेराबाइट",
+          "मेगाबाइट, किलोबाइट, बाइट, टेराबाइट, गीगाबाइट",
+          "बाइट, मेगाबाइट, किलोबाइट, टेराबाइट, गीगाबाइट"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "The commonly used ascending order is Byte, Kilobyte, Megabyte, Gigabyte and Terabyte. Each successive unit represents a larger storage capacity.",
+        "hi": "सामान्यतः उपयोग किया जाने वाला आरोही क्रम बाइट, किलोबाइट, मेगाबाइट, गीगाबाइट और टेराबाइट है। प्रत्येक अगली इकाई अधिक स्टोरेज क्षमता दर्शाती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-011",
+      "sub": "memory",
+      "question": {
+        "en": "Which of the following is the fastest type of memory among these options?",
+        "hi": "निम्नलिखित विकल्पों में से कौन-सी मेमोरी सबसे तेज होती है?"
+      },
+      "options": {
+        "en": ["Hard Disk", "RAM", "Cache Memory", "DVD"],
+        "hi": ["हार्ड डिस्क", "रैम", "कैश मेमोरी", "डीवीडी"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Cache memory is a high-speed memory located close to or inside the CPU. It stores frequently accessed data and instructions to reduce access time.",
+        "hi": "कैश मेमोरी एक उच्च गति वाली मेमोरी है, जो सीपीयू के अंदर या उसके पास स्थित होती है। यह बार-बार उपयोग होने वाले डेटा और निर्देशों को संग्रहीत करके एक्सेस समय कम करती है।"
+      },
+      "source": "Practice",
+      "difficulty": "High"
+    },
+    {
+      "id": "computer-fundamentals-012",
+      "sub": "memory",
+      "question": {
+        "en": "Which of the following is an example of secondary storage?",
+        "hi": "निम्नलिखित में से सेकेंडरी स्टोरेज का उदाहरण कौन-सा है?"
+      },
+      "options": {
+        "en": ["CPU Register", "Cache Memory", "Hard Disk Drive", "RAM"],
+        "hi": ["सीपीयू रजिस्टर", "कैश मेमोरी", "हार्ड डिस्क ड्राइव", "रैम"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "A hard disk drive is secondary storage. It provides non-volatile storage for files, applications and operating system data.",
+        "hi": "हार्ड डिस्क ड्राइव सेकेंडरी स्टोरेज है। यह फाइलों, एप्लिकेशन और ऑपरेटिंग सिस्टम के डेटा को स्थायी रूप से संग्रहीत करती है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-013",
+      "sub": "software",
+      "question": {
+        "en": "Which of the following is an example of system software?",
+        "hi": "निम्नलिखित में से सिस्टम सॉफ्टवेयर का उदाहरण कौन-सा है?"
+      },
+      "options": {
+        "en": ["Microsoft Word", "Operating System", "Adobe Photoshop", "Calculator Application"],
+        "hi": ["माइक्रोसॉफ्ट वर्ड", "ऑपरेटिंग सिस्टम", "एडोबी फोटोशॉप", "कैलकुलेटर एप्लिकेशन"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "An operating system is system software that manages computer hardware, memory, files and applications while providing an interface for users.",
+        "hi": "ऑपरेटिंग सिस्टम एक सिस्टम सॉफ्टवेयर है, जो कंप्यूटर हार्डवेयर, मेमोरी, फाइलों और एप्लिकेशन का प्रबंधन करता है तथा उपयोगकर्ताओं को इंटरफेस प्रदान करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-014",
+      "sub": "software",
+      "question": {
+        "en": "Which type of software is specifically designed to perform tasks for end users?",
+        "hi": "किस प्रकार का सॉफ्टवेयर विशेष रूप से अंतिम उपयोगकर्ताओं के कार्यों को पूरा करने के लिए बनाया जाता है?"
+      },
+      "options": {
+        "en": ["System Software", "Application Software", "Firmware", "Device Driver"],
+        "hi": ["सिस्टम सॉफ्टवेयर", "एप्लिकेशन सॉफ्टवेयर", "फर्मवेयर", "डिवाइस ड्राइवर"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "Application software helps users perform specific tasks such as document editing, calculations, presentations and image editing.",
+        "hi": "एप्लिकेशन सॉफ्टवेयर उपयोगकर्ताओं को दस्तावेज़ संपादन, गणना, प्रेजेंटेशन और इमेज एडिटिंग जैसे विशिष्ट कार्य करने में सहायता करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-015",
+      "sub": "software",
+      "question": {
+        "en": "Which software translates an entire high-level language program into machine code before execution?",
+        "hi": "कौन-सा सॉफ्टवेयर उच्च स्तरीय भाषा के पूरे प्रोग्राम को निष्पादन से पहले मशीन कोड में अनुवादित करता है?"
+      },
+      "options": {
+        "en": ["Interpreter", "Compiler", "Assembler", "Debugger"],
+        "hi": ["इंटरप्रेटर", "कंपाइलर", "असेंबलर", "डिबगर"]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "A compiler translates a source program into machine code or another target form before execution. An interpreter generally translates and executes instructions during runtime.",
+        "hi": "कंपाइलर निष्पादन से पहले सोर्स प्रोग्राम को मशीन कोड या किसी अन्य टारगेट फॉर्म में अनुवादित करता है। इंटरप्रेटर सामान्यतः रनटाइम के दौरान निर्देशों का अनुवाद और निष्पादन करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "High"
+    },
+    {
+      "id": "computer-fundamentals-016",
+      "sub": "software",
+      "question": {
+        "en": "Which language uses binary digits (0 and 1) as instructions directly understood by a computer's processor?",
+        "hi": "कौन-सी भाषा बाइनरी अंकों (0 और 1) का उपयोग करती है, जिन्हें कंप्यूटर का प्रोसेसर सीधे समझता है?"
+      },
+      "options": {
+        "en": ["High-Level Language", "Assembly Language", "Machine Language", "Scripting Language"],
+        "hi": ["हाई-लेवल भाषा", "असेंबली भाषा", "मशीन भाषा", "स्क्रिप्टिंग भाषा"]
+      },
+      "answer": 2,
+      "explanation": {
+        "en": "Machine language consists of binary instructions that can be directly executed by the processor without requiring translation from another programming language.",
+        "hi": "मशीन भाषा बाइनरी निर्देशों से बनी होती है, जिन्हें प्रोसेसर किसी अन्य प्रोग्रामिंग भाषा से अनुवाद किए बिना सीधे निष्पादित कर सकता है।"
+      },
+      "source": "Practice",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "computer-fundamentals-017",
+      "sub": "software",
+      "question": {
+        "en": "Which of the following best describes open-source software?",
+        "hi": "निम्नलिखित में से कौन-सा ओपन-सोर्स सॉफ्टवेयर का सबसे सही वर्णन करता है?"
+      },
+      "options": {
+        "en": [
+          "Software whose source code is available under a license permitting inspection and modification",
+          "Software that can only be used without an internet connection",
+          "Software that cannot be modified by anyone",
+          "Software that always requires a paid subscription"
+        ],
+        "hi": [
+          "ऐसा सॉफ्टवेयर जिसका सोर्स कोड ऐसे लाइसेंस के अंतर्गत उपलब्ध होता है जो निरीक्षण और संशोधन की अनुमति देता है",
+          "ऐसा सॉफ्टवेयर जिसे केवल इंटरनेट कनेक्शन के बिना उपयोग किया जा सकता है",
+          "ऐसा सॉफ्टवेयर जिसे कोई भी संशोधित नहीं कर सकता",
+          "ऐसा सॉफ्टवेयर जिसके लिए हमेशा सशुल्क सब्सक्रिप्शन आवश्यक होता है"
+        ]
+      },
+      "answer": 0,
+      "explanation": {
+        "en": "Open-source software makes its source code available under a license that permits users to inspect, modify and redistribute it according to the license terms.",
+        "hi": "ओपन-सोर्स सॉफ्टवेयर का सोर्स कोड ऐसे लाइसेंस के अंतर्गत उपलब्ध होता है, जो लाइसेंस की शर्तों के अनुसार उपयोगकर्ताओं को उसका निरीक्षण, संशोधन और पुनर्वितरण करने की अनुमति देता है।"
+      },
+      "source": "Practice",
+      "difficulty": "High"
+    },
+    {
+      "id": "computer-fundamentals-018",
+      "sub": "software",
+      "question": {
+        "en": "Which of the following is an example of firmware?",
+        "hi": "निम्नलिखित में से फर्मवेयर का उदाहरण कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "A word processing document",
+          "BIOS or UEFI firmware",
+          "A spreadsheet file",
+          "A web browser bookmark"
+        ],
+        "hi": [
+          "वर्ड प्रोसेसिंग दस्तावेज़",
+          "BIOS या UEFI फर्मवेयर",
+          "स्प्रेडशीट फाइल",
+          "वेब ब्राउज़र का बुकमार्क"
+        ]
+      },
+      "answer": 1,
+      "explanation": {
+        "en": "BIOS or UEFI is firmware stored in non-volatile memory. It initializes hardware and helps start the computer during the boot process.",
+        "hi": "BIOS या UEFI नॉन-वोलेटाइल मेमोरी में संग्रहीत फर्मवेयर है। यह हार्डवेयर को प्रारंभ करता है और बूट प्रक्रिया के दौरान कंप्यूटर को चालू होने में सहायता करता है।"
+      },
+      "source": "Practice",
+      "difficulty": "High"
+    },
+    {
+  "id": "computer-fundamentals-036",
+  "sub": "hardware",
+  "question": {
+    "en": "Which device provides temporary backup power to a computer during a power failure?",
+    "hi": "बिजली जाने पर कौन-सा उपकरण कंप्यूटर को अस्थायी बैकअप बिजली प्रदान करता है?"
   },
-  {
-   "id": "cf-hardware-02",
-   "sub": "hardware",
-   "question": {
-    "en": "Which unit of the CPU performs comparisons such as A > B?",
-    "hi": "CPU की कौन-सी इकाई A > B जैसी तुलना करती है?"
-   },
-   "options": {
-    "en": [
-     "Control unit",
-     "Arithmetic logic unit",
-     "Cache memory",
-     "System bus"
-    ],
-    "hi": [
-     "कंट्रोल यूनिट",
-     "अरिथमेटिक लॉजिक यूनिट",
-     "कैश मेमोरी",
-     "सिस्टम बस"
-    ]
-   },
-   "answer": 1,
-   "explanation": {
-    "en": "The ALU does arithmetic and logical operations.",
-    "hi": "ALU अंकगणितीय और तार्किक क्रियाएँ करती है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
+  "options": {
+    "en": ["UPS", "Scanner", "Modem", "Plotter"],
+    "hi": ["UPS", "स्कैनर", "मॉडेम", "प्लॉटर"]
   },
-  {
-   "id": "cf-hardware-03",
-   "sub": "hardware",
-   "question": {
-    "en": "Which unit directs and coordinates the execution of instructions?",
-    "hi": "निर्देशों के निष्पादन का निर्देशन और समन्वय कौन-सी इकाई करती है?"
-   },
-   "options": {
-    "en": [
-     "ALU",
-     "Hard disk",
-     "Control unit",
-     "Monitor"
-    ],
-    "hi": [
-     "ALU",
-     "हार्ड डिस्क",
-     "कंट्रोल यूनिट",
-     "मॉनिटर"
-    ]
-   },
-   "answer": 2,
-   "explanation": {
-    "en": "The control unit sends control signals to other parts.",
-    "hi": "कंट्रोल यूनिट अन्य भागों को कंट्रोल सिग्नल भेजती है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
+  "answer": 0,
+  "explanation": {
+    "en": "An Uninterruptible Power Supply (UPS) provides temporary power and helps protect equipment from sudden power interruptions.",
+    "hi": "अनइंटरप्टिबल पावर सप्लाई (UPS) अस्थायी बिजली प्रदान करती है और अचानक बिजली जाने से उपकरणों की सुरक्षा में मदद करती है।"
   },
-  {
-   "id": "cf-hardware-04",
-   "sub": "hardware",
-   "question": {
-    "en": "Which technology is used to read the code printed in magnetic ink on bank cheques?",
-    "hi": "बैंक चेक पर चुंबकीय स्याही से छपे कोड को पढ़ने के लिए कौन-सी तकनीक प्रयोग होती है?"
-   },
-   "options": {
-    "en": [
-     "OMR",
-     "OCR",
-     "Barcode reader",
-     "MICR"
-    ],
-    "hi": [
-     "OMR",
-     "OCR",
-     "बारकोड रीडर",
-     "MICR"
-    ]
-   },
-   "answer": 3,
-   "explanation": {
-    "en": "MICR means Magnetic Ink Character Recognition.",
-    "hi": "MICR का अर्थ मैग्नेटिक इंक कैरेक्टर रिकग्निशन है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-hardware-05",
-   "sub": "hardware",
-   "question": {
-    "en": "Which device reads the filled bubbles on an answer sheet?",
-    "hi": "उत्तर पत्रक के भरे हुए गोलों को कौन-सा उपकरण पढ़ता है?"
-   },
-   "options": {
-    "en": [
-     "OMR",
-     "MICR",
-     "Plotter",
-     "Joystick"
-    ],
-    "hi": [
-     "OMR",
-     "MICR",
-     "प्लॉटर",
-     "जॉयस्टिक"
-    ]
-   },
-   "answer": 0,
-   "explanation": {
-    "en": "OMR means Optical Mark Recognition.",
-    "hi": "OMR का अर्थ ऑप्टिकल मार्क रिकग्निशन है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-hardware-06",
-   "sub": "hardware",
-   "question": {
-    "en": "Which of these is an impact printer?",
-    "hi": "इनमें से इम्पैक्ट प्रिंटर कौन-सा है?"
-   },
-   "options": {
-    "en": [
-     "Laser printer",
-     "Dot matrix printer",
-     "Inkjet printer",
-     "Thermal printer"
-    ],
-    "hi": [
-     "लेज़र प्रिंटर",
-     "डॉट मैट्रिक्स प्रिंटर",
-     "इंकजेट प्रिंटर",
-     "थर्मल प्रिंटर"
-    ]
-   },
-   "answer": 1,
-   "explanation": {
-    "en": "Its pins strike an inked ribbon against the paper.",
-    "hi": "इसकी पिन स्याही वाले रिबन को कागज़ पर मारती हैं।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-hardware-07",
-   "sub": "hardware",
-   "question": {
-    "en": "Which output device is commonly used for large engineering drawings?",
-    "hi": "बड़े इंजीनियरिंग चित्रों के लिए सामान्यतः कौन-सा आउटपुट उपकरण प्रयोग होता है?"
-   },
-   "options": {
-    "en": [
-     "Speaker",
-     "Scanner",
-     "Plotter",
-     "Light pen"
-    ],
-    "hi": [
-     "स्पीकर",
-     "स्कैनर",
-     "प्लॉटर",
-     "लाइट पेन"
-    ]
-   },
-   "answer": 2,
-   "explanation": {
-    "en": "Plotters draw accurately on large sheets.",
-    "hi": "प्लॉटर बड़ी शीट पर सटीक चित्र बनाते हैं।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-hardware-08",
-   "sub": "hardware",
-   "question": {
-    "en": "What does a UPS mainly provide during a power cut?",
-    "hi": "बिजली जाने पर UPS मुख्य रूप से क्या देता है?"
-   },
-   "options": {
-    "en": [
-     "More storage",
-     "Faster internet",
-     "Virus protection",
-     "Temporary backup power"
-    ],
-    "hi": [
-     "अधिक स्टोरेज",
-     "तेज़ इंटरनेट",
-     "वायरस से सुरक्षा",
-     "अस्थायी बैकअप पावर"
-    ]
-   },
-   "answer": 3,
-   "explanation": {
-    "en": "A UPS runs on its battery long enough to save work.",
-    "hi": "UPS बैटरी से इतनी देर बिजली देता है कि कार्य सहेजा जा सके।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-hardware-09",
-   "sub": "hardware",
-   "question": {
-    "en": "Which port carries both digital video and audio through one cable?",
-    "hi": "एक ही केबल से डिजिटल वीडियो और ऑडियो दोनों कौन-सा पोर्ट भेजता है?"
-   },
-   "options": {
-    "en": [
-     "HDMI",
-     "VGA",
-     "PS/2",
-     "RJ-11"
-    ],
-    "hi": [
-     "HDMI",
-     "VGA",
-     "PS/2",
-     "RJ-11"
-    ]
-   },
-   "answer": 0,
-   "explanation": {
-    "en": "HDMI is a digital audio and video interface.",
-    "hi": "HDMI एक डिजिटल ऑडियो-वीडियो इंटरफ़ेस है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-memory-01",
-   "sub": "memory",
-   "question": {
-    "en": "Which memory loses its contents when power is switched off?",
-    "hi": "बिजली बंद होने पर किस मेमोरी का डेटा मिट जाता है?"
-   },
-   "options": {
-    "en": [
-     "ROM",
-     "RAM",
-     "Hard disk",
-     "Pen drive"
-    ],
-    "hi": [
-     "ROM",
-     "RAM",
-     "हार्ड डिस्क",
-     "पेन ड्राइव"
-    ]
-   },
-   "answer": 1,
-   "explanation": {
-    "en": "RAM is volatile memory.",
-    "hi": "RAM वोलेटाइल मेमोरी है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-memory-02",
-   "sub": "memory",
-   "question": {
-    "en": "How many bits make one byte?",
-    "hi": "एक बाइट में कितने बिट होते हैं?"
-   },
-   "options": {
-    "en": [
-     "4",
-     "16",
-     "8",
-     "1024"
-    ],
-    "hi": [
-     "4",
-     "16",
-     "8",
-     "1024"
-    ]
-   },
-   "answer": 2,
-   "explanation": {
-    "en": "A byte is a group of 8 bits.",
-    "hi": "8 बिट के समूह को बाइट कहते हैं।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-memory-03",
-   "sub": "memory",
-   "question": {
-    "en": "In the binary convention, 1 KB equals how many bytes?",
-    "hi": "बाइनरी परंपरा में 1 KB कितने बाइट के बराबर है?"
-   },
-   "options": {
-    "en": [
-     "1000",
-     "512",
-     "2048",
-     "1024"
-    ],
-    "hi": [
-     "1000",
-     "512",
-     "2048",
-     "1024"
-    ]
-   },
-   "answer": 3,
-   "explanation": {
-    "en": "1024 is 2 raised to the power 10.",
-    "hi": "1024, 2 की घात 10 है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-memory-04",
-   "sub": "memory",
-   "question": {
-    "en": "Which of these is the fastest to access?",
-    "hi": "इनमें से किसे सबसे तेज़ी से एक्सेस किया जा सकता है?"
-   },
-   "options": {
-    "en": [
-     "CPU register",
-     "Cache memory",
-     "RAM",
-     "SSD"
-    ],
-    "hi": [
-     "CPU रजिस्टर",
-     "कैश मेमोरी",
-     "RAM",
-     "SSD"
-    ]
-   },
-   "answer": 0,
-   "explanation": {
-    "en": "Registers are inside the CPU.",
-    "hi": "रजिस्टर CPU के अंदर होते हैं।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-memory-05",
-   "sub": "memory",
-   "question": {
-    "en": "What is the main purpose of cache memory?",
-    "hi": "कैश मेमोरी का मुख्य उद्देश्य क्या है?"
-   },
-   "options": {
-    "en": [
-     "Store files permanently",
-     "Keep frequently used data close to the CPU",
-     "Supply power",
-     "Display images"
-    ],
-    "hi": [
-     "फ़ाइलें स्थायी रूप से रखना",
-     "बार-बार काम आने वाला डेटा CPU के पास रखना",
-     "बिजली देना",
-     "चित्र दिखाना"
-    ]
-   },
-   "answer": 1,
-   "explanation": {
-    "en": "It reduces the time the CPU waits for main memory.",
-    "hi": "इससे CPU को मुख्य मेमोरी की प्रतीक्षा कम करनी पड़ती है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-memory-06",
-   "sub": "memory",
-   "question": {
-    "en": "Which ROM type is erased using ultraviolet light?",
-    "hi": "किस प्रकार की ROM को पराबैंगनी प्रकाश से मिटाया जाता है?"
-   },
-   "options": {
-    "en": [
-     "PROM",
-     "EEPROM",
-     "EPROM",
-     "Mask ROM"
-    ],
-    "hi": [
-     "PROM",
-     "EEPROM",
-     "EPROM",
-     "मास्क ROM"
-    ]
-   },
-   "answer": 2,
-   "explanation": {
-    "en": "EEPROM is erased electrically, EPROM with UV light.",
-    "hi": "EEPROM विद्युत से और EPROM UV प्रकाश से मिटती है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-memory-07",
-   "sub": "memory",
-   "question": {
-    "en": "Virtual memory uses part of which of these as an extension of RAM?",
-    "hi": "वर्चुअल मेमोरी इनमें से किसके एक भाग को RAM के विस्तार की तरह प्रयोग करती है?"
-   },
-   "options": {
-    "en": [
-     "CPU registers",
-     "ROM chip",
-     "Monitor",
-     "Secondary storage"
-    ],
-    "hi": [
-     "CPU रजिस्टर",
-     "ROM चिप",
-     "मॉनिटर",
-     "सेकेंडरी स्टोरेज"
-    ]
-   },
-   "answer": 3,
-   "explanation": {
-    "en": "The operating system moves inactive pages to disk.",
-    "hi": "ऑपरेटिंग सिस्टम निष्क्रिय पेज डिस्क पर भेजता है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-memory-08",
-   "sub": "memory",
-   "question": {
-    "en": "Which list is in increasing order of size?",
-    "hi": "कौन-सी सूची आकार के बढ़ते क्रम में है?"
-   },
-   "options": {
-    "en": [
-     "MB, GB, TB, PB",
-     "GB, MB, TB, PB",
-     "MB, TB, GB, PB",
-     "PB, TB, GB, MB"
-    ],
-    "hi": [
-     "MB, GB, TB, PB",
-     "GB, MB, TB, PB",
-     "MB, TB, GB, PB",
-     "PB, TB, GB, MB"
-    ]
-   },
-   "answer": 0,
-   "explanation": {
-    "en": "Each unit is 1024 times the previous one in binary terms.",
-    "hi": "बाइनरी गणना में हर इकाई पिछली से 1024 गुना है।"
-   },
-   "source": "Practice",
-   "difficulty": "Hard"
-  },
-  {
-   "id": "cf-memory-09",
-   "sub": "memory",
-   "question": {
-    "en": "A solid state drive (SSD) stores data mainly on what?",
-    "hi": "सॉलिड स्टेट ड्राइव (SSD) डेटा मुख्यतः किस पर संग्रहीत करती है?"
-   },
-   "options": {
-    "en": [
-     "Spinning magnetic platters",
-     "Flash memory chips",
-     "Magnetic tape",
-     "Laser-read discs"
-    ],
-    "hi": [
-     "घूमने वाली चुंबकीय प्लेट",
-     "फ़्लैश मेमोरी चिप",
-     "चुंबकीय टेप",
-     "लेज़र से पढ़ी जाने वाली डिस्क"
-    ]
-   },
-   "answer": 1,
-   "explanation": {
-    "en": "An SSD has no moving parts.",
-    "hi": "SSD में कोई चलने वाला पुर्ज़ा नहीं होता।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-software-01",
-   "sub": "software",
-   "question": {
-    "en": "Which of these is system software?",
-    "hi": "इनमें से सिस्टम सॉफ़्टवेयर कौन-सा है?"
-   },
-   "options": {
-    "en": [
-     "Word processor",
-     "Web browser",
-     "Operating system",
-     "Media player"
-    ],
-    "hi": [
-     "वर्ड प्रोसेसर",
-     "वेब ब्राउज़र",
-     "ऑपरेटिंग सिस्टम",
-     "मीडिया प्लेयर"
-    ]
-   },
-   "answer": 2,
-   "explanation": {
-    "en": "It manages hardware and runs other programs.",
-    "hi": "यह हार्डवेयर संभालता और अन्य प्रोग्राम चलाता है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-software-02",
-   "sub": "software",
-   "question": {
-    "en": "Which translator converts a whole source program before it is run?",
-    "hi": "कौन-सा अनुवादक प्रोग्राम चलाने से पहले पूरे सोर्स कोड का अनुवाद करता है?"
-   },
-   "options": {
-    "en": [
-     "Interpreter",
-     "Loader",
-     "Text editor",
-     "Compiler"
-    ],
-    "hi": [
-     "इंटरप्रेटर",
-     "लोडर",
-     "टेक्स्ट एडिटर",
-     "कंपाइलर"
-    ]
-   },
-   "answer": 3,
-   "explanation": {
-    "en": "An interpreter instead works through it statement by statement.",
-    "hi": "इंटरप्रेटर इसके बजाय एक-एक कथन पर काम करता है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-software-03",
-   "sub": "software",
-   "question": {
-    "en": "An assembler translates which language into machine code?",
-    "hi": "असेंबलर किस भाषा को मशीन कोड में बदलता है?"
-   },
-   "options": {
-    "en": [
-     "Assembly language",
-     "High-level language",
-     "Query language",
-     "Markup language"
-    ],
-    "hi": [
-     "असेंबली भाषा",
-     "उच्च-स्तरीय भाषा",
-     "क्वेरी भाषा",
-     "मार्कअप भाषा"
-    ]
-   },
-   "answer": 0,
-   "explanation": {
-    "en": "Assembly uses short mnemonics for machine instructions.",
-    "hi": "असेंबली में मशीन निर्देशों के लिए छोटे संकेत होते हैं।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-software-04",
-   "sub": "software",
-   "question": {
-    "en": "Which language can the processor execute directly?",
-    "hi": "प्रोसेसर किस भाषा को सीधे निष्पादित कर सकता है?"
-   },
-   "options": {
-    "en": [
-     "Python",
-     "Machine language",
-     "Assembly language",
-     "HTML"
-    ],
-    "hi": [
-     "पायथन",
-     "मशीन भाषा",
-     "असेंबली भाषा",
-     "HTML"
-    ]
-   },
-   "answer": 1,
-   "explanation": {
-    "en": "Machine language consists of binary instructions.",
-    "hi": "मशीन भाषा बाइनरी निर्देशों से बनी होती है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-software-05",
-   "sub": "software",
-   "question": {
-    "en": "What lets the operating system communicate with a particular hardware device?",
-    "hi": "ऑपरेटिंग सिस्टम को किसी हार्डवेयर उपकरण से संवाद करने में कौन सक्षम बनाता है?"
-   },
-   "options": {
-    "en": [
-     "Spreadsheet",
-     "Browser cookie",
-     "Device driver",
-     "Screen saver"
-    ],
-    "hi": [
-     "स्प्रेडशीट",
-     "ब्राउज़र कुकी",
-     "डिवाइस ड्राइवर",
-     "स्क्रीन सेवर"
-    ]
-   },
-   "answer": 2,
-   "explanation": {
-    "en": "A driver translates OS requests for the device.",
-    "hi": "ड्राइवर OS के अनुरोध उपकरण के लिए अनुवादित करता है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-software-06",
-   "sub": "software",
-   "question": {
-    "en": "Which of these is utility software?",
-    "hi": "इनमें से यूटिलिटी सॉफ़्टवेयर कौन-सा है?"
-   },
-   "options": {
-    "en": [
-     "Payroll system",
-     "Video game",
-     "Presentation program",
-     "Antivirus"
-    ],
-    "hi": [
-     "पेरोल सिस्टम",
-     "वीडियो गेम",
-     "प्रेज़ेंटेशन प्रोग्राम",
-     "एंटीवायरस"
-    ]
-   },
-   "answer": 3,
-   "explanation": {
-    "en": "Utilities help maintain and protect the system.",
-    "hi": "यूटिलिटी सिस्टम के रखरखाव और सुरक्षा में मदद करती है।"
-   },
-   "source": "Practice",
-   "difficulty": "Easy"
-  },
-  {
-   "id": "cf-software-07",
-   "sub": "software",
-   "question": {
-    "en": "What is meant by booting a computer?",
-    "hi": "कंप्यूटर की बूटिंग से क्या आशय है?"
-   },
-   "options": {
-    "en": [
-     "Starting it and loading the operating system",
-     "Deleting all files",
-     "Printing a document",
-     "Connecting to a website"
-    ],
-    "hi": [
-     "उसे चालू कर ऑपरेटिंग सिस्टम लोड करना",
-     "सभी फ़ाइलें मिटाना",
-     "दस्तावेज़ छापना",
-     "वेबसाइट से जुड़ना"
-    ]
-   },
-   "answer": 0,
-   "explanation": {
-    "en": "Startup firmware begins the process.",
-    "hi": "प्रक्रिया स्टार्टअप फ़र्मवेयर से शुरू होती है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-software-08",
-   "sub": "software",
-   "question": {
-    "en": "What is a key feature of open-source software?",
-    "hi": "ओपन-सोर्स सॉफ़्टवेयर की मुख्य विशेषता क्या है?"
-   },
-   "options": {
-    "en": [
-     "It never needs updates",
-     "Its source code may be studied and modified under its licence",
-     "It runs only offline",
-     "It cannot be shared"
-    ],
-    "hi": [
-     "उसे कभी अपडेट नहीं चाहिए",
-     "लाइसेंस के अनुसार उसका सोर्स कोड पढ़ा और बदला जा सकता है",
-     "वह केवल ऑफ़लाइन चलता है",
-     "उसे साझा नहीं किया जा सकता"
-    ]
-   },
-   "answer": 1,
-   "explanation": {
-    "en": "The licence grants rights to use, change and share.",
-    "hi": "लाइसेंस उपयोग, बदलाव और साझा करने का अधिकार देता है।"
-   },
-   "source": "Practice",
-   "difficulty": "Medium"
-  },
-  {
-   "id": "cf-software-09",
-   "sub": "software",
-   "question": {
-    "en": "Software permanently stored on a hardware chip to control it is called what?",
-    "hi": "हार्डवेयर को नियंत्रित करने के लिए उसकी चिप में स्थायी रूप से रखा सॉफ़्टवेयर क्या कहलाता है?"
-   },
-   "options": {
-    "en": [
-     "Freeware",
-     "Shareware",
-     "Firmware",
-     "Malware"
-    ],
-    "hi": [
-     "फ़्रीवेयर",
-     "शेयरवेयर",
-     "फ़र्मवेयर",
-     "मैलवेयर"
-    ]
-   },
-   "answer": 2,
-   "explanation": {
-    "en": "BIOS and UEFI are examples of firmware.",
-    "hi": "BIOS और UEFI फ़र्मवेयर के उदाहरण हैं।"
-   },
-   "source": "Practice",
-   "difficulty": "Hard"
-  }
- ]
+  "source": "Practice",
+  "difficulty": "Moderate"
+}
+  ]
 }
